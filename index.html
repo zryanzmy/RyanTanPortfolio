@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan Tan — Culture, Employee Engagement & Event Experience Leader</title>
+  <meta name="description" content="Interactive portfolio of Ryan Tan — Culture, Employee Engagement, Internal Communications & Event Experience Leader with 13+ years across Capital A (AirAsia), CARSOME, Shopee, eGG Network, Garena, and GroupM." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1F3123',
+              deep: '#131E16',
+              elevated: '#263C2B',
+              muted: '#334E39'
+            },
+            amber: {
+              DEFAULT: '#BE6C11',
+              glow: '#D67E1C',
+              soft: '#F5E4CC'
+            },
+            sand: {
+              DEFAULT: '#CFAC7F',
+              light: '#E3CCB0',
+              dark: '#9F7C50'
+            },
+            cream: {
+              DEFAULT: '#F0DFC1',
+              soft: '#FAF5EC',
+              paper: '#F6ECDA'
+            }
+          },
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          boxShadow: {
+            'editorial': '0 18px 45px -15px rgba(31, 49, 35, 0.14)',
+            'editorial-dark': '0 22px 50px -15px rgba(0, 0, 0, 0.55)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom slider styling & smooth micro-transitions */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(207, 172, 127, 0.38);
+    }
+    .dark input[type="range"]::-webkit-slider-runnable-track {
+      background: rgba(207, 172, 127, 0.25);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #BE6C11;
+      border: 2px solid #F0DFC1;
+      margin-top: -7px;
+      box-shadow: 0 3px 10px rgba(190, 108, 17, 0.4);
+      transition: transform 0.18s ease, background-color 0.18s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background: #D67E1C;
+    }
+    input[type="range"]::-moz-range-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(207, 172, 127, 0.38);
+    }
+    input[type="range"]::-moz-range-thumb {
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #BE6C11;
+      border: 2px solid #F0DFC1;
+    }
+
+    /* Subtle perforated ticket divider */
+    .ticket-perf {
+      background-image: linear-gradient(to right, rgba(207, 172, 127, 0.55) 50%, rgba(255,255,255,0) 0%);
+      background-position: bottom;
+      background-size: 10px 1px;
+      background-repeat: repeat-x;
+    }
+
+    /* Hide scrollbar for horizontal pill strips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Print optimization for CV */
+    @media print {
+      header, #scrollProgress, #heroActions, #timeline, #gallery, #builder, footer, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #1F3123 !important;
+      }
+      #cv {
+        padding-top: 0 !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-cream-soft text-forest dark:bg-forest-deep dark:text-cream font-sans antialiased selection:bg-amber selection:text-cream transition-colors duration-500">
+
+  <!-- Live Run-of-Show Scroll Progress Bar -->
+  <div id="scrollProgress" class="fixed top-0 left-0 h-[3px] bg-amber z-50 transition-all duration-150" style="width: 0%"></div>
+
+  <!-- Sticky Event Programme Navigation -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-cream-soft/85 dark:bg-forest-deep/85 border-b border-sand/35 dark:border-sand/20 transition-colors duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full bg-forest dark:bg-cream text-cream dark:text-forest font-serif text-xl flex items-center justify-center tracking-tight group-hover:bg-amber dark:group-hover:bg-amber dark:group-hover:text-cream transition-colors">
+          RT
+        </span>
+        <div class="leading-tight">
+          <span class="block font-semibold text-sm tracking-wide uppercase">Ryan Tan</span>
+          <span class="block font-mono text-[11px] text-forest/65 dark:text-sand">KL, MY · 13+ YRS EXPERIENCE</span>
+        </div>
+      </a>
+
+      <!-- Programme Cue Links -->
+      <nav class="hidden md:flex items-center gap-1 text-xs font-medium">
+        <a href="#timeline" class="px-3 py-1.5 rounded-full hover:bg-cream dark:hover:bg-forest-elevated transition-colors">
+          <span class="font-mono text-amber mr-1">01</span>Run of Show
+        </a>
+        <a href="#gallery" class="px-3 py-1.5 rounded-full hover:bg-cream dark:hover:bg-forest-elevated transition-colors">
+          <span class="font-mono text-amber mr-1">02</span>Event Archive <span class="ml-1 px-1.5 py-0.5 text-[10px] rounded bg-cream dark:bg-forest-elevated font-mono">423</span>
+        </a>
+        <a href="#builder" class="px-3 py-1.5 rounded-full hover:bg-cream dark:hover:bg-forest-elevated transition-colors">
+          <span class="font-mono text-amber mr-1">03</span>Build an Event
+        </a>
+        <a href="#cv" class="px-3 py-1.5 rounded-full hover:bg-cream dark:hover:bg-forest-elevated transition-colors">
+          <span class="font-mono text-amber mr-1">04</span>CV Dossier
+        </a>
+      </nav>
+
+      <!-- Atmosphere Lighting Cue + Connect CTA -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle Daylight Summit or Evening Gala lighting mode"
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium border border-sand/50 dark:border-sand/30 bg-cream/70 dark:bg-forest hover:border-amber transition-all"
+        >
+          <span id="themeDot" class="w-2 h-2 rounded-full bg-amber"></span>
+          <span id="themeLabel" class="font-mono text-[11px]">Daylight Summit</span>
+        </button>
+
+        <a
+          href="#contactModal"
+          id="openPassBtn"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-forest text-cream dark:bg-amber dark:text-cream hover:bg-amber dark:hover:bg-amber-glow transition-colors shadow-sm"
+        >
+          <span>VIP Pass</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION: "DOORS OPEN"                                            -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-sand/35 dark:border-sand/20">
+      <!-- Subtle architectural radial glow -->
+      <div class="pointer-events-none absolute -top-36 right-0 w-[34rem] h-[34rem] rounded-full bg-cream dark:bg-forest/70 blur-3xl opacity-70"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Editorial Headline & Value Proposition -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cream dark:bg-forest border border-sand/50 dark:border-sand/30 text-xs">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-amber"></span>
+              </span>
+              <span class="font-mono uppercase tracking-wider text-[11px] text-forest/85 dark:text-cream">
+                Programme Live · Capital A (AirAsia) · Kuala Lumpur
+              </span>
+            </div>
+
+            <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.03] tracking-tight text-forest dark:text-cream">
+              Designing culture like a <span class="italic text-amber">memorable event</span> — intentional, human &amp; scalable.
+            </h1>
+
+            <p class="text-base sm:text-lg text-forest/80 dark:text-sand-light max-w-2xl leading-relaxed">
+              I’m <strong class="font-semibold text-forest dark:text-cream">Ryan Tan</strong>, a Culture, Employee Engagement, Internal Communications &amp; Event Experience Leader with <strong class="font-semibold text-forest dark:text-cream">13+ years</strong> crafting regional programmes, nationwide frontline tours, arena-scale esports leagues, and AI adoption roadshows.
+            </p>
+
+            <!-- Core Pillars Strip -->
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-cream/80 dark:bg-forest border border-sand/40 dark:border-sand/25">Employee Engagement</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-cream/80 dark:bg-forest border border-sand/40 dark:border-sand/25">Organisational Culture</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-cream/80 dark:bg-forest border border-sand/40 dark:border-sand/25">Internal Communications</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-cream/80 dark:bg-forest border border-sand/40 dark:border-sand/25">AI Change Management</span>
+              <span class="px-3 py-1 rounded-full text-xs font-medium bg-cream/80 dark:bg-forest border border-sand/40 dark:border-sand/25">360° Event Production</span>
+            </div>
+
+            <!-- Primary Actions -->
+            <div id="heroActions" class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#gallery" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-forest text-cream dark:bg-amber dark:text-cream font-semibold text-sm hover:bg-amber dark:hover:bg-amber-glow transition-all shadow-sm">
+                <span>Explore Categorized Portfolio</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="#builder" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-forest/25 dark:border-sand/40 bg-white/70 dark:bg-forest/80 hover:border-amber font-semibold text-sm transition-all">
+                <span>Try "Build an Event" Lab</span>
+                <span class="text-amber">✦</span>
+              </a>
+              <button
+                type="button"
+                id="copyEmailHero"
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-full text-xs font-mono text-forest/75 dark:text-sand hover:text-amber transition-colors"
+              >
+                <span>tanjinkuan90@gmail.com</span>
+                <span class="px-1.5 py-0.5 rounded border border-sand/50 text-[10px]">COPY</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: "Event Credential / Stage Pass" Card with Live Featured Reel -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-forest text-cream dark:bg-forest-elevated border border-sand/30 shadow-editorial dark:shadow-editorial-dark overflow-hidden">
+              <!-- Top Pass Header -->
+              <div class="px-6 py-4 flex items-center justify-between border-b border-sand/20 bg-forest-deep/40">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber"></span>
+                  <span class="font-mono text-[11px] uppercase tracking-widest text-sand">All-Access Experience Pass</span>
+                </div>
+                <span class="font-mono text-[11px] text-sand/80">2012 — 2026</span>
+              </div>
+
+              <!-- Featured Live Photo Reel -->
+              <div class="relative aspect-[16/10] bg-forest-deep overflow-hidden group">
+                <img
+                  id="heroReelImg"
+                  src="https://lh3.googleusercontent.com/pw/AP1GczO4JrkGTtf6OGzmJs_Zv7RucdM8wqII10SLzVop18nTIkQofqJeMZ638SffmyGelMW5JiQj50RHBqj-9LBCWwKiZnz0T2ihi_h5BQ_5WDek0sX6DPrNdHpjEMoRpkJ8bOfadON3QBWGP1afckL0aHuBBg=w1200"
+                  alt="Allstars Badminton Tournament 2026 at Capital A"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover transition-all duration-700"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-deep/90 via-forest-deep/20 to-transparent"></div>
+                <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between gap-2">
+                  <div>
+                    <span id="heroReelBadge" class="inline-block px-2 py-0.5 rounded text-[10px] font-mono uppercase bg-amber text-cream mb-1">
+                      Capital A (AirAsia) · May 2026
+                    </span>
+                    <p id="heroReelTitle" class="text-sm font-medium text-cream">Allstars Badminton Tournament &amp; Regional Clubs</p>
+                  </div>
+                  <div class="flex gap-1">
+                    <button type="button" id="heroPrev" aria-label="Previous highlight" class="w-7 h-7 rounded-full bg-forest-deep/75 hover:bg-amber text-cream text-xs flex items-center justify-center border border-sand/30 transition-colors">‹</button>
+                    <button type="button" id="heroNext" aria-label="Next highlight" class="w-7 h-7 rounded-full bg-forest-deep/75 hover:bg-amber text-cream text-xs flex items-center justify-center border border-sand/30 transition-colors">›</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Key Career Telemetry -->
+              <div class="p-6 space-y-5">
+                <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 ticket-perf pb-5">
+                  <div class="p-3 rounded-2xl bg-forest-deep/55 border border-sand/15">
+                    <div class="font-serif text-3xl text-cream">13+</div>
+                    <div class="font-mono text-[10px] uppercase tracking-wider text-sand">Years Leading Events &amp; Culture</div>
+                  </div>
+                  <div class="p-3 rounded-2xl bg-forest-deep/55 border border-sand/15">
+                    <div class="font-serif text-3xl text-amber-glow">+20%</div>
+                    <div class="font-mono text-[10px] uppercase tracking-wider text-sand">Group AI Adoption Drive</div>
+                  </div>
+                  <div class="p-3 rounded-2xl bg-forest-deep/55 border border-sand/15">
+                    <div class="font-serif text-3xl text-cream">423</div>
+                    <div class="font-mono text-[10px] uppercase tracking-wider text-sand">Verified Portfolio Captures</div>
+                  </div>
+                  <div class="p-3 rounded-2xl bg-forest-deep/55 border border-sand/15">
+                    <div class="font-serif text-3xl text-sand">6</div>
+                    <div class="font-mono text-[10px] uppercase tracking-wider text-sand">Iconic Regional Brands</div>
+                  </div>
+                </div>
+
+                <!-- Brand Roster Strip -->
+                <div class="flex items-center justify-between text-[11px] font-mono text-sand/90">
+                  <span>PAST &amp; PRESENT STAGES:</span>
+                  <span class="text-cream">Capital A · CARSOME · Shopee · eGG · Garena · GroupM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 01 · INTERACTIVE CAREER TIMELINE ("RUN OF SHOW")                      -->
+    <!-- ===================================================================== -->
+    <section id="timeline" class="py-16 sm:py-24 border-b border-sand/35 dark:border-sand/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-amber mb-2">01 · Career Run of Show (2012 – Present)</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-forest dark:text-cream">Seven Chapters of Experience Design</h2>
+          </div>
+          <p class="text-sm text-forest/75 dark:text-sand max-w-md">
+            Select any milestone below to inspect the flagship events produced, operational challenges solved, and measurable impact delivered.
+          </p>
+        </div>
+
+        <!-- Horizontal Interactive Timeline Stepper -->
+        <div class="relative mb-8">
+          <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-[1px] bg-sand/50 dark:bg-sand/25 -translate-y-1/2 pointer-events-none"></div>
+          <div id="timelineTabs" class="flex gap-2.5 overflow-x-auto no-scrollbar pb-2 relative z-10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Animated Stage Detail Card -->
+        <div id="timelineStage" class="rounded-3xl bg-white dark:bg-forest border border-sand/45 dark:border-sand/25 shadow-editorial dark:shadow-editorial-dark overflow-hidden transition-all duration-300">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 02 · FILTERABLE & MULTI-TAGGED EVENT GALLERY (GOOGLE PHOTOS ARCHIVE)  -->
+    <!-- ===================================================================== -->
+    <section id="gallery" class="py-16 sm:py-24 bg-cream/45 dark:bg-forest/35 border-b border-sand/35 dark:border-sand/20 transition-colors duration-500">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header + Full Album Link -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-amber mb-2">02 · Curated Visual Archive · Crawled &amp; Categorized</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-forest dark:text-cream">Moments From the Floor, Stage &amp; Studio</h2>
+            <p class="text-sm text-forest/75 dark:text-sand mt-2 max-w-2xl">
+              Intelligently categorized from all <strong class="text-forest dark:text-cream">423 timestamped items</strong> (Jan 2013 – May 2026) in Ryan’s Google Photos portfolio — organized by company era, chronological timeline, and multi-tag event discipline.
+            </p>
+          </div>
+
+          <a
+            href="https://photos.google.com/share/AF1QipM0EKaPldtUQBzaoKhUnI-M2wcbAGAwvvkZFWWL7kN3FbEjQjertdHOABFWdPJV0A?key=Zm5rWGNmUmR1d1Rra1EwSGhWTEZZZ3VpaFk0M013"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="self-start lg:self-end inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold border border-forest/25 dark:border-sand/40 bg-white dark:bg-forest hover:border-amber hover:text-amber transition-colors shrink-0"
+          >
+            <span>Open Full 423-Photo Google Album</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- 423-Photo Era Telemetry Bar (Clickable Quick Company Filters) -->
+        <div class="rounded-2xl bg-white/85 dark:bg-forest border border-sand/40 dark:border-sand/25 p-4 sm:p-5 mb-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-forest/70 dark:text-sand">
+              Full 423-Item Archive Breakdown by Era (Click a segment to filter by company)
+            </span>
+            <span id="activeFilterSummary" class="font-mono text-[11px] text-amber font-medium">Showing 12 of 37 matching highlights</span>
+          </div>
+          <div class="h-3 w-full rounded-full overflow-hidden flex gap-0.5 bg-cream dark:bg-forest-deep">
+            <button type="button" data-era-company="Capital A (AirAsia)" style="width: 37.3%" title="Capital A (AirAsia): ~158 items (2024–2026)" class="h-full bg-forest dark:bg-cream hover:opacity-80 transition-opacity"></button>
+            <button type="button" data-era-company="CARSOME" style="width: 3.5%" title="CARSOME: 1CARSOME Nationwide Tour (2023)" class="h-full bg-amber/60 hover:opacity-80 transition-opacity"></button>
+            <button type="button" data-era-company="Shopee" style="width: 32.4%" title="Shopee & SeaMoney: ~137 items (2020–2022)" class="h-full bg-amber hover:opacity-80 transition-opacity"></button>
+            <button type="button" data-era-company="eGG Network" style="width: 9.5%" title="eGG Network / MPL: ~40 items (2017–2019)" class="h-full bg-sand-dark hover:opacity-80 transition-opacity"></button>
+            <button type="button" data-era-company="Garena Online" style="width: 9.5%" title="Garena / League of Legends: ~40 items (2015–2016)" class="h-full bg-sand hover:opacity-80 transition-opacity"></button>
+            <button type="button" data-era-company="GroupM" style="width: 11.3%" title="GroupM Brand Activations: ~48 items (2013–2014)" class="h-full bg-forest/45 dark:bg-sand/45 hover:opacity-80 transition-opacity"></button>
+          </div>
+          <div class="flex flex-wrap gap-x-5 gap-y-1.5 mt-3 text-[11px] font-mono text-forest/75 dark:text-sand">
+            <span>● Capital A (2024–26 · 158)</span>
+            <span>● CARSOME (2023 · Tour Case)</span>
+            <span>● Shopee (2020–22 · 137)</span>
+            <span>● eGG Network (2018–19 · 40)</span>
+            <span>● Garena (2015–16 · 40)</span>
+            <span>● GroupM (2013–14 · 48)</span>
+          </div>
+        </div>
+
+        <!-- Multi-Dimensional Filter Controls -->
+        <div class="space-y-4 mb-8">
+          <!-- Row 1: Event Type Tag Pills -->
+          <div>
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-forest/60 dark:text-sand/80 mb-2">Filter by Event Discipline / Tag</span>
+            <div id="tagFilterBar" class="flex flex-wrap gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Row 2: Company Filter + Search + Timeline Order Toggle -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-sand/30 dark:border-sand/20">
+            <div id="companyFilterBar" class="flex flex-wrap items-center gap-1.5">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="relative">
+                <input
+                  id="gallerySearch"
+                  type="search"
+                  placeholder="Search event, brand, city..."
+                  class="pl-3.5 pr-3 py-1.5 rounded-full text-xs bg-white dark:bg-forest border border-sand/45 dark:border-sand/30 focus:outline-none focus:border-amber w-48 sm:w-56"
+                />
+              </div>
+
+              <button
+                id="sortOrderBtn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono bg-white dark:bg-forest border border-sand/45 dark:border-sand/30 hover:border-amber transition-colors"
+              >
+                <span id="sortOrderLabel">Timeline: 2026 → 2013</span>
+              </button>
+
+              <button
+                id="resetFiltersBtn"
+                type="button"
+                class="hidden px-3 py-1.5 rounded-full text-xs font-semibold text-amber hover:underline"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Responsive Portfolio Grid -->
+        <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Show More / Show All Toggle -->
+        <div id="galleryMoreWrap" class="mt-10 text-center">
+          <button
+            id="toggleShowAllBtn"
+            type="button"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold bg-forest text-cream dark:bg-cream dark:text-forest hover:bg-amber dark:hover:bg-amber dark:hover:text-cream transition-colors shadow-sm"
+          >
+            <span id="toggleShowAllText">View All 37 Categorized Highlights</span>
+            <span aria-hidden="true">↓</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 03 · "BUILD AN EVENT" MICRO-INTERACTION ("THE CONCEPT LAB")           -->
+    <!-- ===================================================================== -->
+    <section id="builder" class="py-16 sm:py-24 border-b border-sand/35 dark:border-sand/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-amber mb-2">03 · Interactive Concept Lab</p>
+          <h2 class="font-serif text-4xl sm:text-5xl text-forest dark:text-cream">“Build an Event” With Ryan</h2>
+          <p class="text-sm sm:text-base text-forest/75 dark:text-sand mt-2">
+            Dial in your headcount, format, and desired energy. Watch how I architect an instant, metric-driven experience blueprint — from opening hook to post-event culture loop.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Left Controls Panel -->
+          <div class="lg:col-span-5 rounded-3xl bg-white dark:bg-forest border border-sand/45 dark:border-sand/25 p-6 sm:p-8 shadow-editorial dark:shadow-editorial-dark flex flex-col justify-between space-y-6">
+            <div class="space-y-6">
+              <!-- Control 1: Guest Count Slider -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label for="guestSlider" class="text-xs font-semibold uppercase tracking-wider text-forest/80 dark:text-cream">1. Audience Scale</label>
+                  <span id="guestDisplay" class="font-mono text-sm font-semibold text-amber">350 Allstars / Pax</span>
+                </div>
+                <input id="guestSlider" type="range" min="30" max="3000" step="10" value="350" class="w-full" />
+                <div class="flex justify-between font-mono text-[10px] text-forest/55 dark:text-sand/75 mt-1">
+                  <span>30 (Leadership)</span>
+                  <span>500 (HQ)</span>
+                  <span>1,500 (Regional)</span>
+                  <span>3,000+ (Arena)</span>
+                </div>
+              </div>
+
+              <!-- Control 2: Event Type -->
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-forest/80 dark:text-cream mb-2.5">2. Experience Archetype</label>
+                <div id="builderTypeBtns" class="grid grid-cols-2 gap-2">
+                  <button type="button" data-btype="teambuilding" class="btype-btn px-3 py-2.5 rounded-xl text-xs font-semibold text-left border transition-all">
+                    Corporate Teambuilding
+                  </button>
+                  <button type="button" data-btype="townhall" class="btype-btn px-3 py-2.5 rounded-xl text-xs font-semibold text-left border transition-all">
+                    Town Hall &amp; AI Roadshow
+                  </button>
+                  <button type="button" data-btype="virtual" class="btype-btn px-3 py-2.5 rounded-xl text-xs font-semibold text-left border transition-all">
+                    Virtual / Hybrid Studio
+                  </button>
+                  <button type="button" data-btype="esports" class="btype-btn px-3 py-2.5 rounded-xl text-xs font-semibold text-left border transition-all">
+                    Esports &amp; Club League
+                  </button>
+                </div>
+              </div>
+
+              <!-- Control 3: Tone Slider -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label for="toneSlider" class="text-xs font-semibold uppercase tracking-wider text-forest/80 dark:text-cream">3. Atmosphere &amp; Tone</label>
+                  <span id="toneDisplay" class="font-mono text-xs font-semibold text-amber">Playful &amp; High-Connection</span>
+                </div>
+                <input id="toneSlider" type="range" min="1" max="4" step="1" value="3" class="w-full" />
+                <div class="flex justify-between font-mono text-[10px] text-forest/55 dark:text-sand/75 mt-1">
+                  <span>Mindful</span>
+                  <span>Strategic</span>
+                  <span>Playful</span>
+                  <span>High-Octane</span>
+                </div>
+              </div>
+
+              <!-- Control 4: Delivery Channel -->
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-forest/80 dark:text-cream mb-2">4. Channel</label>
+                <div id="builderChannelBtns" class="inline-flex rounded-full p-1 bg-cream/70 dark:bg-forest-deep border border-sand/35 w-full">
+                  <button type="button" data-bchan="On-Ground" class="bchan-btn flex-1 py-1.5 rounded-full text-xs font-semibold transition-all">On-Ground</button>
+                  <button type="button" data-bchan="Hybrid Regional" class="bchan-btn flex-1 py-1.5 rounded-full text-xs font-semibold transition-all">Hybrid Regional</button>
+                  <button type="button" data-bchan="Digital Broadcast" class="bchan-btn flex-1 py-1.5 rounded-full text-xs font-semibold transition-all">Digital Live</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-sand/30 dark:border-sand/20 flex items-center justify-between">
+              <button
+                type="button"
+                id="surpriseConceptBtn"
+                class="text-xs font-mono text-amber hover:underline"
+              >
+                ↻ Randomize Brief
+              </button>
+              <span class="font-mono text-[11px] text-forest/60 dark:text-sand">Real-time Concept Engine</span>
+            </div>
+          </div>
+
+          <!-- Right Output Blueprint Card -->
+          <div class="lg:col-span-7 rounded-3xl bg-forest text-cream dark:bg-forest-elevated border border-sand/35 shadow-editorial dark:shadow-editorial-dark p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <!-- Top Blueprint Metadata -->
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-5 ticket-perf">
+                <span id="bpCode" class="font-mono text-xs uppercase tracking-widest text-sand">CONCEPT BRIEF // RT-350-TB</span>
+                <span id="bpTier" class="px-3 py-1 rounded-full text-[11px] font-mono bg-amber text-cream">HQ Culture Flagship</span>
+              </div>
+
+              <!-- Generated Concept Title & Pitch -->
+              <div class="mt-6">
+                <h3 id="bpTitle" class="font-serif text-3xl sm:text-4xl text-cream leading-tight">
+                  The Allstars Arena: Cross-Functional Club &amp; Culture Rally
+                </h3>
+                <p id="bpPitch" class="mt-3 text-sm sm:text-base text-cream/85 leading-relaxed">
+                  <!-- Populated by JS -->
+                </p>
+              </div>
+
+              <!-- 3-Act Run of Show -->
+              <div class="mt-6 grid sm:grid-cols-3 gap-3">
+                <div class="p-4 rounded-2xl bg-forest-deep/65 border border-sand/20">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-amber-glow">Act I · Arrival Hook</span>
+                  <p id="bpAct1" class="mt-1.5 text-xs text-cream/90 leading-relaxed"></p>
+                </div>
+                <div class="p-4 rounded-2xl bg-forest-deep/65 border border-sand/20">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-amber-glow">Act II · Core Moment</span>
+                  <p id="bpAct2" class="mt-1.5 text-xs text-cream/90 leading-relaxed"></p>
+                </div>
+                <div class="p-4 rounded-2xl bg-forest-deep/65 border border-sand/20">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-amber-glow">Act III · Sustain Loop</span>
+                  <p id="bpAct3" class="mt-1.5 text-xs text-cream/90 leading-relaxed"></p>
+                </div>
+              </div>
+
+              <!-- Calculated Telemetry Metrics -->
+              <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div class="p-3 rounded-xl bg-cream/10 border border-sand/20">
+                  <span class="block font-mono text-[10px] text-sand uppercase">Lead Time</span>
+                  <span id="bpWeeks" class="font-serif text-2xl text-cream">6 Weeks</span>
+                </div>
+                <div class="p-3 rounded-xl bg-cream/10 border border-sand/20">
+                  <span class="block font-mono text-[10px] text-sand uppercase">Crew &amp; Champions</span>
+                  <span id="bpCrew" class="font-serif text-2xl text-cream">14 Crew</span>
+                </div>
+                <div class="p-3 rounded-xl bg-cream/10 border border-sand/20">
+                  <span class="block font-mono text-[10px] text-sand uppercase">Target Participation</span>
+                  <span id="bpKpi" class="font-serif text-2xl text-amber-glow">88%+</span>
+                </div>
+                <div class="p-3 rounded-xl bg-cream/10 border border-sand/20">
+                  <span class="block font-mono text-[10px] text-sand uppercase">Partner Playbook</span>
+                  <span id="bpPartner" class="font-sans text-xs font-semibold text-cream block mt-1">Wellness &amp; F&amp;B Sponsors</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <div class="mt-7 pt-5 border-t border-sand/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p class="text-xs text-sand">
+                Includes replicable regional SOP &amp; post-event sentiment pulse survey.
+              </p>
+              <a
+                id="bpMailto"
+                href="mailto:tanjinkuan90@gmail.com"
+                class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-cream text-forest font-semibold text-xs hover:bg-amber hover:text-cream transition-colors shrink-0"
+              >
+                <span>Commission This Concept With Ryan</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 04 · PROFESSIONAL CV SECTION (CLEAN TABULAR LAYOUT)                   -->
+    <!-- ===================================================================== -->
+    <section id="cv" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header + Print Button -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-sand/45 dark:border-sand/25">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-amber mb-2">04 · Executive Dossier &amp; Curriculum Vitae</p>
+            <h2 class="font-serif text-4xl sm:text-5xl text-forest dark:text-cream">Ryan Tan</h2>
+            <p class="text-sm text-forest/75 dark:text-sand mt-1">
+              Culture · Employee Engagement · Internal Communications · Events · Change Management
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5 no-print">
+            <button
+              type="button"
+              onclick="window.print()"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold border border-forest/25 dark:border-sand/40 bg-white dark:bg-forest hover:border-amber transition-colors"
+            >
+              <span>Print / Save PDF CV</span>
+              <span aria-hidden="true">⎙</span>
+            </button>
+            <a
+              href="https://www.linkedin.com/in/ryantanMY"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold bg-forest text-cream dark:bg-amber hover:bg-amber transition-colors"
+            >
+              <span>LinkedIn Profile</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Summary + Core Skills Tabular Matrix -->
+        <div class="grid lg:grid-cols-12 gap-8 py-10 border-b border-sand/40 dark:border-sand/20">
+          <div class="lg:col-span-4">
+            <h3 class="font-mono text-xs uppercase tracking-widest text-amber mb-2">Professional Summary</h3>
+            <p class="text-sm text-forest/80 dark:text-cream/85 leading-relaxed">
+              Culture, Employee Engagement and Internal Communications leader with 13+ years of experience driving employee experience, organisational culture and strategic engagement across regional and high-growth organisations. Proven track record in leading cross-functional initiatives, building scalable culture programmes, and delivering impactful employee experiences across physical and digital channels. Currently leading regional culture initiatives, internal communications and AI adoption change management at Capital A.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8">
+            <h3 class="font-mono text-xs uppercase tracking-widest text-amber mb-3">Core Skills Matrix</h3>
+            <div class="overflow-hidden rounded-2xl border border-sand/45 dark:border-sand/25 bg-white dark:bg-forest">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <tbody class="divide-y divide-sand/30 dark:divide-sand/20">
+                  <tr>
+                    <th class="py-3.5 px-4 sm:px-5 font-semibold text-forest dark:text-cream bg-cream/45 dark:bg-forest-elevated/60 w-44 align-top">
+                      Culture &amp; People
+                    </th>
+                    <td class="py-3.5 px-4 sm:px-5 text-forest/85 dark:text-cream/85">
+                      Employee Engagement · Organisational Culture · Change Management · AI Adoption · Internal Communications · Onboarding Optimization · Employee Wellness Programs · Mentoring &amp; Coaching
+                    </td>
+                  </tr>
+                  <tr>
+                    <th class="py-3.5 px-4 sm:px-5 font-semibold text-forest dark:text-cream bg-cream/45 dark:bg-forest-elevated/60 align-top">
+                      Events &amp; Production
+                    </th>
+                    <td class="py-3.5 px-4 sm:px-5 text-forest/85 dark:text-cream/85">
+                      Event Conceptualisation · Event Production &amp; Management · Virtual &amp; Hybrid Broadcast Events · Esports Tournament Management (MPL, LoL, CODM, Free Fire) · 360-Degree Event Marketing · Nationwide Roadshows
+                    </td>
+                  </tr>
+                  <tr>
+                    <th class="py-3.5 px-4 sm:px-5 font-semibold text-forest dark:text-cream bg-cream/45 dark:bg-forest-elevated/60 align-top">
+                      Strategy &amp; Ops
+                    </th>
+                    <td class="py-3.5 px-4 sm:px-5 text-forest/85 dark:text-cream/85">
+                      Project Management · Stakeholder Management · Partnership Negotiation · Replicable SOP Development · Regional Multi-Market Coordination · Vendor &amp; Brand Partnerships
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Tabular Work History -->
+        <div class="py-10 border-b border-sand/40 dark:border-sand/20">
+          <h3 class="font-mono text-xs uppercase tracking-widest text-amber mb-5">Professional Experience</h3>
+          <div class="overflow-x-auto rounded-2xl border border-sand/45 dark:border-sand/25 bg-white dark:bg-forest shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-sand/40 dark:border-sand/25 bg-cream/60 dark:bg-forest-elevated text-[11px] font-mono uppercase tracking-wider text-forest/75 dark:text-sand">
+                  <th class="py-3.5 px-4 sm:px-6 w-44">Tenure</th>
+                  <th class="py-3.5 px-4 sm:px-6 w-64">Role &amp; Organisation</th>
+                  <th class="py-3.5 px-4 sm:px-6">Key Mandates, Programmes &amp; Impact</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-sand/30 dark:divide-sand/20 text-xs sm:text-sm">
+                <!-- Capital A -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-amber font-medium whitespace-nowrap">Jan 2024 – Present</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Culture &amp; Internal Communications Manager</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">Capital A (AirAsia)</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• <strong>Change Management &amp; AI Adoption:</strong> Lead company-wide AI adoption change management (from 2026) via roadshows, department use-case mapping, tracking, and internal content — driving a <strong>+20% adoption increase</strong> across the group.</p>
+                    <p>• <strong>Regional Culture &amp; Allstars Clubs SOP:</strong> Lead multi-market regional culture alignment; initiated Allstars Clubs (employee-run sports clubs) in Malaysia with a replicable regional SOP.</p>
+                    <p>• <strong>Wellness, Skytrax &amp; Brand Partnerships:</strong> Delivered fitness, mental health &amp; financial literacy programmes, regional cycling/futsal/badminton meets, internal Skytrax celebration, bi-weekly onboarding optimization, UM student mentorship, and brand partnerships with <strong>moomoo, Tesla, Sime Darby &amp; LG</strong>.</p>
+                  </td>
+                </tr>
+
+                <!-- CARSOME -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Feb 2023 – Dec 2023</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Manager, People &amp; Culture (Culture &amp; Engagement)</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">CARSOME</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Conceptualised and led the <strong>1CARSOME Tour</strong>, a nationwide employee engagement roadshow connecting frontline colleagues across Malaysia.</p>
+                    <p>• Facilitated on-ground engagement activities and 1-to-1 listening sessions to surface local workplace challenges and elevate frontline employee experience.</p>
+                    <p>• Developed standardized engagement SOPs alongside departmental engagement, festive celebrations, and company town halls.</p>
+                  </td>
+                </tr>
+
+                <!-- Shopee People Team -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Oct 2020 – Nov 2022</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Assistant Manager, Employee Engagement &amp; Internal Comms Lead</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">Shopee (People Team)</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Promoted to Assistant Manager to lead the entire Employee Engagement and Internal Communications team.</p>
+                    <p>• Organised flagship online &amp; offline experiences including the <strong>Building Resilience talk with Nick Vujicic</strong>, annual comedy night with <strong>Harith Iskander &amp; Douglas Lim</strong>, and internal CODM &amp; Free Fire esports tournaments.</p>
+                    <p>• Oversaw thematic office activations, WFH care packages, L&amp;D leadership engagement, <strong>ShopeeFit</strong> weekly virtual fitness, and brand-partnered gifts (<strong>Chef Wan, Pestle &amp; Mortar, KeepCup, P&amp;G</strong>).</p>
+                  </td>
+                </tr>
+
+                <!-- Shopee Marketing Events -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Nov 2019 – Oct 2020</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Senior Associate, Marketing &amp; Corporate Comms (Events)</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">Shopee</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Planned and managed high-visibility on-ground events and live campaign broadcasts aligned with Shopee’s signature online shopping festivals.</p>
+                    <p>• Supported cross-functional stakeholders on end-to-end event logistics, vendor procurement, and production operations.</p>
+                  </td>
+                </tr>
+
+                <!-- eGG Network -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Jan 2018 – Nov 2019</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Manager, Events &amp; Campaign Management</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">eGG Network</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Planned and executed the <strong>Mobile Legends Professional League (MPL) MY &amp; SG</strong> — the region’s premier Mobile Legends league — up to Season 4.</p>
+                    <p>• Conceptualised client esports tournaments and managed eGG Network’s social content strategy for the local gaming audience.</p>
+                  </td>
+                </tr>
+
+                <!-- Garena -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Feb 2015 – Jun 2016</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Senior Associate, League of Legends Esports</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">Garena Online</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Kickstarted Malaysia’s grassroots League of Legends competitive ecosystem through the nationwide Weekend Cup series and Worlds viewing parties.</p>
+                    <p>• Partnered closely with LoL game operations and Riot Games to grow local competitive participation.</p>
+                  </td>
+                </tr>
+
+                <!-- GroupM -->
+                <tr class="hover:bg-cream/25 dark:hover:bg-forest-elevated/40 transition-colors">
+                  <td class="py-5 px-4 sm:px-6 align-top font-mono text-xs text-forest/70 dark:text-sand whitespace-nowrap">Dec 2012 – Oct 2014</td>
+                  <td class="py-5 px-4 sm:px-6 align-top">
+                    <div class="font-semibold text-forest dark:text-cream">Executive, Activation</div>
+                    <div class="text-xs text-forest/70 dark:text-sand mt-0.5">GroupM</div>
+                  </td>
+                  <td class="py-5 px-4 sm:px-6 align-top space-y-1.5 text-forest/85 dark:text-cream/85">
+                    <p>• Executed nationwide on-ground brand marketing activations for global FMCG and automotive/lifestyle clients; crafted winning commercial pitch proposals.</p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Education Row -->
+        <div class="pt-10 grid sm:grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-white dark:bg-forest border border-sand/40 dark:border-sand/25">
+            <span class="font-mono text-[11px] text-amber uppercase">Graduated 2012</span>
+            <h4 class="font-semibold text-base text-forest dark:text-cream mt-1">Bachelor of Hospitality and Tourism Management (Hons)</h4>
+            <p class="text-xs text-forest/70 dark:text-sand mt-0.5">Taylor’s University, Malaysia</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-forest border border-sand/40 dark:border-sand/25">
+            <span class="font-mono text-[11px] text-forest/60 dark:text-sand uppercase">2007</span>
+            <h4 class="font-semibold text-base text-forest dark:text-cream mt-1">Sijil Pelajaran Malaysia (SPM)</h4>
+            <p class="text-xs text-forest/70 dark:text-sand mt-0.5">SMK Bandar Baru Sri Petaling</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER ("CURTAIN CALL")                                               -->
+  <!-- ===================================================================== -->
+  <footer class="bg-forest text-cream border-t border-sand/25 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <span class="font-mono text-[11px] uppercase tracking-widest text-sand">Curtain Call · Let’s Create Together</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-cream mt-1">Ready to elevate your next culture moment?</h2>
+        <p class="text-xs sm:text-sm text-sand mt-2">
+          Kuala Lumpur, Malaysia · <a href="tel:+60166983996" class="hover:text-cream underline">+60 16 698 3996</a> · <a href="mailto:tanjinkuan90@gmail.com" class="hover:text-cream underline">tanjinkuan90@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <a href="mailto:tanjinkuan90@gmail.com?subject=Culture%20%26%20Engagement%20Conversation%20—%20Ryan%20Tan" class="px-5 py-2.5 rounded-full bg-amber text-cream text-xs font-semibold hover:bg-amber-glow transition-colors">
+          Email Ryan
+        </a>
+        <a href="https://www.linkedin.com/in/ryantanMY" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-sand/40 text-cream text-xs font-semibold hover:border-cream transition-colors">
+          LinkedIn ↗
+        </a>
+        <a href="https://photos.google.com/share/AF1QipM0EKaPldtUQBzaoKhUnI-M2wcbAGAwvvkZFWWL7kN3FbEjQjertdHOABFWdPJV0A?key=Zm5rWGNmUmR1d1Rra1EwSGhWTEZZZ3VpaFk0M013" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-sand/40 text-sand text-xs font-semibold hover:text-cream transition-colors">
+          Google Photos Archive (423) ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX MODAL FOR EVENT GALLERY                                      -->
+  <!-- ===================================================================== -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-forest-deep/90 backdrop-blur-md p-4 sm:p-6">
+    <div class="relative w-full max-w-5xl rounded-3xl bg-forest text-cream border border-sand/30 shadow-2xl overflow-hidden grid lg:grid-cols-12">
+      <button
+        id="lbClose"
+        type="button"
+        aria-label="Close lightbox"
+        class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-forest-deep/80 hover:bg-amber text-cream flex items-center justify-center border border-sand/30 transition-colors"
+      >
+        ✕
+      </button>
+
+      <!-- Image Stage -->
+      <div class="lg:col-span-8 bg-forest-deep flex items-center justify-center relative min-h-[280px] sm:min-h-[440px] max-h-[75vh]">
+        <img id="lbImg" src="" alt="" referrerpolicy="no-referrer" class="max-h-[72vh] w-auto object-contain" />
+        <button id="lbPrev" type="button" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-forest-deep/80 hover:bg-amber text-cream border border-sand/30 flex items-center justify-center transition-colors">‹</button>
+        <button id="lbNext" type="button" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-forest-deep/80 hover:bg-amber text-cream border border-sand/30 flex items-center justify-center transition-colors">›</button>
+      </div>
+
+      <!-- Metadata Sidebar -->
+      <div class="lg:col-span-4 p-6 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span id="lbCompany" class="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-amber text-cream"></span>
+            <span id="lbDate" class="font-mono text-xs text-sand"></span>
+          </div>
+          <h3 id="lbTitle" class="font-serif text-2xl sm:text-3xl text-cream leading-snug"></h3>
+          <p id="lbDesc" class="text-xs sm:text-sm text-cream/80 leading-relaxed"></p>
+          <div id="lbLocation" class="font-mono text-[11px] text-sand"></div>
+          <div id="lbTags" class="flex flex-wrap gap-1.5 pt-2"></div>
+        </div>
+
+        <div class="pt-4 border-t border-sand/20 flex items-center justify-between gap-2">
+          <span id="lbCounter" class="font-mono text-[11px] text-sand"></span>
+          <a
+            id="lbOriginalLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-cream hover:text-amber-glow underline"
+          >
+            <span>Open in Google Photos</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIP PASS QUICK-CONTACT MODAL                                          -->
+  <!-- ===================================================================== -->
+  <div id="passModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-forest-deep/80 backdrop-blur-sm p-4">
+    <div class="relative w-full max-w-md rounded-3xl bg-cream-soft dark:bg-forest text-forest dark:text-cream border border-sand/50 p-6 sm:p-7 shadow-2xl">
+      <button id="closePassBtn" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full border border-sand/40 flex items-center justify-center text-xs hover:bg-amber hover:text-cream transition-colors">✕</button>
+      <span class="font-mono text-[11px] uppercase tracking-widest text-amber">VIP Backstage Contact Pass</span>
+      <h3 class="font-serif text-3xl mt-1">Ryan Tan</h3>
+      <p class="text-xs text-forest/75 dark:text-sand mt-0.5">Culture &amp; Internal Communications Manager · Kuala Lumpur</p>
+
+      <div class="mt-5 space-y-2.5 font-mono text-xs">
+        <div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-forest-deep/60 border border-sand/35">
+          <span>tanjinkuan90@gmail.com</span>
+          <button type="button" id="copyEmailModal" class="px-2 py-1 rounded bg-amber text-cream text-[10px]">COPY</button>
+        </div>
+        <a href="tel:+60166983996" class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-forest-deep/60 border border-sand/35 hover:border-amber transition-colors">
+          <span>+60 16 698 3996</span>
+          <span class="text-amber">CALL ↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ryantanMY" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-forest-deep/60 border border-sand/35 hover:border-amber transition-colors">
+          <span>linkedin.com/in/ryantanMY</span>
+          <span class="text-amber">OPEN ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Copy Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-300 px-4 py-2.5 rounded-full bg-forest text-cream dark:bg-amber text-xs font-mono shadow-lg border border-sand/30">
+    Copied tanjinkuan90@gmail.com to clipboard
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT STATE & INTERACTIVITY                              -->
+  <!-- ===================================================================== -->
+  <script>
+    const ALBUM_BASE = 'https://photos.google.com/share/AF1QipM0EKaPldtUQBzaoKhUnI-M2wcbAGAwvvkZFWWL7kN3FbEjQjertdHOABFWdPJV0A';
+    const ALBUM_KEY = 'Zm5rWGNmUmR1d1Rra1EwSGhWTEZZZ3VpaFk0M013';
+    const albumPhotoLink = (photoId) =>
+      photoId ? `${ALBUM_BASE}/photo/${photoId}?key=${ALBUM_KEY}` : `${ALBUM_BASE}?key=${ALBUM_KEY}`;
+
+    // -------------------------------------------------------------------------
+    // 1. CAREER TIMELINE DATA (2012 - PRESENT)
+    // -------------------------------------------------------------------------
+    const TIMELINE_DATA = [
+      {
+        id: 'capital-a',
+        period: 'Jan 2024 – Present',
+        company: 'Capital A (AirAsia)',
+        role: 'Culture & Internal Communications Manager',
+        location: 'RedQ, Sepang & Regional Markets',
+        archiveCount: '158 Portfolio Captures',
+        headline: 'Driving Regional Allstars Culture, Sports Club SOPs & Group-Wide AI Adoption',
+        events: [
+          'Company-wide AI Adoption Roadshows & Use-Case Labs (2026 mandate)',
+          'Internal SKYTRAX World Airline Awards Celebration @ RedQ',
+          'Allstars Sports Clubs (Badminton, Langkawi Cycling, Futsal & Dink Arena Pickleball)',
+          'Allstars CNY 2024/2025, Hari Malaysia & Special Guest Javier Saviola Welcome',
+          'Employee Wellness Suite (Sunway Medical Screening, Mental Health & Financial Literacy)'
+        ],
+        challenge: 'Aligning sub-cultures across diverse aviation and digital entities (AirAsia, AirAsia MOVE, Teleport) while introducing transformative AI workflows without change fatigue.',
+        solution: 'Built a replicable club SOP empowering employee-led Allstars communities, paired high-trust brand partnerships (Tesla, moomoo, Sime Darby, LG) with continuous bi-weekly onboarding feedback loops, and localized AI adoption champions.',
+        metrics: [
+          { value: '+20%', label: 'Group AI Adoption Target' },
+          { value: '4+ Tier-1', label: 'Brand Partners Signed' },
+          { value: 'Bi-Weekly', label: 'Onboarding Loop' },
+          { value: 'Regional', label: 'Replicable Club SOP' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczNGwf68YIQzUCDCtdIAufeUAU3FkN8J-JffLfE7XgiUp_v60efeg0ckqbvzb-oMDi5SbH3WHnHcb-e2b1msoGLk-H9aSwRbMo_9m1mmoXm0iEi9C78fLRzZryMZuz2bj5uz1S3sW7RDoiL_WcqaYBKNlg=w1000',
+        heroCaption: 'RedQ Atrium LED Stage — Welcoming Javier Saviola to the Home of the Allstars (Apr 2026)'
+      },
+      {
+        id: 'carsome',
+        period: 'Feb 2023 – Dec 2023',
+        company: 'CARSOME',
+        role: 'Manager, People & Culture (Culture & Engagement)',
+        location: 'Nationwide across Malaysia',
+        archiveCount: 'Nationwide Tour Case Study',
+        headline: 'Bridging HQ & Distributed Frontliners Through the 1CARSOME Nationwide Tour',
+        events: [
+          '1CARSOME Tour — Nationwide Frontline Employee Engagement Roadshow',
+          'On-ground 1-to-1 Frontline Listening Circles & Experience Audits',
+          'Company-Wide Town Halls, Departmental Offsites & Festive Celebrations'
+        ],
+        challenge: 'Frontline inspection center and retail colleagues across Malaysia felt disconnected from headquarters communications and standardized culture programmes.',
+        solution: 'Conceptualised and personally led the 1CARSOME Tour on the ground across states — pairing festive engagement with structured 1-to-1 listening sessions and codifying streamlined engagement SOPs.',
+        metrics: [
+          { value: 'Nationwide', label: '1CARSOME Tour Reach' },
+          { value: '1-to-1', label: 'Frontline Pulse Sessions' },
+          { value: 'SOPs', label: 'Standardised Playbooks' }
+        ],
+        heroImg: '',
+        heroCaption: '1CARSOME Tour (2023) — Nationwide frontline engagement initiative across Malaysia'
+      },
+      {
+        id: 'shopee-people',
+        period: 'Oct 2020 – Nov 2022',
+        company: 'Shopee',
+        role: 'Assistant Manager, Employee Engagement & Internal Comms Lead',
+        location: 'Kuala Lumpur, Malaysia',
+        archiveCount: '110+ Portfolio Captures',
+        headline: 'Leading the Entire Engagement & Internal Comms Team Through Hypergrowth',
+        events: [
+          'Building Resilience Global Guest Talk with Nick Vujicic',
+          'Annual Comedy Night featuring Harith Iskander & Douglas Lim',
+          'Internal CODM & Free Fire Esports Championships',
+          'ShopeeFit Weekly Virtual Fitness & Pandemic WFH Care Packages',
+          '11.11, 12.12 Birthday, Raya & Deepavali Bespoke Brand Gift Campaigns'
+        ],
+        challenge: 'Sustaining morale, leadership alignment, and human connection for thousands of hypergrowth e-commerce employees transitioning rapidly between lockdown WFH and hybrid return-to-office.',
+        solution: 'Promoted to lead the entire Engagement & Internal Comms team; pivoted seamlessly to broadcast-grade virtual talks, weekly ShopeeFit classes, L&D leadership labs, and curated gifts with KeepCup, Chef Wan, Pestle & Mortar, and P&G.',
+        metrics: [
+          { value: 'Promoted', label: 'Team Lead Mandate' },
+          { value: 'Weekly', label: 'ShopeeFit Virtual Wellness' },
+          { value: '6+ Brands', label: 'Curated Employee Gifts' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczM5Q54CZI5fuuY3cDZSp_j0aDA-tiNrwsJJtXV6RKUz7gyA2xHKC933l_wTbogIJUWxJ157HJsycI2FZBIUqvh-MGrZ3N_qWrj67BooA2DdiWD3LbhIQwQDzYfpvqhcrsquE-OFVMjRrJeS9J0bCHra-w=w1000',
+        heroCaption: 'Shopee 12.12 Birthday Sale Office Lobby Marquee Installation (Dec 2021)'
+      },
+      {
+        id: 'shopee-mktg',
+        period: 'Nov 2019 – Oct 2020',
+        company: 'Shopee',
+        role: 'Senior Associate, Marketing & Corporate Comms (Events)',
+        location: 'Kuala Lumpur & Selangor',
+        archiveCount: '27+ Portfolio Captures',
+        headline: 'Translating Mega Online Shopping Campaigns Into Live Broadcasts & Activations',
+        events: [
+          'Shopee Flip & Match Live Television/Stream Studio Production',
+          'Shopee Mall × Shell Brand Partner Summit & Briefing',
+          'Shopee CNY 2020 & 10.10 Mega Campaign On-Ground Activations'
+        ],
+        challenge: 'Synchronizing complex physical production timelines, studio broadcast crews, and procurement workflows with fast-moving mega-sale campaign calendars.',
+        solution: 'Managed end-to-end vendor procurement, studio control-room run-of-show, and partner activations bridging commercial marketing and internal stakeholders.',
+        metrics: [
+          { value: 'Live TV', label: 'Broadcast Control Production' },
+          { value: '360°', label: 'Online-to-Offline Sync' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczMpsPFGxGhxytvORcSxaYPMZT6nXOaFzui4ZJHNUDj5-Zw9-F209qIXyPS0bJgdZhA8kfOeuQdcT9U7XChH2wox5YpKm6YMZKzVC5vaZdochVuDfXdiKtPqOvD-1M9F4InunuqjXTGHLuNJluAMD1UcdQ=w1000',
+        heroCaption: 'Shopee Flip & Match Live Broadcast Studio Control Room, Seri Kembangan (Jun 2020)'
+      },
+      {
+        id: 'egg-network',
+        period: 'Jan 2018 – Nov 2019',
+        company: 'eGG Network',
+        role: 'Manager, Events & Campaign Management',
+        location: 'Malaysia & Singapore',
+        archiveCount: '40 Portfolio Captures',
+        headline: 'Producing Southeast Asia’s Flagship Mobile Legends Professional League (MPL)',
+        events: [
+          'Mobile Legends Professional League (MPL) MY & SG — up to Season 4',
+          'Panoramic Mall Atrium Esports Arenas & Client Brand Tournaments',
+          'Partners in Esports Sponsor Ecosystems (GoPro, Grab, Armaggeddon, Facebook Gaming)'
+        ],
+        challenge: 'Elevating mobile esports into a mainstream spectator entertainment product capable of filling mall atriums while meeting live broadcast standards across MY & SG.',
+        solution: 'Directed tournament staging, sponsor integrations, player media days, and localized gamer social content across four consecutive seasons of MPL.',
+        metrics: [
+          { value: '4 Seasons', label: 'MPL MY & SG Produced' },
+          { value: 'MY + SG', label: 'Cross-Border League' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczOXYnXT04grRFDypTRGtYkkKLi8ZJIxY_3JWK9Czi895tBehlSVGn4WYlfdr7tq-DFrJA5jXH6XnTeYP3ImGq11Rr-CHfuXXZkfGPsAny1-Uuls0nxKhfuj-OPbp0yXUuBkayO6hkpn9TuUK0CnYOQFoQ=w1000',
+        heroCaption: 'MPL MY & SG Season 4 Official Stage Backdrop — eGG Network × Moonton (Oct 2019)'
+      },
+      {
+        id: 'garena',
+        period: 'Feb 2015 – Jun 2016',
+        company: 'Garena Online',
+        role: 'Senior Associate, League of Legends Esports',
+        location: 'Petaling Jaya & Nationwide MY',
+        archiveCount: '40 Portfolio Captures',
+        headline: 'Igniting Malaysia’s Grassroots League of Legends Competitive Scene',
+        events: [
+          'League of Legends Grassroots Weekend Cup Series',
+          'LoL World Championship 2015 Finals Viewing Party ("Worlds in Astro")',
+          'Garena × Hotlink "Rule The Game" Cosplay Street Roadshows'
+        ],
+        challenge: 'Building a structured, recurring competitive pathway from scratch for amateur cybercafe teams across Malaysia.',
+        solution: 'Launched the recurring Weekend Cup circuit in close collaboration with Riot Games and LoL game ops, culminating in packed Worlds viewing parties and telco co-branded roadshows.',
+        metrics: [
+          { value: 'Grassroots', label: 'Weekend Cup Circuit' },
+          { value: 'Riot + Astro', label: 'Broadcast & Game Ops Sync' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczNBXYbz3w8T-vxvbfPqSVEp6wasBGdtT6xSb437mKxvkWRYYPsojzmBCjafn1GbyOYW6PBwe9YeH4qtve33DhsxYGZi8L_V5NyIy1pIsuRyXkxWNiIDaYPjdNvDzq79T5YWDNZ_MX2rLPdywuttgssPGw=w1000',
+        heroCaption: 'Garena × Hotlink League of Legends Cosplay Roadshow Activation (Apr 2015)'
+      },
+      {
+        id: 'groupm',
+        period: 'Dec 2012 – Oct 2014',
+        company: 'GroupM',
+        role: 'Executive, Activation',
+        location: 'Kuala Lumpur & Nationwide MY',
+        archiveCount: '48 Portfolio Captures',
+        headline: 'High-Footfall On-Ground Brand Activations for Global Icons',
+        events: [
+          'Infiniti Red Bull Racing F1 Mall Concourse Showcase',
+          'Fitness First × Nestlé MILO Cereal 5KM Fun Run',
+          'LUX Fragrance Experiential Photo Booths, Sunsilk Roving Truck & Pringles Sampling'
+        ],
+        challenge: 'Turning fleeting mall and street foot-traffic into measurable brand trials across diverse FMCG, fitness, and motorsport clients.',
+        solution: 'Combined hospitality-trained guest flow with tactile roving trucks, mascot street teams, and custom pitch concepts.',
+        metrics: [
+          { value: '5+ Global', label: 'Blue-Chip Brand Clients' },
+          { value: 'End-to-End', label: 'Pitch to Street Execution' }
+        ],
+        heroImg: 'https://lh3.googleusercontent.com/pw/AP1GczP6gerQnMDfrnZXOUUMy-OKVfUWzQbfCGrq3lJHf76K8fgUBM3bqLyM56SWfR04ef32CgJkqrSBFJ_hkOdEvtwcQlR6RDtqIIPIQFTrAT8FLN2jsFyo6eK1SuuX9_jGywp8TNMGk_JAEEFVMh-WvxSeag=w1000',
+        heroCaption: 'Infiniti Red Bull Racing Mall Concourse Activation (Jul 2013)'
+      }
+    ];
+
+    // -------------------------------------------------------------------------
+    // 2. CATEGORIZED GOOGLE PHOTOS PORTFOLIO ITEMS (35 REAL + 1 CASE STUDY)
+    // -------------------------------------------------------------------------
+    const GALLERY_ITEMS = [
+      {
+        idx: 1,
+        date: '2026-05-09',
+        displayDate: 'May 2026',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars Badminton Tournament 2026',
+        location: 'Selangor · Court 9 Arena',
+        tags: ['Corporate Teambuilding', 'Sports & Wellness'],
+        desc: 'Group tournament finale uniting cross-entity Allstars players under the employee-run Allstars Sports Clubs SOP.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczO4JrkGTtf6OGzmJs_Zv7RucdM8wqII10SLzVop18nTIkQofqJeMZ638SffmyGelMW5JiQj50RHBqj-9LBCWwKiZnz0T2ihi_h5BQ_5WDek0sX6DPrNdHpjEMoRpkJ8bOfadON3QBWGP1afckL0aHuBBg',
+        photoId: 'AF1QipPoI4oHG6ZagW-auRNMLXtw0YdbIOLraqSthIUY'
+      },
+      {
+        idx: 2,
+        date: '2026-04-27',
+        displayDate: 'Apr 2026',
+        company: 'Capital A (AirAsia)',
+        title: 'Welcome Javier Saviola to RedQ Town Hall',
+        location: 'RedQ, Sepang',
+        tags: ['Town Halls & Talks', 'Brand Partnerships'],
+        desc: 'Main atrium LED stage production welcoming Argentine & FC Barcelona football icon Javier Saviola to RedQ, Home of the Allstars.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNGwf68YIQzUCDCtdIAufeUAU3FkN8J-JffLfE7XgiUp_v60efeg0ckqbvzb-oMDi5SbH3WHnHcb-e2b1msoGLk-H9aSwRbMo_9m1mmoXm0iEi9C78fLRzZryMZuz2bj5uz1S3sW7RDoiL_WcqaYBKNlg',
+        photoId: 'AF1QipNpS3dkiMdAb8rK0dCfK553xYaca5jUrlDBeDTa'
+      },
+      {
+        idx: 3,
+        date: '2026-04-17',
+        displayDate: 'Apr 2026',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars Hari Raya Festive Lounge',
+        location: 'Kuala Lumpur',
+        tags: ['Festive & Culture', 'Corporate Teambuilding'],
+        desc: 'Warm ketupat and neon crescent spatial transformation creating an inviting Aidilfitri gathering hub for colleagues.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNx-mMqgCQKctRHYHq5IdF7HmepztsLSnstEw7dXYoFdJO6yj3M6Twt4gniZkn6VeDG81z4VNQtvcW3PEnwr4o4H61agY8HyhMcH1Yb4Z1-ddwQdHsskd6D7sxv3cyOuL-7qhMzvsBhao5Sv6M_TJeWsg',
+        photoId: 'AF1QipNcGiUADnN9XASK3YLM0LfWn8E5zV1kosKwiOUI'
+      },
+      {
+        idx: 26,
+        date: '2025-06-17',
+        displayDate: 'Jun 2025',
+        company: 'Capital A (AirAsia)',
+        title: 'Internal SKYTRAX World Airline Awards Celebration',
+        location: 'RedQ, Sepang',
+        tags: ['Town Halls & Talks', 'Festive & Culture'],
+        desc: 'Planned, coordinated, and executed the internal celebration honouring Allstars for AirAsia’s consecutive SKYTRAX triumph.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMocFBQRFAFrtDO-L5kumNI0hTN3VCv79qh_g3atDA0SGS9N0f8wS_kwHw-aI7HwJFD91kevUG1HotAfc0nKEQJ7xFW5pHjXuOrGahLy681XwHYzVYScJGl_eEG7GVlMO4uCzFHgyD0d5Oiz4QfW6kwVw',
+        photoId: ''
+      },
+      {
+        idx: 30,
+        date: '2025-02-12',
+        displayDate: 'Feb 2025',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars Chinese New Year 2025 Celebration',
+        location: 'RedQ, Sepang',
+        tags: ['Festive & Culture', 'Town Halls & Talks'],
+        desc: 'Full-scale festive town hall celebration uniting regional leaders and Allstars with cultural performances and lou sang.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNEQZjtbPnfoSgir50jvmJZ5SVmwQ1ptIHsMWvQnIodBfOyju9l5up5QdzZBFXNAJzEXIoCbVkd3DOgQhbvv1UGWGLUG_sV-CnjzPeCoHTx-nv1p7jmCaySx_kdcZe338WWao-9Ze__YsQOOLsK2pnyBg',
+        photoId: ''
+      },
+      {
+        idx: 37,
+        date: '2025-01-23',
+        displayDate: 'Jan 2025',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars "Dare to Dream" × Dink Arena Pickleball',
+        location: 'Selangor',
+        tags: ['Sports & Wellness', 'Corporate Teambuilding', 'Brand Partnerships'],
+        desc: 'Custom-branded Allstars pickleball club activation expanding employee-led wellness and social sport communities.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNNilhawPT8zMSTxCtm7gzVhF-qaAXNtJoDGoo8500lYymhT9mxntL2DCOLHHGTf23I9pZkDWHjxjPmzQZV6ElWKhr96ohFZ6AiSmT_wMKJjgf5PGnJzjveMzviCx2JvcCtxwHvT0jzrnlE0XA77P8mXQ',
+        photoId: 'AF1QipPg-tOcjGZuVJzvdUG6O70KW-Rh1a_EZJjUoVbC'
+      },
+      {
+        idx: 73,
+        date: '2024-10-09',
+        displayDate: 'Oct 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'Sunway Medical Preventative Health Screening',
+        location: 'Kuala Lumpur Office',
+        tags: ['Sports & Wellness', 'Brand Partnerships'],
+        desc: 'On-site employee wellness programme bringing complimentary Sunway Medical Centre health checks directly to staff.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNiMPB8HFeRSjDgHLgxm6wMT6mEYBetyJ-mAlUnQwPi8dL-Pzm0kdrBX1bS44xbSsG1YOi1M6zXv46W7tS66xuSL8ofP5qZwHG0WNXggQEmEHlW10R6qMRsGhnAJozqR35c_w3AeLyMHK4r39-uDhhxTA',
+        photoId: 'AF1QipPsXXaGfCs21xgLqOISc7wQw9_UyRix9YFr4rTU'
+      },
+      {
+        idx: 85,
+        date: '2024-09-12',
+        displayDate: 'Sep 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'Hari Malaysia: "Kenangan Malaysia Bersama AirAsia"',
+        location: 'RedQ, Sepang',
+        tags: ['Festive & Culture', 'Corporate Teambuilding'],
+        desc: 'Bespoke visual props, storytelling booths, and Malaysia Day cultural engagement celebrating unity across markets.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczP8B_iV8Y38HWtPdkWyF940e1f3muvzzz09PN4HhqSGSSDClUoJ1so8eSR6UmfEMV6xPYsaFsHK3Cu23ehWl8s9Btc6Za0R1aUUgEk_LJ409LMWmzmVUSUAJeR0INci4AO-qmQHNRE8xKTpkCGjaDrPDg',
+        photoId: 'AF1QipOunHHcAC8KZS7Qcaq3M_NS_iami9UM8XvxQXp8'
+      },
+      {
+        idx: 97,
+        date: '2024-09-03',
+        displayDate: 'Sep 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'AirAsia MOVE × Kasut Marketplace Staff Perks Bazaar',
+        location: 'Redstation, KL',
+        tags: ['Brand Partnerships', 'Roadshows & Activations'],
+        desc: 'Exclusive internal staff perks activation delivering up to 70% employee benefits through partner negotiation.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNreYhk1ijdVBsaUM0mG5ei7-3KSfzVEP_LrfrpN2yoNsxyEoDPFITcpqDWEU0AaUaokT6X5HXZdf5Xw-GSydpnCOZDNSqfegcHeGgx-QflhPNMvDTlDoEgapL7tL1aY_qNVZQpONBpMjfERLL5pDJ8Ug',
+        photoId: 'AF1QipOp89HR1qxp4WnSacsSnu40ujYitizXYkQ06Myq'
+      },
+      {
+        idx: 109,
+        date: '2024-06-25',
+        displayDate: 'Jun 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'AirAsia Rewards Atrium Spin-the-Wheel Activation',
+        location: 'RedQ, Sepang',
+        tags: ['Roadshows & Activations', 'Corporate Teambuilding'],
+        desc: 'Interactive midday atrium booth driving internal product advocacy and cross-entity camaraderie.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNrj8JP1y69iOqjUSepWJTcVeD-siXYCYlh8ci__68GJifXgka7xDFQocV6NXGJEyWSh4vSn9-jpGsHqv2Y_WNnE0TZ1LVlzhFu5govmvYVZYfrhizv6g7vPO0ynzg3_tPE1YdV59ksdldY3F5PW7qLCQ',
+        photoId: 'AF1QipPdJz3pr6v1v4ZPXd_POIjr4P7ogMn3x0L8bdIV'
+      },
+      {
+        idx: 137,
+        date: '2024-05-18',
+        displayDate: 'May 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars Sports Clubs Founding Badminton Meet',
+        location: 'TT Sports Centre, PJ',
+        tags: ['Sports & Wellness', 'Corporate Teambuilding'],
+        desc: 'Early blueprint tournament establishing the Allstars Clubs governance and regional SOP playbook.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczO06xDkTh08-5eGsgMwlpEbQZ9yk5voJNhYvgHbJTmbBV4ccVFY-dD_bEKX8rIaS_43gReecRwy7tz7Azxd1ZgW18uc3BtVZwAV0DCoWv_0p4xYusEbqfsmbD6L_e_2GBiBo-_il7FCb3aqWT2Uw-rxnw',
+        photoId: 'AF1QipOl5Ch1YskRjIvefUAXRNkUaZQp8r37mDiBjHbx'
+      },
+      {
+        idx: 151,
+        date: '2024-04-02',
+        displayDate: 'Apr 2024',
+        company: 'Capital A (AirAsia)',
+        title: '"Be Transparent" Organisational Values Installation',
+        location: 'RedQ, Sepang',
+        tags: ['Festive & Culture', 'Town Halls & Talks'],
+        desc: 'Tactile internal communications installation championing trust, candour, and group-wide cultural alignment.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMqn4gEGcz5t4dwaHKXy0ddAlKo7UpHvb17Gt0P5PGMuwEeP3g9mvjOxC1w3HP2QN98aoK-pAEJ92oEFTcb-ZMHWgshHErEqWCeNR--phCDBJh990C8RTR2WC_qtjD5r1TXYv1x-aYqCy0NqwXGABS4RQ',
+        photoId: 'AF1QipMa1dOIVfy-dgmj-mM4QRCzK0M0eHBHaQFCjPxa'
+      },
+      {
+        idx: 153,
+        date: '2024-02-23',
+        displayDate: 'Feb 2024',
+        company: 'Capital A (AirAsia)',
+        title: 'Allstars CNY 2024 Dragon Year Celebration',
+        location: 'RedQ, Sepang',
+        tags: ['Festive & Culture', 'Town Halls & Talks'],
+        desc: 'High-energy Dragon Year gathering marking Ryan’s first major RedQ celebration with Capital A.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNvpnUzjt9IZdW2rhgNsbM3Udp18XAOh5pQkvR9QsUZnTvmuHSAyG8hreZHrK8HB2NuGMAJbKHiiLZpEgtcWslpvsK2tK0CudOW9Dc8JoianXmSuFEjIk24lbNytnIWeb4YAcQjmJraHd5WaTQeEtDeeQ',
+        photoId: ''
+      },
+      {
+        idx: 158.5,
+        date: '2023-08-15',
+        displayDate: 'Feb – Dec 2023',
+        company: 'CARSOME',
+        title: '1CARSOME Tour — Nationwide Frontline Roadshow',
+        location: 'Nationwide across Malaysia',
+        tags: ['Roadshows & Activations', 'Town Halls & Talks', 'Corporate Teambuilding'],
+        desc: 'Conceptualised and led a nationwide frontline engagement tour with 1-to-1 listening circles, town halls, and standardized SOPs.',
+        imgBase: '',
+        photoId: '',
+        isCaseStudy: true
+      },
+      {
+        idx: 166,
+        date: '2022-11-11',
+        displayDate: 'Nov 2022',
+        company: 'Shopee',
+        title: 'Shopee 11.11 Big Sale Self-Photoshoot & Culture Stations',
+        location: 'Kuala Lumpur HQ',
+        tags: ['Festive & Culture', 'Corporate Teambuilding'],
+        desc: 'Multi-station office takeover energizing commercial and tech teams through the 11.11 peak campaign countdown.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczPHGDuTKpaK-yC3XaGXI7JfhD35fsIUYXZEZOhq87NPhmSGLsZcqwdG97HfOwIGjtDz263i757U7E-imfKj6heDqCheAqXJLod36u9Y-TogefPcgGauL_baiIKN8fzaR-BH3qBsWVs7PUri63txrwYp1Q',
+        photoId: 'AF1QipO3W1bsl-sOre40M6xknjH5Elf5wlCqiWzbDExu'
+      },
+      {
+        idx: 191,
+        date: '2021-12-12',
+        displayDate: 'Dec 2021',
+        company: 'Shopee',
+        title: 'Shopee × SeaMoney 12.12 "Pick-Me-Up" Meal Experience',
+        location: 'Kuala Lumpur HQ',
+        tags: ['Festive & Culture', 'Brand Partnerships'],
+        desc: 'Custom-packaged breakfast and meal drops fuelling hundreds of campaign war-room staff during the 12.12 Birthday Sale.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczPWTxh0ARcsMUUL8dRdMpX--2JqkL5V_pXlI-BsW7hhft4vxKE2hgHvkm9Mnd4-0HAxAoE0h1AtYL1HCsMm3sKz57y52secVzQ5tSbUn3svVyNew4_YsqOGcHoBndp_YIDaHiPRrAWoM6n7ucL5t2XU-w',
+        photoId: 'AF1QipNjc6Gjaa8xM7pojLZrIqKnK5zlo-f7SkYmdk0C'
+      },
+      {
+        idx: 205,
+        date: '2021-12-03',
+        displayDate: 'Dec 2021',
+        company: 'Shopee',
+        title: 'Shopee 12.12 Illuminated Balloon Marquee Lobby',
+        location: 'Bangsar South / KL',
+        tags: ['Festive & Culture'],
+        desc: 'Signature architectural balloon-filled marquee installation transforming the corporate lobby into a celebratory stage.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczM5Q54CZI5fuuY3cDZSp_j0aDA-tiNrwsJJtXV6RKUz7gyA2xHKC933l_wTbogIJUWxJ157HJsycI2FZBIUqvh-MGrZ3N_qWrj67BooA2DdiWD3LbhIQwQDzYfpvqhcrsquE-OFVMjRrJeS9J0bCHra-w',
+        photoId: 'AF1QipMx6QBz-ItCRQU2bXOAVB8XlU7c3SbFJ3B9lStE'
+      },
+      {
+        idx: 215,
+        date: '2021-11-02',
+        displayDate: 'Nov 2021',
+        company: 'Shopee',
+        title: 'Shopee & SeaMoney Deepavali "Festival of Lights" Box',
+        location: 'Kuala Lumpur',
+        tags: ['Festive & Culture', 'Brand Partnerships'],
+        desc: 'Thoughtfully curated festive gifting experience delivered to employees across Shopee and SeaMoney.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczPu_IWuGQVHSJglKy4nMh7szPu9Ng7zLsuAnhNJGsgVXcrCe48h28Ix1gKlEXLp082cFMnToW_5GnZJPYq-FP8ZFVBHJm2Y0JmOs3fzVYIcYbgq3B5blZRUuDpEtD9WeyMAGzBAfjn28hkYbYlo3KOwuQ',
+        photoId: 'AF1QipOBCZxUQeFM2_xO9nfWqfQZBAOCm64r09C-NMNY'
+      },
+      {
+        idx: 225,
+        date: '2021-05-24',
+        displayDate: 'May 2021',
+        company: 'Shopee',
+        title: 'Raya Bersama Shopee × Redoxon WFH Care Kit',
+        location: 'Kuala Lumpur',
+        tags: ['Festive & Culture', 'Sports & Wellness', 'Brand Partnerships'],
+        desc: 'Pandemic work-from-home festive care package blending Raya warmth with immunity wellness partnerships.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOfFwFyOJy8npr7LqUBWMXh-DjsPfRSpmtzv9syZGPS5wqXFrDMwvELnsBo6ImbQOsckO8kB3DzpRs3yTrm20JslcPsLvWIzUEKhLFsFthdQfCSCEyZxkLcMX6NizHdmFSGAxCppRwIWpZj0lBhg1kgSw',
+        photoId: 'AF1QipM8ikFUAwnwJ3FrN5FD_3eu8wFvl7gxF_fJCUgs'
+      },
+      {
+        idx: 235,
+        date: '2021-03-18',
+        displayDate: 'Mar 2021',
+        company: 'Shopee',
+        title: 'Hybrid Mobile Esports & Socially-Distanced Play',
+        location: 'Kuala Lumpur HQ',
+        tags: ['Esports & Gaming', 'Virtual & Conferences', 'Corporate Teambuilding'],
+        desc: 'Connecting remote and in-office colleagues via internal mobile esports tournaments (CODM & Free Fire).',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczM8pBBwIN1z1X32WERiKR-XDEP5XU7FqUGgzC073flCHWnNxxg8xpEgRYAr2DfQH1Da-PINrwo9IuTmMTj_smC1hCh0o5B4LrUzbKlzBLSp1hvmW1b0nchmrVtdmJ-DVRCm2OIFhhBu4cgkYcjcfJ_zAQ',
+        photoId: 'AF1QipNcwwr3TvbabqbPD-bAEoaULgJbAnTXtoa8odPc'
+      },
+      {
+        idx: 245,
+        date: '2021-02-25',
+        displayDate: 'Feb 2021',
+        company: 'Shopee',
+        title: 'Employee Community Relief & CSR Donation Drive',
+        location: 'Kuala Lumpur',
+        tags: ['Corporate Teambuilding', 'Festive & Culture'],
+        desc: 'Purpose-driven employee volunteering and essential goods collection mobilizing collective generosity.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOoaTeE45v3emTTXGDps3IdOzonDS52lOsTxMqoEf-_f2Bf0WnJKnbvZsCGkn7KTSNp2crUiyzdqyRd3eF1m0GAwMgJwRu6BErDJzi7M4wO_nWvtQMHjxx8UU3wlppPGnqwqEBNYrxw9IZDg3LuMXCVrg',
+        photoId: 'AF1QipMrsu51rVcPb88_6aU7JmbKtc1L8AdRChMhMATC'
+      },
+      {
+        idx: 255,
+        date: '2020-12-10',
+        displayDate: 'Dec 2020',
+        company: 'Shopee',
+        title: 'Shopee 5th Anniversary × KeepCup Bespoke Gift Suite',
+        location: 'Kuala Lumpur',
+        tags: ['Brand Partnerships', 'Festive & Culture'],
+        desc: 'Co-branded orange KeepCup, laptop sleeve, tote, and voucher kit celebrating five years of Shopee.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOC-JThz5BYHlQNH1I4njbRcidFUtl9PkTxZgDbYicWY__KdwtdbPRaDn0Q7IzajOZpgjwHA7fFzeFDrW2kLYgopNA56LKsWf4KOJP0ah0ZjlihwV-BwxaFO57TyO3bkfu8IUDaEvFWqNMuZ5yQJsIBuA',
+        photoId: 'AF1QipNwZ_zKH-rlO8lHQ61mtBDBsFCPK7q7-giSdbf5'
+      },
+      {
+        idx: 275,
+        date: '2020-09-01',
+        displayDate: 'Sep 2020',
+        company: 'Shopee',
+        title: 'Shopee Mall × Shell Brand Partner Town Hall',
+        location: 'Kuala Lumpur',
+        tags: ['Town Halls & Talks', 'Brand Partnerships'],
+        desc: 'Joint commercial campaign briefing and experiential product showcase hosted for strategic brand stakeholders.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOY7KCRqkF1qnRhhvmLMcK-OWWL0BZPA3uPTWp4Hg9Ba5pvaDlR9ax-RqGx9jUsy00Ozc8iy5L-c7-fm3aRja3AaYWW35_j5wUiZ6qy4LR-95wzO_q8rro86BS6a5VmBkR6ue_BxBto1USafOtVprUNFg',
+        photoId: 'AF1QipPZ2RXbWqmrfFUnDd8THYdjdlW2jvEY83sIUwkQ'
+      },
+      {
+        idx: 285,
+        date: '2020-06-19',
+        displayDate: 'Jun 2020',
+        company: 'Shopee',
+        title: 'Shopee Flip & Match Live Broadcast Studio Production',
+        location: 'Seri Kembangan Studio',
+        tags: ['Virtual & Conferences', 'Roadshows & Activations'],
+        desc: 'Multi-camera live broadcast stage and control-room production bringing interactive game-show energy to viewers nationwide.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMpsPFGxGhxytvORcSxaYPMZT6nXOaFzui4ZJHNUDj5-Zw9-F209qIXyPS0bJgdZhA8kfOeuQdcT9U7XChH2wox5YpKm6YMZKzVC5vaZdochVuDfXdiKtPqOvD-1M9F4InunuqjXTGHLuNJluAMD1UcdQ',
+        photoId: 'AF1QipM-Awn-M57LMWqRo0G8bdOLtKrDOt6fU5qArcg4'
+      },
+      {
+        idx: 295,
+        date: '2020-01-05',
+        displayDate: 'Jan 2020',
+        company: 'Shopee',
+        title: 'Shopee CNY 2020 On-Ground Campaign Activation',
+        location: 'Puchong, Selangor',
+        tags: ['Roadshows & Activations', 'Festive & Culture'],
+        desc: 'Consumer-facing festive sampling booth bridging Shopee’s digital CNY campaign with physical retail footfall.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMIVJgBehDh_c8y2_4qgcNwfYIhSw94vc1jruqzrQBJkKp32h7vf1Lbyps1GJ6e-ae876iUa4iE0zcs5ixOCUbFj0b1RogBaafoAUij6MsFxlNvip07lyJTUzaXEzT5wNGmKJ6NlfhBY1uo4ltLA189tg',
+        photoId: 'AF1QipPFFzaALUaEhd-Mx5NnxLj75X4_l3LGfWE3mEqr'
+      },
+      {
+        idx: 305,
+        date: '2019-10-17',
+        displayDate: 'Oct 2019',
+        company: 'eGG Network',
+        title: 'Mobile Legends Professional League (MPL) MY & SG Season 4',
+        location: 'Kuala Lumpur',
+        tags: ['Esports & Gaming', 'Virtual & Conferences'],
+        desc: 'Planned and executed the region’s premier Mobile Legends professional league alongside Moonton and Facebook Gaming.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOXYnXT04grRFDypTRGtYkkKLi8ZJIxY_3JWK9Czi895tBehlSVGn4WYlfdr7tq-DFrJA5jXH6XnTeYP3ImGq11Rr-CHfuXXZkfGPsAny1-Uuls0nxKhfuj-OPbp0yXUuBkayO6hkpn9TuUK0CnYOQFoQ',
+        photoId: 'AF1QipNhFUo-sgnle-thPMsqA3Y3DvyKaocHlKx6Hh83'
+      },
+      {
+        idx: 315,
+        date: '2018-10-20',
+        displayDate: 'Oct 2018',
+        company: 'eGG Network',
+        title: 'Mall Atrium Live Esports Tournament & Spectator Arena',
+        location: 'Kelana Jaya, Selangor',
+        tags: ['Esports & Gaming', 'Roadshows & Activations'],
+        desc: 'Multi-level shopping mall concourse transformed into a packed live esports arena with jib-cam broadcast coverage.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMEnaeYZnPENquh_wlf1cfP1gxlBlQMQYjW3sjE0Vz4p_xsyL96tIh_x4quv_FWr6F7i77-4b8DsjxQHO53GWC99JQb4ZsXoJ5IHvdfVHDHC6hIuUGapfbwMmMLfgHcZ9-e7CxLNINsChIlFPwf2ZfzMg',
+        photoId: 'AF1QipPUjRz7ToEZY-POv-gEJpiDv-Qz1OzP3r3sKhCf'
+      },
+      {
+        idx: 325,
+        date: '2018-04-12',
+        displayDate: 'Apr 2018',
+        company: 'eGG Network',
+        title: '"Partners in Esports" Sponsor Stage Build',
+        location: 'Petaling Jaya, Selangor',
+        tags: ['Esports & Gaming', 'Brand Partnerships'],
+        desc: 'Overnight rigging and pro-player showcase production integrating GoPro, Grab, and Armaggeddon sponsorships.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczOE6kphAI6CkX8VHP3haHpu1IaHGmA8cZqBf44yniO2sikQOUpUJN745dvy3GhyT8CJHGVIdkFWexOnjGPYZUDNAjl4RkImENPhW9Hbe8pP2f6uggbZ3UNgIUS-PVWchVjSNb1Kk3Xyt3Ang-6nJNg_Tw',
+        photoId: 'AF1QipMOBFm_9ZTWRdU0nN99dsveobQPKUr7MDi3r5mL'
+      },
+      {
+        idx: 335,
+        date: '2017-11-17',
+        displayDate: 'Nov 2017',
+        company: 'eGG Network',
+        title: 'AmBank × Mercedes-Benz Campaign Showcase',
+        location: 'Kuala Lumpur',
+        tags: ['Roadshows & Activations', 'Brand Partnerships'],
+        desc: 'Grand-prize automotive showcase staging and campaign activation build.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczPTIuVcT3KLPBbdhequ9TS6k8rSehjiRxU6zjn3dY8S2XOiUquRBx2qwZ0Oz4c4TraeYriVGdb9Ep0wzhGhpL-Cpg7QsxmVVS8A4Nm4dqiRrhv343FU_RcFI1uhkb1YYk0yISN2dIq59aXaRJDvbzfoRw',
+        photoId: 'AF1QipM0KDo9r__55NToFVIQ0f_-MqKGRJTnq9BDfx6W'
+      },
+      {
+        idx: 345,
+        date: '2015-10-31',
+        displayDate: 'Oct 2015',
+        company: 'Garena Online',
+        title: 'League of Legends Worlds 2015 Viewing Party ("Worlds in Astro")',
+        location: 'Petaling Jaya, Selangor',
+        tags: ['Esports & Gaming', 'Virtual & Conferences'],
+        desc: 'Live global broadcast viewing party and "Snap & Win" interactive fan zone uniting Malaysia’s LoL community.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczN331Xe8CxARPyELMkBkAJ3lT_JG2THBpLdFKcI6aS1_4TyRvQnB2wFqxOT-2JgrAcHGPfzxIK0Bo_JBzLrEJBa3Z5dBuiT858iZXeWvneH8snH3bxY9plQJZOqJsQcd2DkjOgjE4kYeo06Ix0qLFH1SA',
+        photoId: 'AF1QipOlKDO6i7WFXsvBlZnRunc8JzNJ5jENhnBOO88r'
+      },
+      {
+        idx: 365,
+        date: '2015-10-31',
+        displayDate: 'Oct 2015',
+        company: 'Garena Online',
+        title: 'World Championship Finals Fan Red-Carpet Wall',
+        location: 'Petaling Jaya, Selangor',
+        tags: ['Esports & Gaming', 'Roadshows & Activations'],
+        desc: 'Dedicated fan photography experience and community merchandise check-in during the 2015 World Finals.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNBt8UiPPd9zlXRWBbil4CHJB0GLAxvqLZxsB6tWqtqNJvGcIeRmCpeHZANihgFtFnAXzzMaGo_BfF8LsvRZvEmAFn8X7r0dKZWFGYRgYgEuM6KHNYT7lGjnuTbj_-1sbrZTCwVCCbmMF82ONM76Ko2bg',
+        photoId: 'AF1QipMmF0vhb9-VoXNMJvA0hdiGhRvOrxCW1z-fKwJP'
+      },
+      {
+        idx: 375,
+        date: '2015-04-16',
+        displayDate: 'Apr 2015',
+        company: 'Garena Online',
+        title: 'Garena × Hotlink "Rule The Game" Cosplay Street Tour',
+        location: 'Kuala Lumpur',
+        tags: ['Esports & Gaming', 'Roadshows & Activations', 'Brand Partnerships'],
+        desc: 'On-ground telco partnership roadshow featuring official League of Legends Ahri & Caitlyn cosplayers and in-game rewards.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczNBXYbz3w8T-vxvbfPqSVEp6wasBGdtT6xSb437mKxvkWRYYPsojzmBCjafn1GbyOYW6PBwe9YeH4qtve33DhsxYGZi8L_V5NyIy1pIsuRyXkxWNiIDaYPjdNvDzq79T5YWDNZ_MX2rLPdywuttgssPGw',
+        photoId: 'AF1QipPfAKkeWQRcFGJbotQI3p4iqF1iYdFbF3cMntcQ'
+      },
+      {
+        idx: 385,
+        date: '2014-05-03',
+        displayDate: 'May 2014',
+        company: 'GroupM',
+        title: 'LUX Fragrance Experiential Photo Strip Activation',
+        location: 'Kuala Lumpur',
+        tags: ['Roadshows & Activations', 'Brand Partnerships'],
+        desc: 'Sensory retail activation pairing instant branded keepsake photo strips with fragrance sampling.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczP09qEu-kAL8ueesjKnZBbHrn6Es2dxhq08Bhx8k4vlLJ_ZZPzVxb_fPA13RjB5f3eN6mSqPSRvEkLPBxSzl_3QsYDVXf9j8nwosLPSZYMjtG_m1wxaNTiSUjt6yhbwy3Buyr6pfUAl_pAWtwjtmJ-JfQ',
+        photoId: 'AF1QipOwqn7fUoW7reYI6esCNP4O6cleAkGfHCnLfWJf'
+      },
+      {
+        idx: 395,
+        date: '2013-10-01',
+        displayDate: 'Oct 2013',
+        company: 'GroupM',
+        title: 'Fitness First × Nestlé MILO Cereal 5KM Fun Run',
+        location: 'Kuala Lumpur',
+        tags: ['Sports & Wellness', 'Roadshows & Activations', 'Brand Partnerships'],
+        desc: 'Co-branded mass participation fitness run and post-race nutritional sampling village.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczM9d9F8FVz6q3xHuCrEvbm8EJY5qN_y-6XTUioE2lNtAEgbANLFiuMjYSxs1lPKTOZ6fhcklvPKlSi9nQhSOaAQDjWTXJlUkg3DQKFPsKD29UUAZI1mEtGm8N_6v7lNT7ZOxOrrO_5jPaO-nTK-PirN0A',
+        photoId: 'AF1QipPV9dmiblQ2yUK5J2u7S6-_WRyodXsBdiZUUM0i'
+      },
+      {
+        idx: 405,
+        date: '2013-07-11',
+        displayDate: 'Jul 2013',
+        company: 'GroupM',
+        title: 'Infiniti Red Bull Racing Mall Concourse Showcase',
+        location: 'Kuala Lumpur',
+        tags: ['Roadshows & Activations', 'Brand Partnerships'],
+        desc: '"Inspiring Winning Performance" Formula 1 luxury automotive concourse exhibition managed under GroupM.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczP6gerQnMDfrnZXOUUMy-OKVfUWzQbfCGrq3lJHf76K8fgUBM3bqLyM56SWfR04ef32CgJkqrSBFJ_hkOdEvtwcQlR6RDtqIIPIQFTrAT8FLN2jsFyo6eK1SuuX9_jGywp8TNMGk_JAEEFVMh-WvxSeag',
+        photoId: 'AF1QipNT4JMXx1cNrRk_zuIPISSeH6eRclRH4Nh-xjSI'
+      },
+      {
+        idx: 415,
+        date: '2013-03-19',
+        displayDate: 'Mar 2013',
+        company: 'GroupM',
+        title: 'Sunsilk Pink Roving Truck Nationwide Activation',
+        location: 'Malaysia',
+        tags: ['Roadshows & Activations'],
+        desc: 'Custom-built mobile hair-styling and brand experience truck touring high-traffic districts.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczMhB3meK06EPhPhPNsLO81IyFETdIz-4r2X52TD74L-gl6n5WXejRVQj5lofhAonRFKWIW_SEj1ux8-FqXmZbrt6MrdwOt8AWnswHNnolULP8CmbwJF91rdNkLuismgGRNRMQ98dAxI7o7JxedBxSEdIQ',
+        photoId: 'AF1QipNPpUklRMOoOQVAeJ4LHIQdcHVQ-wKWJB5hF-bb'
+      },
+      {
+        idx: 423,
+        date: '2013-01-21',
+        displayDate: 'Jan 2013',
+        company: 'GroupM',
+        title: 'Pringles Mr. P Mascot Street Sampling Campaign',
+        location: 'Kuala Lumpur',
+        tags: ['Roadshows & Activations', 'Brand Partnerships'],
+        desc: 'Earliest milestone in the 423-item portfolio — high-energy outdoor mascot and street sampling activation.',
+        imgBase: 'https://lh3.googleusercontent.com/pw/AP1GczObqFSJ22aFz7T8imDkDiM8sx4vnLoEnwMCsxrF8lb7VrlWdPN1YsO38M9TCUF0otw8gqkyzLWFVcEb8Powi0freArYrlS_VV9U5LmKMLZAMibu7HdXHhTp-6-DlyW1AMjXioXhC1ajUOUiLy7r5q9I2g',
+        photoId: 'AF1QipMQj6iUYrQS-zwQJiTgoRgf7uCCBYSHnRNmpu2T'
+      }
+    ];
+
+    const ALL_TAGS = [
+      'All Events',
+      'Corporate Teambuilding',
+      'Town Halls & Talks',
+      'Virtual & Conferences',
+      'Festive & Culture',
+      'Sports & Wellness',
+      'Esports & Gaming',
+      'Roadshows & Activations',
+      'Brand Partnerships'
+    ];
+
+    const ALL_COMPANIES = [
+      'All Companies',
+      'Capital A (AirAsia)',
+      'CARSOME',
+      'Shopee',
+      'eGG Network',
+      'Garena Online',
+      'GroupM'
+    ];
+
+    // -------------------------------------------------------------------------
+    // 3. THEME ("ATMOSPHERE LIGHTING") & SCROLL PROGRESS
+    // -------------------------------------------------------------------------
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeLabel = document.getElementById('themeLabel');
+
+    function applyTheme(isDark) {
+      htmlEl.classList.toggle('dark', isDark);
+      themeLabel.textContent = isDark ? 'Evening Gala' : 'Daylight Summit';
+      try { localStorage.setItem('rt_theme', isDark ? 'dark' : 'light'); } catch (_) {}
+    }
+
+    const savedTheme = (() => { try { return localStorage.getItem('rt_theme'); } catch (_) { return null; } })();
+    if (savedTheme === 'dark') applyTheme(true);
+
+    themeToggle.addEventListener('click', () => {
+      applyTheme(!htmlEl.classList.contains('dark'));
+    });
+
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
+      document.getElementById('scrollProgress').style.width = pct + '%';
+    }, { passive: true });
+
+    // -------------------------------------------------------------------------
+    // 4. HERO REEL CAROUSEL
+    // -------------------------------------------------------------------------
+    const byAlbumIdx = (n) => GALLERY_ITEMS.find(item => item.idx === n);
+    const HERO_SLIDES = [
+      {
+        img: byAlbumIdx(1).imgBase + '=w1200',
+        badge: 'Capital A (AirAsia) · May 2026',
+        title: 'Allstars Badminton Tournament & Regional Sports Clubs'
+      },
+      {
+        img: byAlbumIdx(2).imgBase + '=w1200',
+        badge: 'Capital A (AirAsia) · Apr 2026',
+        title: 'Welcome Javier Saviola to RedQ — Main Atrium Town Hall'
+      },
+      {
+        img: byAlbumIdx(285).imgBase + '=w1200',
+        badge: 'Shopee · Jun 2020',
+        title: 'Shopee Flip & Match Live Broadcast Studio Control'
+      },
+      {
+        img: byAlbumIdx(305).imgBase + '=w1200',
+        badge: 'eGG Network · Oct 2019',
+        title: 'Mobile Legends Professional League (MPL) MY & SG Season 4'
+      },
+      {
+        img: byAlbumIdx(405).imgBase + '=w1200',
+        badge: 'GroupM · Jul 2013',
+        title: 'Infiniti Red Bull Racing Mall Concourse Showcase'
+      }
+    ];
+
+    let heroIdx = 0;
+    function renderHeroSlide() {
+      const s = HERO_SLIDES[heroIdx];
+      const imgEl = document.getElementById('heroReelImg');
+      imgEl.style.opacity = '0.35';
+      setTimeout(() => {
+        imgEl.src = s.img;
+        document.getElementById('heroReelBadge').textContent = s.badge;
+        document.getElementById('heroReelTitle').textContent = s.title;
+        imgEl.style.opacity = '1';
+      }, 160);
+    }
+    document.getElementById('heroPrev').addEventListener('click', () => {
+      heroIdx = (heroIdx - 1 + HERO_SLIDES.length) % HERO_SLIDES.length;
+      renderHeroSlide();
+    });
+    document.getElementById('heroNext').addEventListener('click', () => {
+      heroIdx = (heroIdx + 1) % HERO_SLIDES.length;
+      renderHeroSlide();
+    });
+
+    // -------------------------------------------------------------------------
+    // 5. INTERACTIVE TIMELINE RENDERER
+    // -------------------------------------------------------------------------
+    let activeTimelineIdx = 0;
+    const timelineTabsEl = document.getElementById('timelineTabs');
+    const timelineStageEl = document.getElementById('timelineStage');
+
+    function renderTimelineTabs() {
+      timelineTabsEl.innerHTML = TIMELINE_DATA.map((item, idx) => {
+        const active = idx === activeTimelineIdx;
+        return `
+          <button
+            type="button"
+            data-tidx="${idx}"
+            class="flex-1 min-w-[165px] text-left p-3.5 rounded-2xl border transition-all duration-200 ${
+              active
+                ? 'bg-forest text-cream dark:bg-amber dark:text-cream border-forest dark:border-amber shadow-md -translate-y-0.5'
+                : 'bg-white dark:bg-forest border-sand/45 dark:border-sand/25 hover:border-amber'
+            }"
+          >
+            <span class="block font-mono text-[10px] uppercase tracking-wider ${active ? 'text-sand dark:text-cream/90' : 'text-amber'}">
+              ${item.period}
+            </span>
+            <span class="block font-semibold text-xs sm:text-sm mt-0.5 truncate">${item.company}</span>
+            <span class="block text-[11px] truncate ${active ? 'text-cream/75' : 'text-forest/65 dark:text-sand/80'}">${item.role}</span>
+          </button>
+        `;
+      }).join('');
+
+      timelineTabsEl.querySelectorAll('button[data-tidx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeTimelineIdx = Number(btn.dataset.tidx);
+          renderTimelineTabs();
+          renderTimelineStage();
+        });
+      });
+    }
+
+    function renderTimelineStage() {
+      const item = TIMELINE_DATA[activeTimelineIdx];
+      const visualMarkup = item.heroImg
+        ? `
+          <div class="relative h-64 sm:h-80 lg:h-full min-h-[280px] bg-forest-deep overflow-hidden">
+            <img
+              src="${item.heroImg}"
+              alt="${item.company} event highlight"
+              referrerpolicy="no-referrer"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-forest-deep/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-5 right-5">
+              <span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-mono bg-amber text-cream mb-1.5">${item.archiveCount}</span>
+              <p class="text-xs text-cream/90 leading-snug">${item.heroCaption}</p>
+            </div>
+          </div>
+        `
+        : `
+          <div class="relative h-64 sm:h-80 lg:h-full min-h-[280px] bg-forest text-cream p-7 flex flex-col justify-between">
+            <div class="flex items-center justify-between font-mono text-[11px] text-sand">
+              <span>NATIONWIDE ROADSHOW BRIEF</span>
+              <span>MY · 2023</span>
+            </div>
+            <div>
+              <p class="font-serif text-3xl sm:text-4xl text-cream leading-tight">1CARSOME Tour Across Malaysia</p>
+              <p class="text-xs text-sand mt-2 leading-relaxed">
+                On-ground frontline listening sessions, state-by-state engagement activations, and standardized People &amp; Culture SOPs.
+              </p>
+            </div>
+            <div class="font-mono text-[11px] text-amber-glow">${item.heroCaption}</div>
+          </div>
+        `;
+
+      timelineStageEl.innerHTML = `
+        <div class="grid lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            ${visualMarkup}
+          </div>
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs uppercase tracking-wider text-amber font-medium">${item.period} · ${item.location}</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" id="tlPrevBtn" class="px-2.5 py-1 rounded-full text-xs border border-sand/45 hover:border-amber transition-colors">← Prev</button>
+                  <button type="button" id="tlNextBtn" class="px-2.5 py-1 rounded-full text-xs border border-sand/45 hover:border-amber transition-colors">Next →</button>
+                </div>
+              </div>
+
+              <h3 class="font-serif text-3xl sm:text-4xl text-forest dark:text-cream leading-tight">${item.headline}</h3>
+              <p class="text-xs sm:text-sm font-semibold text-forest/70 dark:text-sand mt-1">${item.role} — ${item.company}</p>
+
+              <!-- Major Events Managed -->
+              <div class="mt-5">
+                <h4 class="font-mono text-[11px] uppercase tracking-widest text-forest/60 dark:text-sand mb-2">Flagship Events &amp; Programmes</h4>
+                <ul class="space-y-1.5 text-xs sm:text-sm text-forest/85 dark:text-cream/90">
+                  ${item.events.map(ev => `<li class="flex items-start gap-2"><span class="text-amber mt-0.5">✦</span><span>${ev}</span></li>`).join('')}
+                </ul>
+              </div>
+
+              <!-- Challenge & Resolution -->
+              <div class="mt-5 grid sm:grid-cols-2 gap-3">
+                <div class="p-3.5 rounded-2xl bg-cream/50 dark:bg-forest-deep/60 border border-sand/35 dark:border-sand/20">
+                  <span class="block font-mono text-[10px] uppercase tracking-wider text-amber mb-1">Challenge Overcome</span>
+                  <p class="text-xs text-forest/80 dark:text-cream/80 leading-relaxed">${item.challenge}</p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-cream/50 dark:bg-forest-deep/60 border border-sand/35 dark:border-sand/20">
+                  <span class="block font-mono text-[10px] uppercase tracking-wider text-forest dark:text-sand mb-1">Strategic Execution</span>
+                  <p class="text-xs text-forest/80 dark:text-cream/80 leading-relaxed">${item.solution}</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Metrics & Filter Jump -->
+            <div class="pt-4 border-t border-sand/35 dark:border-sand/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-4">
+                ${item.metrics.map(m => `
+                  <div>
+                    <div class="font-serif text-2xl text-forest dark:text-cream leading-none">${m.value}</div>
+                    <div class="font-mono text-[10px] text-forest/65 dark:text-sand uppercase mt-1">${m.label}</div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <button
+                type="button"
+                data-jump-company="${item.company}"
+                class="self-start sm:self-center inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-cream dark:bg-forest-elevated text-forest dark:text-cream hover:bg-amber hover:text-cream transition-colors shrink-0"
+              >
+                <span>Filter Gallery: ${item.company}</span>
+                <span>↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('tlPrevBtn').addEventListener('click', () => {
+        activeTimelineIdx = (activeTimelineIdx - 1 + TIMELINE_DATA.length) % TIMELINE_DATA.length;
+        renderTimelineTabs();
+        renderTimelineStage();
+      });
+      document.getElementById('tlNextBtn').addEventListener('click', () => {
+        activeTimelineIdx = (activeTimelineIdx + 1) % TIMELINE_DATA.length;
+        renderTimelineTabs();
+        renderTimelineStage();
+      });
+      timelineStageEl.querySelector('[data-jump-company]').addEventListener('click', (e) => {
+        selectedCompany = e.currentTarget.dataset.jumpCompany;
+        selectedTag = 'All Events';
+        showAllGallery = true;
+        renderGalleryFilters();
+        renderGalleryGrid();
+        document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // 6. FILTERABLE & MULTI-TAGGED GALLERY
+    // -------------------------------------------------------------------------
+    let selectedTag = 'All Events';
+    let selectedCompany = 'All Companies';
+    let searchQuery = '';
+    let sortNewestFirst = true;
+    let showAllGallery = false;
+    let currentFilteredItems = [];
+
+    const tagFilterBarEl = document.getElementById('tagFilterBar');
+    const companyFilterBarEl = document.getElementById('companyFilterBar');
+    const galleryGridEl = document.getElementById('galleryGrid');
+    const activeFilterSummaryEl = document.getElementById('activeFilterSummary');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+    const galleryMoreWrap = document.getElementById('galleryMoreWrap');
+    const toggleShowAllText = document.getElementById('toggleShowAllText');
+
+    function renderGalleryFilters() {
+      tagFilterBarEl.innerHTML = ALL_TAGS.map(tag => {
+        const count = tag === 'All Events'
+          ? GALLERY_ITEMS.length
+          : GALLERY_ITEMS.filter(i => i.tags.includes(tag)).length;
+        const active = selectedTag === tag;
+        return `
+          <button
+            type="button"
+            data-tag="${tag}"
+            class="px-3.5 py-1.5 rounded-full text-xs font-medium border transition-all ${
+              active
+                ? 'bg-forest text-cream dark:bg-amber dark:text-cream border-forest dark:border-amber shadow-sm'
+                : 'bg-white dark:bg-forest text-forest/80 dark:text-cream/85 border-sand/45 dark:border-sand/25 hover:border-amber'
+            }"
+          >
+            ${tag} <span class="font-mono text-[10px] opacity-70 ml-0.5">${count}</span>
+          </button>
+        `;
+      }).join('');
+
+      companyFilterBarEl.innerHTML = ALL_COMPANIES.map(comp => {
+        const active = selectedCompany === comp;
+        return `
+          <button
+            type="button"
+            data-comp="${comp}"
+            class="px-3 py-1 rounded-full text-[11px] font-mono border transition-all ${
+              active
+                ? 'bg-amber text-cream border-amber font-semibold'
+                : 'bg-white/70 dark:bg-forest/70 text-forest/75 dark:text-sand border-sand/35 hover:border-amber'
+            }"
+          >
+            ${comp}
+          </button>
+        `;
+      }).join('');
+
+      tagFilterBarEl.querySelectorAll('button[data-tag]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedTag = btn.dataset.tag;
+          renderGalleryFilters();
+          renderGalleryGrid();
+        });
+      });
+
+      companyFilterBarEl.querySelectorAll('button[data-comp]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedCompany = btn.dataset.comp;
+          renderGalleryFilters();
+          renderGalleryGrid();
+        });
+      });
+    }
+
+    function getFilteredItems() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = GALLERY_ITEMS.filter(item => {
+        const matchTag = selectedTag === 'All Events' || item.tags.includes(selectedTag);
+        const matchComp = selectedCompany === 'All Companies' || item.company === selectedCompany;
+        const matchQ = !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.company.toLowerCase().includes(q) ||
+          item.location.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q) ||
+          item.tags.some(t => t.toLowerCase().includes(q));
+        return matchTag && matchComp && matchQ;
+      });
+
+      filtered.sort((a, b) => sortNewestFirst
+        ? b.date.localeCompare(a.date)
+        : a.date.localeCompare(b.date)
+      );
+      return filtered;
+    }
+
+    function renderGalleryGrid() {
+      currentFilteredItems = getFilteredItems();
+      const isFiltered = selectedTag !== 'All Events' || selectedCompany !== 'All Companies' || searchQuery.trim() !== '';
+      resetFiltersBtn.classList.toggle('hidden', !isFiltered);
+
+      const visibleLimit = (showAllGallery || isFiltered) ? currentFilteredItems.length : 12;
+      const itemsToShow = currentFilteredItems.slice(0, visibleLimit);
+
+      activeFilterSummaryEl.textContent = `Showing ${itemsToShow.length} of ${currentFilteredItems.length} matching highlights`;
+
+      if (currentFilteredItems.length > 12 && !isFiltered) {
+        galleryMoreWrap.classList.remove('hidden');
+        toggleShowAllText.textContent = showAllGallery
+          ? 'Collapse to Top 12 Highlights'
+          : `View All ${currentFilteredItems.length} Categorized Highlights`;
+      } else {
+        galleryMoreWrap.classList.add('hidden');
+      }
+
+      if (itemsToShow.length === 0) {
+        galleryGridEl.innerHTML = `
+          <div class="col-span-full py-16 text-center rounded-3xl bg-white dark:bg-forest border border-sand/40">
+            <p class="font-serif text-2xl">No events match that exact filter combination.</p>
+            <button type="button" id="emptyResetBtn" class="mt-3 px-4 py-2 rounded-full bg-amber text-cream text-xs font-semibold">Reset All Filters</button>
+          </div>
+        `;
+        document.getElementById('emptyResetBtn').addEventListener('click', resetAllFilters);
+        return;
+      }
+
+      galleryGridEl.innerHTML = itemsToShow.map((item) => {
+        const realFilteredIdx = currentFilteredItems.indexOf(item);
+        const mediaBlock = item.isCaseStudy
+          ? `
+            <div class="aspect-[16/10] bg-forest text-cream p-5 flex flex-col justify-between">
+              <div class="flex justify-between items-center font-mono text-[10px] text-sand">
+                <span>CASE STUDY SPOTLIGHT</span>
+                <span>NATIONWIDE MY</span>
+              </div>
+              <div>
+                <p class="font-serif text-2xl text-cream">1CARSOME Tour</p>
+                <p class="text-[11px] text-sand mt-1">Frontline Engagement Roadshow · 2023</p>
+              </div>
+            </div>
+          `
+          : `
+            <div class="aspect-[16/10] bg-forest-deep/10 dark:bg-forest-deep overflow-hidden relative">
+              <img
+                src="${item.imgBase}=w800"
+                alt="${item.title}"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="this.onerror=null;this.parentElement.innerHTML='<div class=\\'w-full h-full bg-forest text-cream flex items-center justify-center p-4 text-center font-serif text-xl\\'>${item.title.replace(/'/g, '')}</div>';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-forest/85 text-cream backdrop-blur-sm border border-sand/25">
+                ${item.company}
+              </span>
+              <span class="absolute top-3 right-3 px-2 py-0.5 rounded-full text-[10px] font-mono bg-cream/90 text-forest font-medium">
+                ${item.displayDate}
+              </span>
+            </div>
+          `;
+
+        return `
+          <article
+            data-lbidx="${realFilteredIdx}"
+            class="group cursor-pointer rounded-2xl bg-white dark:bg-forest border border-sand/40 dark:border-sand/25 overflow-hidden shadow-sm hover:shadow-editorial dark:hover:shadow-editorial-dark hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          >
+            <div>
+              ${mediaBlock}
+              <div class="p-5">
+                <div class="font-mono text-[10px] uppercase tracking-wider text-amber mb-1">${item.location}</div>
+                <h3 class="font-serif text-2xl text-forest dark:text-cream leading-snug group-hover:text-amber transition-colors">
+                  ${item.title}
+                </h3>
+                <p class="text-xs text-forest/75 dark:text-cream/80 mt-2 leading-relaxed line-clamp-2">
+                  ${item.desc}
+                </p>
+              </div>
+            </div>
+
+            <div class="px-5 pb-4 pt-2 flex flex-wrap gap-1.5 border-t border-sand/25 dark:border-sand/15">
+              ${item.tags.map(t => `
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-cream/65 dark:bg-forest-elevated text-forest/80 dark:text-sand">
+                  #${t}
+                </span>
+              `).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      galleryGridEl.querySelectorAll('article[data-lbidx]').forEach(card => {
+        card.addEventListener('click', () => openLightbox(Number(card.dataset.lbidx)));
+      });
+    }
+
+    function resetAllFilters() {
+      selectedTag = 'All Events';
+      selectedCompany = 'All Companies';
+      searchQuery = '';
+      document.getElementById('gallerySearch').value = '';
+      renderGalleryFilters();
+      renderGalleryGrid();
+    }
+
+    document.getElementById('gallerySearch').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderGalleryGrid();
+    });
+
+    document.getElementById('sortOrderBtn').addEventListener('click', () => {
+      sortNewestFirst = !sortNewestFirst;
+      document.getElementById('sortOrderLabel').textContent = sortNewestFirst
+        ? 'Timeline: 2026 → 2013'
+        : 'Timeline: 2013 → 2026';
+      renderGalleryGrid();
+    });
+
+    resetFiltersBtn.addEventListener('click', resetAllFilters);
+
+    document.getElementById('toggleShowAllBtn').addEventListener('click', () => {
+      showAllGallery = !showAllGallery;
+      renderGalleryGrid();
+    });
+
+    document.querySelectorAll('[data-era-company]').forEach(seg => {
+      seg.addEventListener('click', () => {
+        selectedCompany = seg.dataset.eraCompany;
+        showAllGallery = true;
+        renderGalleryFilters();
+        renderGalleryGrid();
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 7. LIGHTBOX MODAL
+    // -------------------------------------------------------------------------
+    const lbModal = document.getElementById('lightboxModal');
+    let activeLbIdx = 0;
+
+    function openLightbox(idx) {
+      activeLbIdx = idx;
+      updateLightbox();
+      lbModal.classList.remove('hidden');
+      lbModal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      lbModal.classList.add('hidden');
+      lbModal.classList.remove('flex');
+    }
+
+    function updateLightbox() {
+      const item = currentFilteredItems[activeLbIdx];
+      if (!item) return;
+      const lbImg = document.getElementById('lbImg');
+      if (item.imgBase) {
+        lbImg.src = item.imgBase + '=w1600';
+        lbImg.alt = item.title;
+        lbImg.classList.remove('hidden');
+      } else {
+        lbImg.src = '';
+        lbImg.classList.add('hidden');
+      }
+      document.getElementById('lbCompany').textContent = item.company;
+      document.getElementById('lbDate').textContent = item.displayDate;
+      document.getElementById('lbTitle').textContent = item.title;
+      document.getElementById('lbDesc').textContent = item.desc;
+      document.getElementById('lbLocation').textContent = '📍 ' + item.location;
+      document.getElementById('lbCounter').textContent = `${activeLbIdx + 1} / ${currentFilteredItems.length}`;
+      document.getElementById('lbOriginalLink').href = albumPhotoLink(item.photoId);
+      document.getElementById('lbTags').innerHTML = item.tags.map(t =>
+        `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-forest-deep text-sand border border-sand/25">#${t}</span>`
+      ).join('');
+    }
+
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    lbModal.addEventListener('click', (e) => { if (e.target === lbModal) closeLightbox(); });
+    document.getElementById('lbPrev').addEventListener('click', () => {
+      activeLbIdx = (activeLbIdx - 1 + currentFilteredItems.length) % currentFilteredItems.length;
+      updateLightbox();
+    });
+    document.getElementById('lbNext').addEventListener('click', () => {
+      activeLbIdx = (activeLbIdx + 1) % currentFilteredItems.length;
+      updateLightbox();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (lbModal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
+      if (e.key === 'ArrowRight') document.getElementById('lbNext').click();
+    });
+
+    // -------------------------------------------------------------------------
+    // 8. "BUILD AN EVENT" MICRO-INTERACTION ENGINE
+    // -------------------------------------------------------------------------
+    const builderState = {
+      guests: 350,
+      type: 'teambuilding',
+      tone: 3,
+      channel: 'On-Ground'
+    };
+
+    const TONE_LABELS = {
+      1: 'Mindful, Restorative & Reflective',
+      2: 'Strategic, Clear & Aligning',
+      3: 'Playful, Warm & High-Connection',
+      4: 'High-Octane Arena & Celebratory'
+    };
+
+    const CONCEPT_LIBRARY = {
+      teambuilding: {
+        code: 'TB',
+        titles: {
+          1: 'The Grounded Collective: Wellness, Breathwork & Craft Retreat',
+          2: 'One-Team Playbook: Cross-Functional Challenge & Alignment Rally',
+          3: 'The Allstars Club Festival: Multi-Sport & Culture Carnival',
+          4: 'Champions Cup: Inter-Department Arena Showdown'
+        },
+        act1: 'Custom team-draft check-in pass + tactile coffee/nutrition welcome bar co-hosted with wellness brand partners.',
+        act2: 'Inclusive rotation of pickleball/badminton courts, non-sport puzzle stations, and leadership-paired team relays.',
+        act3: 'Employee-run club sign-ups backed by a replicable SOP so momentum continues monthly after curtain call.',
+        partner: 'Sports Gear, F&B & Medical Wellness Partners'
+      },
+      townhall: {
+        code: 'TH',
+        titles: {
+          1: 'Listening First: Fireside Town Hall & Frontline Pulse Forum',
+          2: 'Future-Ready Together: AI Adoption & Culture Alignment Roadshow',
+          3: 'Live From HQ: Interactive Show-Floor Town Hall & Recognition',
+          4: 'Sky-High Momentum: Group Milestone & Transformation Rally'
+        },
+        act1: 'Interactive live QR sentiment wall + hands-on AI / Culture demo pods manned by peer champions before doors open.',
+        act2: 'Zero-jargon leadership storytelling, live department use-case showcases, and unscripted Q&A.',
+        act3: '2-week department micro-challenge + feedback loop tracking real adoption (+20% benchmark).',
+        partner: 'Tech Demo Pods & Lifestyle Perk Sponsors'
+      },
+      virtual: {
+        code: 'VC',
+        titles: {
+          1: 'Resilience & Renewal: Global Guest Speaker Fireside Broadcast',
+          2: 'Connected Across Markets: Regional Multi-Hub Interactive Summit',
+          3: 'Culture Live! Studio Game Show, Comedy & Care-Box Drop',
+          4: 'Prime-Time Finale: Multi-Camera Live Broadcast Celebration'
+        },
+        act1: 'Pre-event physical care kit (KeepCup / snacks / cue cards) unboxed simultaneously on camera across markets.',
+        act2: 'Broadcast-switched studio host, keynote or comedy guest segment, and live chat trivia sprints.',
+        act3: 'On-demand micro-reels + pulse scorecard shared across internal comms channels within 24 hours.',
+        partner: 'Bespoke Care-Kit Brands & Studio Broadcast Crew'
+      },
+      esports: {
+        code: 'ES',
+        titles: {
+          1: 'Casual Couch Co-Op: Inclusive After-Hours Community Lounge',
+          2: 'Corporate Esports League: Structured Season & Broadcast Finals',
+          3: 'Squad Up! Mobile Gaming Fiesta & Viewing Party',
+          4: 'Pro-Stage Showdown: Arena-Grade Championship & Cosplay Showcase'
+        },
+        act1: 'Team jersey / lanyard check-in, caster prediction wall, and sponsor peripheral tryout booths.',
+        act2: 'Live-casted bracket finals (MLBB / CODM / LoL) with Dual-Screen spectator stage and crowd giveaways.',
+        act3: 'Persistent Discord/Slack gaming guild + seasonal leaderboard keeping cross-team camaraderie alive.',
+        partner: 'Telco, Gaming Peripheral & Beverage Sponsors'
+      }
+    };
+
+    function syncBuilderButtons() {
+      document.querySelectorAll('.btype-btn').forEach(btn => {
+        const active = btn.dataset.btype === builderState.type;
+        btn.className = `btype-btn px-3 py-2.5 rounded-xl text-xs font-semibold text-left border transition-all ${
+          active
+            ? 'bg-forest text-cream dark:bg-amber dark:text-cream border-forest dark:border-amber shadow-sm'
+            : 'bg-cream/35 dark:bg-forest-deep/50 text-forest/80 dark:text-cream/80 border-sand/40 hover:border-amber'
+        }`;
+      });
+
+      document.querySelectorAll('.bchan-btn').forEach(btn => {
+        const active = btn.dataset.bchan === builderState.channel;
+        btn.className = `bchan-btn flex-1 py-1.5 rounded-full text-xs font-semibold transition-all ${
+          active
+            ? 'bg-forest text-cream dark:bg-amber dark:text-cream shadow-sm'
+            : 'text-forest/70 dark:text-sand hover:text-forest dark:hover:text-cream'
+        }`;
+      });
+    }
+
+    function updateConceptLab() {
+      const { guests, type, tone, channel } = builderState;
+      const lib = CONCEPT_LIBRARY[type];
+
+      document.getElementById('guestDisplay').textContent = `${guests.toLocaleString()} Pax`;
+      document.getElementById('toneDisplay').textContent = TONE_LABELS[tone];
+
+      const tier = guests <= 100
+        ? 'Intimate Leadership / Team Experience'
+        : guests <= 600
+        ? 'HQ Culture Flagship'
+        : guests <= 1500
+        ? 'Multi-Market Regional Programme'
+        : 'Group-Wide Arena / Mega Broadcast';
+
+      const weeks = Math.max(3, Math.min(14, Math.round(2 + Math.sqrt(guests) / 5 + (channel === 'Hybrid Regional' ? 2 : 0))));
+      const crew = Math.max(4, Math.round(guests / (channel === 'Digital Broadcast' ? 120 : 28)) + 3);
+      const kpiBase = channel === 'On-Ground' ? 86 : channel === 'Hybrid Regional' ? 84 : 80;
+      const kpi = Math.min(96, kpiBase + tone * 2);
+
+      const title = lib.titles[tone];
+      const pitch = `Designed for ${guests.toLocaleString()} colleagues via a ${channel.toLowerCase()} format with a ${TONE_LABELS[tone].toLowerCase()} energy — combining hospitality-grade run-of-show precision with measurable post-event culture adoption.`;
+
+      document.getElementById('bpCode').textContent = `CONCEPT BRIEF // RT-${guests}-${lib.code}`;
+      document.getElementById('bpTier').textContent = `${tier} · ${channel}`;
+      document.getElementById('bpTitle').textContent = title;
+      document.getElementById('bpPitch').textContent = pitch;
+      document.getElementById('bpAct1').textContent = lib.act1;
+      document.getElementById('bpAct2').textContent = lib.act2;
+      document.getElementById('bpAct3').textContent = lib.act3;
+      document.getElementById('bpWeeks').textContent = `${weeks} Weeks`;
+      document.getElementById('bpCrew').textContent = `${crew} Champions`;
+      document.getElementById('bpKpi').textContent = `${kpi}%+`;
+      document.getElementById('bpPartner').textContent = lib.partner;
+
+      const subject = encodeURIComponent(`Event Concept Inquiry: ${title} (${guests} Pax)`);
+      const body = encodeURIComponent(
+        `Hi Ryan,\n\nI explored your Concept Lab and configured an event brief:\n` +
+        `• Concept: ${title}\n` +
+        `• Scale: ${guests.toLocaleString()} pax (${channel})\n` +
+        `• Tone: ${TONE_LABELS[tone]}\n` +
+        `• Estimated Horizon: ${weeks} weeks\n\nWould love to connect!`
+      );
+      document.getElementById('bpMailto').href = `mailto:tanjinkuan90@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    document.getElementById('guestSlider').addEventListener('input', (e) => {
+      builderState.guests = Number(e.target.value);
+      updateConceptLab();
+    });
+    document.getElementById('toneSlider').addEventListener('input', (e) => {
+      builderState.tone = Number(e.target.value);
+      updateConceptLab();
+    });
+    document.querySelectorAll('.btype-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        builderState.type = btn.dataset.btype;
+        syncBuilderButtons();
+        updateConceptLab();
+      });
+    });
+    document.querySelectorAll('.bchan-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        builderState.channel = btn.dataset.bchan;
+        syncBuilderButtons();
+        updateConceptLab();
+      });
+    });
+    document.getElementById('surpriseConceptBtn').addEventListener('click', () => {
+      const types = ['teambuilding', 'townhall', 'virtual', 'esports'];
+      const chans = ['On-Ground', 'Hybrid Regional', 'Digital Broadcast'];
+      builderState.guests = [80, 220, 450, 900, 1800, 2600][Math.floor(Math.random() * 6)];
+      builderState.type = types[Math.floor(Math.random() * types.length)];
+      builderState.tone = Math.floor(Math.random() * 4) + 1;
+      builderState.channel = chans[Math.floor(Math.random() * chans.length)];
+      document.getElementById('guestSlider').value = builderState.guests;
+      document.getElementById('toneSlider').value = builderState.tone;
+      syncBuilderButtons();
+      updateConceptLab();
+    });
+
+    // -------------------------------------------------------------------------
+    // 9. VIP PASS MODAL & CLIPBOARD COPY
+    // -------------------------------------------------------------------------
+    const passModal = document.getElementById('passModal');
+    document.getElementById('openPassBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      passModal.classList.remove('hidden');
+      passModal.classList.add('flex');
+    });
+    document.getElementById('closePassBtn').addEventListener('click', () => {
+      passModal.classList.add('hidden');
+      passModal.classList.remove('flex');
+    });
+    passModal.addEventListener('click', (e) => {
+      if (e.target === passModal) document.getElementById('closePassBtn').click();
+    });
+
+    function copyEmail() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText('tanjinkuan90@gmail.com').catch(() => {});
+      }
+      const toast = document.getElementById('toast');
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      setTimeout(() => toast.classList.add('opacity-0', 'translate-y-2'), 2400);
+    }
+    document.getElementById('copyEmailHero').addEventListener('click', copyEmail);
+    document.getElementById('copyEmailModal').addEventListener('click', copyEmail);
+
+    // -------------------------------------------------------------------------
+    // INITIALIZE ALL EXPERIENCES
+    // -------------------------------------------------------------------------
+    renderTimelineTabs();
+    renderTimelineStage();
+    renderGalleryFilters();
+    renderGalleryGrid();
+    syncBuilderButtons();
+    updateConceptLab();
+  </script>
+</body>
+</html>
