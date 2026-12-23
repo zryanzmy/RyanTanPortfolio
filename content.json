@@ -392,7 +392,7 @@
         "date": "2026-12-15",
         "displayDate": "Dec 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Allstars Christmas Chalet & Atrium Tree Lighting",
+        "title": "Allstars Christmas Cabin & Xmas Deco 2026",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture"
@@ -417,13 +417,13 @@
         "date": "2026-12-08",
         "displayDate": "Dec 2026",
         "company": "Capital A (AirAsia)",
-        "title": "\"For Every Allstar\" & ADE Colleague Engagement Booth",
-        "location": "RedQ, Sepang",
+        "title": "AI Campaign @ ADE",
+        "location": "ADE Hangar, Sepang",
         "tags": [
           "Corporate Teambuilding",
           "Town Halls & Talks"
         ],
-        "caption": "Interactive engagement and internal communications booth connecting engineering and HQ Allstars.",
+        "caption": "AI roadshow targeting our onground and frontline engineers - promoting agentic usecases for plane maintainance",
         "alt": "\"For Every Allstar\" & ADE Colleague Engagement Booth (Capital A (AirAsia), Dec 2026)",
         "image": "images/ev-002.jpg",
         "thumb": "images/thumbs/ev-002.jpg",
@@ -443,8 +443,8 @@
         "date": "2026-11-23",
         "displayDate": "Nov 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Google Gemini Enterprise AI Adoption Roadshow",
-        "location": "RedQ, Sepang",
+        "title": "Google Gemini Enterprise AI Adoption Roadshow @ Thai AirAsia",
+        "location": "Thailand",
         "tags": [
           "Town Halls & Talks",
           "Brand Partnerships"
@@ -464,44 +464,18 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-004",
-        "seq": 4,
-        "date": "2026-11-23",
-        "displayDate": "Nov 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "Gemini Enterprise AI Adoption Swag & Workshop Kit",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Brand Partnerships"
-        ],
-        "caption": "Group-wide AI adoption change management workshop and department use-case showcase driving everyday Gemini Enterprise adoption.",
-        "alt": "Gemini Enterprise AI Adoption Swag & Workshop Kit (Capital A (AirAsia), Nov 2026)",
-        "image": "images/ev-004.jpg",
-        "thumb": "images/thumbs/ev-004.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-005",
         "seq": 5,
         "date": "2026-10-29",
         "displayDate": "Oct 2026",
         "company": "Capital A (AirAsia)",
-        "title": "\"For Every Allstar\" Festive Engagement & Info Hub",
-        "location": "RedQ, Sepang",
+        "title": "AI Campaign @ Wisma Capital A",
+        "location": "Wisma capital a, damansara",
         "tags": [
           "Festive & Culture",
           "Town Halls & Talks"
         ],
-        "caption": "On-ground internal communications and festive engagement hub at RedQ.",
+        "caption": "On-ground roadshow for AI @ Wisma Capital A",
         "alt": "\"For Every Allstar\" Festive Engagement & Info Hub (Capital A (AirAsia), Oct 2026)",
         "image": "images/ev-005.jpg",
         "thumb": "images/thumbs/ev-005.jpg",
@@ -521,13 +495,13 @@
         "date": "2026-09-28",
         "displayDate": "Sep 2026",
         "company": "Capital A (AirAsia)",
-        "title": "SKYTRAX \"We Won\" Allstars Town Hall Celebration",
+        "title": "Townhall with Tony Q3 2026",
         "location": "RedQ, Sepang",
         "tags": [
           "Town Halls & Talks",
           "Festive & Culture"
         ],
-        "caption": "Full-house RedQ atrium town hall and interactive colleague appreciation booth celebrating AirAsia's SKYTRAX win.",
+        "caption": "Full-house RedQ atrium and virtual townhall with Tony, covering business directions, updates, and Q&A",
         "alt": "SKYTRAX \"We Won\" Allstars Town Hall Celebration (Capital A (AirAsia), Sep 2026)",
         "image": "images/ev-006.jpg",
         "thumb": "images/thumbs/ev-006.jpg",
@@ -542,44 +516,18 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-007",
-        "seq": 7,
-        "date": "2026-09-28",
-        "displayDate": "Sep 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "SKYTRAX Victory Appreciation Booth for Allstars",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Festive & Culture"
-        ],
-        "caption": "Full-house RedQ atrium town hall and interactive colleague appreciation booth celebrating AirAsia's SKYTRAX win.",
-        "alt": "SKYTRAX Victory Appreciation Booth for Allstars (Capital A (AirAsia), Sep 2026)",
-        "image": "images/ev-007.jpg",
-        "thumb": "images/thumbs/ev-007.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-008",
         "seq": 8,
         "date": "2026-09-24",
         "displayDate": "Sep 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Hari Malaysia Traditional Kampung Lounge @ RedQ",
+        "title": "Coffee with leaders - Maryanna Kim, CCO",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture",
           "Corporate Teambuilding"
         ],
-        "caption": "Timber kampung-house spatial installation with Malaysian flags bringing leaders and Allstars together for Malaysia Day.",
+        "caption": "A sort of  Gemba Walk for leaders to be closer to the ground employees and hear directly from them.",
         "alt": "Hari Malaysia Traditional Kampung Lounge @ RedQ (Capital A (AirAsia), Sep 2026)",
         "image": "images/ev-008.jpg",
         "thumb": "images/thumbs/ev-008.jpg",
@@ -599,13 +547,13 @@
         "date": "2026-09-24",
         "displayDate": "Sep 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Hari Malaysia Traditional Kampung Lounge @ RedQ",
+        "title": "Coffee with leaders - Maryanna Kim, CCO",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture",
           "Corporate Teambuilding"
         ],
-        "caption": "Timber kampung-house spatial installation with Malaysian flags bringing leaders and Allstars together for Malaysia Day.",
+        "caption": "A sort of  Gemba Walk for leaders to be closer to the ground employees and hear directly from them.",
         "alt": "Hari Malaysia Traditional Kampung Lounge @ RedQ (Capital A (AirAsia), Sep 2026)",
         "image": "images/ev-009.jpg",
         "thumb": "images/thumbs/ev-009.jpg",
@@ -631,7 +579,7 @@
           "Festive & Culture",
           "Roadshows & Activations"
         ],
-        "caption": "Interactive colleague reward station celebrating the World's Best Low-Cost Airline milestone.",
+        "caption": "Interactive colleague reward station celebrating the World's Best Low-Cost Airline milestone.Skytrax online and offline roving activation, covering all Klang valley based offices",
         "alt": "SKYTRAX \"We Won\" Interactive Vending & Rewards Booth (Capital A (AirAsia), Sep 2026)",
         "image": "images/ev-010.jpg",
         "thumb": "images/thumbs/ev-010.jpg",
@@ -646,44 +594,18 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-011",
-        "seq": 11,
-        "date": "2026-09-22",
-        "displayDate": "Sep 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "\"Home of the Champions\" SKYTRAX Trophy Showcase",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Town Halls & Talks"
-        ],
-        "caption": "Official SKYTRAX World Airline Awards trophy pedestal display at RedQ.",
-        "alt": "\"Home of the Champions\" SKYTRAX Trophy Showcase (Capital A (AirAsia), Sep 2026)",
-        "image": "images/ev-011.jpg",
-        "thumb": "images/thumbs/ev-011.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-012",
         "seq": 12,
         "date": "2026-08-27",
         "displayDate": "Aug 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Outdoor Event Site Recce & Venue Planning",
+        "title": "Office and Values coverage video shoot",
         "location": "RedQ, Sepang",
         "tags": [
           "Corporate Teambuilding",
           "Roadshows & Activations"
         ],
-        "caption": "On-site operational walkthrough and venue flow planning with the organizing crew.",
+        "caption": "A video to be use for onboarding and covering one of the value, be transparent, in another angle, via the build up of the office, featuring our facilities team",
         "alt": "Outdoor Event Site Recce & Venue Planning (Capital A (AirAsia), Aug 2026)",
         "image": "images/ev-012.jpg",
         "thumb": "images/thumbs/ev-012.jpg",
@@ -692,32 +614,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-013",
-        "seq": 13,
-        "date": "2026-08-27",
-        "displayDate": "Aug 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "Outdoor Event Site Recce & Venue Planning",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Corporate Teambuilding",
-          "Roadshows & Activations"
-        ],
-        "caption": "On-site operational walkthrough and venue flow planning with the organizing crew.",
-        "alt": "Outdoor Event Site Recce & Venue Planning (Capital A (AirAsia), Aug 2026)",
-        "image": "images/ev-013.jpg",
-        "thumb": "images/thumbs/ev-013.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -755,7 +651,7 @@
         "date": "2026-04-27",
         "displayDate": "Apr 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Welcome Javier Saviola to RedQ Town Hall",
+        "title": "Welcome Javier Saviola to RedQ",
         "location": "RedQ, Sepang",
         "tags": [
           "Town Halls & Talks",
@@ -807,7 +703,7 @@
         "date": "2026-04-16",
         "displayDate": "Apr 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Allstars Aidilfitri Cultural Performance Crew",
+        "title": "Allstars Aidilfitri Cultural Performance Crew with Siti Nurhaliza",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture",
@@ -833,7 +729,7 @@
         "date": "2026-04-16",
         "displayDate": "Apr 2026",
         "company": "Capital A (AirAsia)",
-        "title": "RedQ Raya Open House Atrium Celebration",
+        "title": "Allstars Aidilfitri Cultural Performance Crew with Siti Nurhaliza",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture",
@@ -859,7 +755,7 @@
         "date": "2026-04-09",
         "displayDate": "Apr 2026",
         "company": "Capital A (AirAsia)",
-        "title": "Capital A Leadership Town Hall @ RedQ Atrium",
+        "title": "Capital A Leadership Town Hall @ RedQ Atrium Q2",
         "location": "RedQ, Sepang",
         "tags": [
           "Town Halls & Talks"
@@ -868,57 +764,6 @@
         "alt": "Capital A Leadership Town Hall @ RedQ Atrium (Capital A (AirAsia), Apr 2026)",
         "image": "images/ev-020.jpg",
         "thumb": "images/thumbs/ev-020.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-021",
-        "seq": 21,
-        "date": "2026-03-07",
-        "displayDate": "Mar 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "\"Raya Lebih Erat\" Traditional Heritage Photo Feature",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture"
-        ],
-        "caption": "Handcrafted batik and woven rattan Raya photo backdrop celebrating togetherness.",
-        "alt": "\"Raya Lebih Erat\" Traditional Heritage Photo Feature (Capital A (AirAsia), Mar 2026)",
-        "image": "images/ev-021.jpg",
-        "thumb": "images/thumbs/ev-021.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-022",
-        "seq": 22,
-        "date": "2026-02-24",
-        "displayDate": "Feb 2026",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars CNY Festive Spin-the-Wheel & Balloon Arch",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Festive lion dance troupe blessing office floors alongside atrium celebration booths.",
-        "alt": "Allstars CNY Festive Spin-the-Wheel & Balloon Arch (Capital A (AirAsia), Feb 2026)",
-        "image": "images/ev-022.jpg",
-        "thumb": "images/thumbs/ev-022.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
@@ -982,32 +827,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-025",
-        "seq": 25,
-        "date": "2025-10-04",
-        "displayDate": "Oct 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Langkawi Cycling 2025",
-        "location": "Tanjung Rhu, Langkawi",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Regional Allstars cycling peloton and coastal ride in Langkawi uniting colleagues across markets.",
-        "alt": "Allstars Langkawi Cycling 2025 (Capital A (AirAsia), Oct 2025)",
-        "image": "images/ev-025.jpg",
-        "thumb": "images/thumbs/ev-025.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-026",
         "seq": 26,
         "date": "2025-10-04",
@@ -1039,12 +858,12 @@
         "date": "2025-09-18",
         "displayDate": "Sep 2025",
         "company": "Capital A (AirAsia)",
-        "title": "RedQ Main Stage Technical & LED Rehearsal",
+        "title": "Allstars Langkawi Cycling 2025 - Promotional event",
         "location": "RedQ, Sepang",
         "tags": [
           "Town Halls & Talks"
         ],
-        "caption": "Main atrium LED screen and stage setup check ahead of an internal group event.",
+        "caption": "Main atrium LED screen setup with zwift, where the furthest rider will win a free ticket to our cycling event.",
         "alt": "RedQ Main Stage Technical & LED Rehearsal (Capital A (AirAsia), Sep 2025)",
         "image": "images/ev-027.jpg",
         "thumb": "images/thumbs/ev-027.jpg",
@@ -1111,32 +930,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-031",
-        "seq": 31,
-        "date": "2025-08-09",
-        "displayDate": "Aug 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Futsal Trophies & Custom Medals (\"All For One\")",
-        "location": "Republic of Futsal, Selangor",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Regional Allstars futsal tournament bringing Malaysian and regional colleagues onto the pitch.",
-        "alt": "Allstars Futsal Trophies & Custom Medals (\"All For One\") (Capital A (AirAsia), Aug 2025)",
-        "image": "images/ev-031.jpg",
-        "thumb": "images/thumbs/ev-031.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-032",
         "seq": 32,
         "date": "2025-08-09",
@@ -1157,32 +950,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-033",
-        "seq": 33,
-        "date": "2025-06-18",
-        "displayDate": "Jun 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "SKYTRAX Gold Bar Challenge Interactive Game Box",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Festive & Culture"
-        ],
-        "caption": "Planned, coordinated, and executed the internal celebration honouring Allstars for AirAsia's SKYTRAX win.",
-        "alt": "SKYTRAX Gold Bar Challenge Interactive Game Box (Capital A (AirAsia), Jun 2025)",
-        "image": "images/ev-033.jpg",
-        "thumb": "images/thumbs/ev-033.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -1267,58 +1034,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-037",
-        "seq": 37,
-        "date": "2025-06-18",
-        "displayDate": "Jun 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Internal SKYTRAX World Airline Awards Celebration",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Festive & Culture"
-        ],
-        "caption": "Planned, coordinated, and executed the internal celebration honouring Allstars for AirAsia's SKYTRAX win.",
-        "alt": "Internal SKYTRAX World Airline Awards Celebration (Capital A (AirAsia), Jun 2025)",
-        "image": "images/ev-037.jpg",
-        "thumb": "images/thumbs/ev-037.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-038",
-        "seq": 38,
-        "date": "2025-06-17",
-        "displayDate": "Jun 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Internal SKYTRAX World Airline Awards Celebration",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Festive & Culture"
-        ],
-        "caption": "Planned, coordinated, and executed the internal celebration honouring Allstars for AirAsia's SKYTRAX win.",
-        "alt": "Internal SKYTRAX World Airline Awards Celebration (Capital A (AirAsia), Jun 2025)",
-        "image": "images/ev-038.jpg",
-        "thumb": "images/thumbs/ev-038.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-039",
         "seq": 39,
         "date": "2025-04-26",
@@ -1365,32 +1080,6 @@
           "y": 38
         },
         "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-041",
-        "seq": 41,
-        "date": "2025-04-26",
-        "displayDate": "Apr 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "AirAsia × MyCareerFair Employer Branding & Career Talk",
-        "location": "MITEC, Kuala Lumpur",
-        "tags": [
-          "Town Halls & Talks",
-          "Roadshows & Activations"
-        ],
-        "caption": "Stage career talk and exhibition showcase sharing Allstars culture with prospective talent at MITEC.",
-        "alt": "AirAsia × MyCareerFair Employer Branding & Career Talk (Capital A (AirAsia), Apr 2025)",
-        "image": "images/ev-041.jpg",
-        "thumb": "images/thumbs/ev-041.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -1475,58 +1164,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-045",
-        "seq": 45,
-        "date": "2025-02-12",
-        "displayDate": "Feb 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Chinese New Year 2025 Atrium Celebration",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Town Halls & Talks"
-        ],
-        "caption": "Full-scale Chinese New Year celebration uniting leaders and Allstars with high-pole lion dance, games, and lou sang.",
-        "alt": "Allstars Chinese New Year 2025 Atrium Celebration (Capital A (AirAsia), Feb 2025)",
-        "image": "images/ev-045.jpg",
-        "thumb": "images/thumbs/ev-045.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-046",
-        "seq": 46,
-        "date": "2025-02-12",
-        "displayDate": "Feb 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Chinese New Year 2025 Atrium Celebration",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Town Halls & Talks"
-        ],
-        "caption": "Full-scale Chinese New Year celebration uniting leaders and Allstars with high-pole lion dance, games, and lou sang.",
-        "alt": "Allstars Chinese New Year 2025 Atrium Celebration (Capital A (AirAsia), Feb 2025)",
-        "image": "images/ev-046.jpg",
-        "thumb": "images/thumbs/ev-046.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-047",
         "seq": 47,
         "date": "2025-01-24",
@@ -1543,87 +1180,6 @@
         "alt": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club (Capital A (AirAsia), Jan 2025)",
         "image": "images/ev-047.jpg",
         "thumb": "images/thumbs/ev-047.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-048",
-        "seq": 48,
-        "date": "2025-01-23",
-        "displayDate": "Jan 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club",
-        "location": "Selangor",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding",
-          "Brand Partnerships"
-        ],
-        "caption": "Employee-run pickleball club launch and court sessions under the Allstars Sports Clubs framework.",
-        "alt": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club (Capital A (AirAsia), Jan 2025)",
-        "image": "images/ev-048.jpg",
-        "thumb": "images/thumbs/ev-048.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-049",
-        "seq": 49,
-        "date": "2025-01-23",
-        "displayDate": "Jan 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club",
-        "location": "Selangor",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding",
-          "Brand Partnerships"
-        ],
-        "caption": "Employee-run pickleball club launch and court sessions under the Allstars Sports Clubs framework.",
-        "alt": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club (Capital A (AirAsia), Jan 2025)",
-        "image": "images/ev-049.jpg",
-        "thumb": "images/thumbs/ev-049.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-050",
-        "seq": 50,
-        "date": "2025-01-23",
-        "displayDate": "Jan 2025",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club",
-        "location": "Selangor",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding",
-          "Brand Partnerships"
-        ],
-        "caption": "Employee-run pickleball club launch and court sessions under the Allstars Sports Clubs framework.",
-        "alt": "Allstars \"Dare to Dream\" × Dink Arena Pickleball Club (Capital A (AirAsia), Jan 2025)",
-        "image": "images/ev-050.jpg",
-        "thumb": "images/thumbs/ev-050.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
@@ -1713,32 +1269,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-055",
-        "seq": 55,
-        "date": "2024-12-10",
-        "displayDate": "Dec 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Airbus A220 Aircraft Showcase & Cockpit Tour Experience",
-        "location": "Sepang",
-        "tags": [
-          "Corporate Teambuilding",
-          "Brand Partnerships"
-        ],
-        "caption": "Behind-the-scenes aviation experience giving colleagues up-close access to the Airbus A220.",
-        "alt": "Airbus A220 Aircraft Showcase & Cockpit Tour Experience (Capital A (AirAsia), Dec 2024)",
-        "image": "images/ev-055.jpg",
-        "thumb": "images/thumbs/ev-055.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-056",
         "seq": 56,
         "date": "2024-12-10",
@@ -1811,110 +1341,6 @@
           "y": 50
         },
         "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-063",
-        "seq": 63,
-        "date": "2024-12-06",
-        "displayDate": "Dec 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Anniversary Retro Arcade & Dance Machine Zone",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Experiential concourse build featuring neon portals, mirror-ball installations, retro arcade games, and photo booths.",
-        "alt": "Allstars Anniversary Retro Arcade & Dance Machine Zone (Capital A (AirAsia), Dec 2024)",
-        "image": "images/ev-063.jpg",
-        "thumb": "images/thumbs/ev-063.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-064",
-        "seq": 64,
-        "date": "2024-12-06",
-        "displayDate": "Dec 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars 23rd Anniversary Disco Gala Venue Setup",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Experiential concourse build featuring neon portals, mirror-ball installations, retro arcade games, and photo booths.",
-        "alt": "Allstars 23rd Anniversary Disco Gala Venue Setup (Capital A (AirAsia), Dec 2024)",
-        "image": "images/ev-064.jpg",
-        "thumb": "images/thumbs/ev-064.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-065",
-        "seq": 65,
-        "date": "2024-12-06",
-        "displayDate": "Dec 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "\"Disco Snap\" 23rd Anniversary Photo Booth Build",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Experiential concourse build featuring neon portals, mirror-ball installations, retro arcade games, and photo booths.",
-        "alt": "\"Disco Snap\" 23rd Anniversary Photo Booth Build (Capital A (AirAsia), Dec 2024)",
-        "image": "images/ev-065.jpg",
-        "thumb": "images/thumbs/ev-065.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-066",
-        "seq": 66,
-        "date": "2024-12-06",
-        "displayDate": "Dec 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "\"Disco Snap\" 23rd Anniversary Photo Booth Build",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Experiential concourse build featuring neon portals, mirror-ball installations, retro arcade games, and photo booths.",
-        "alt": "\"Disco Snap\" 23rd Anniversary Photo Booth Build (Capital A (AirAsia), Dec 2024)",
-        "image": "images/ev-066.jpg",
-        "thumb": "images/thumbs/ev-066.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -2028,8 +1454,8 @@
         "date": "2024-10-27",
         "displayDate": "Oct 2024",
         "company": "Capital A (AirAsia)",
-        "title": "Allstars Regional Road Cycling Peloton",
-        "location": "RedQ, Sepang",
+        "title": "Allstars Regional Road Cycling @ Putrajaya",
+        "location": "Putrajaya, Sepang",
         "tags": [
           "Sports & Wellness",
           "Brand Partnerships"
@@ -2041,32 +1467,6 @@
         "focalPoint": {
           "x": 50,
           "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-076",
-        "seq": 76,
-        "date": "2024-10-27",
-        "displayDate": "Oct 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Tune Protect Wellness & Protection Partner Booth",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Sports & Wellness",
-          "Brand Partnerships"
-        ],
-        "caption": "Outdoor Allstars road cycling event supported by partner booths and safety marshals.",
-        "alt": "Tune Protect Wellness & Protection Partner Booth (Capital A (AirAsia), Oct 2024)",
-        "image": "images/ev-076.jpg",
-        "thumb": "images/thumbs/ev-076.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
         },
         "featured": true,
         "inHeroCarousel": false,
@@ -2093,32 +1493,6 @@
         "focalPoint": {
           "x": 50,
           "y": 38
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-078",
-        "seq": 78,
-        "date": "2024-10-02",
-        "displayDate": "Oct 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Long Service Awards (\"Class of 2019\") Town Hall",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Festive & Culture"
-        ],
-        "caption": "Milestone recognition ceremony celebrating loyal Allstars and regional achievements.",
-        "alt": "Allstars Long Service Awards (\"Class of 2019\") Town Hall (Capital A (AirAsia), Oct 2024)",
-        "image": "images/ev-078.jpg",
-        "thumb": "images/thumbs/ev-078.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
         },
         "featured": true,
         "inHeroCarousel": false,
@@ -2179,38 +1553,12 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-081",
-        "seq": 81,
-        "date": "2024-09-04",
-        "displayDate": "Sep 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Employee Perks 70% Off Footwear & Apparel Bazaar",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Brand Partnerships",
-          "Roadshows & Activations"
-        ],
-        "caption": "High-energy internal perks sale negotiated exclusively for Allstars at RedQ.",
-        "alt": "Employee Perks 70% Off Footwear & Apparel Bazaar (Capital A (AirAsia), Sep 2024)",
-        "image": "images/ev-081.jpg",
-        "thumb": "images/thumbs/ev-081.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-082",
         "seq": 82,
         "date": "2024-07-27",
         "displayDate": "Jul 2024",
         "company": "Capital A (AirAsia)",
-        "title": "Allstars Futsal Tournament Group Panorama",
+        "title": "Allstars Futsal Tournament Group 2024",
         "location": "Selangor",
         "tags": [
           "Sports & Wellness",
@@ -2225,32 +1573,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-083",
-        "seq": 83,
-        "date": "2024-07-27",
-        "displayDate": "Jul 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Allstars Futsal Tournament Group Panorama",
-        "location": "Selangor",
-        "tags": [
-          "Sports & Wellness",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Mass participation Allstars futsal tournament fostering cross-department camaraderie.",
-        "alt": "Allstars Futsal Tournament Group Panorama (Capital A (AirAsia), Jul 2024)",
-        "image": "images/ev-083.jpg",
-        "thumb": "images/thumbs/ev-083.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -2309,32 +1631,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-087",
-        "seq": 87,
-        "date": "2024-06-10",
-        "displayDate": "Jun 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Retro Disco Night & Live Stage Production (\"Cantik Dini\")",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Full concert lighting, custom claw-machine activation, and themed stage show for colleagues.",
-        "alt": "Retro Disco Night & Live Stage Production (\"Cantik Dini\") (Capital A (AirAsia), Jun 2024)",
-        "image": "images/ev-087.jpg",
-        "thumb": "images/thumbs/ev-087.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-088",
         "seq": 88,
         "date": "2024-06-10",
@@ -2387,31 +1683,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-090",
-        "seq": 90,
-        "date": "2024-05-20",
-        "displayDate": "May 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Rooftop Aviation Deck Engagement Moment",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Corporate Teambuilding"
-        ],
-        "caption": "Connecting colleagues on the RedQ observation deck overlooking the runway.",
-        "alt": "Rooftop Aviation Deck Engagement Moment (Capital A (AirAsia), May 2024)",
-        "image": "images/ev-090.jpg",
-        "thumb": "images/thumbs/ev-090.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-091",
         "seq": 91,
         "date": "2024-05-07",
@@ -2438,38 +1709,12 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-092",
-        "seq": 92,
-        "date": "2024-04-29",
-        "displayDate": "Apr 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "Leadership \"Sweet 60\" Milestone Celebration @ RedQ",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Festive & Culture",
-          "Town Halls & Talks"
-        ],
-        "caption": "Custom 60th milestone stage and LED visual production in the RedQ atrium.",
-        "alt": "Leadership \"Sweet 60\" Milestone Celebration @ RedQ (Capital A (AirAsia), Apr 2024)",
-        "image": "images/ev-092.jpg",
-        "thumb": "images/thumbs/ev-092.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-094",
         "seq": 94,
         "date": "2024-04-29",
         "displayDate": "Apr 2024",
         "company": "Capital A (AirAsia)",
-        "title": "Leadership \"Sweet 60\" Milestone Celebration @ RedQ",
+        "title": "Tony's \"Sweet 60\" Milestone Celebration @ RedQ",
         "location": "RedQ, Sepang",
         "tags": [
           "Festive & Culture",
@@ -2484,84 +1729,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-095",
-        "seq": 95,
-        "date": "2024-04-03",
-        "displayDate": "Apr 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "AirAsia Academy & Learning Booths @ RedQ Atrium",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Internal learning, career upskilling, and interactive booth showcase for Allstars.",
-        "alt": "AirAsia Academy & Learning Booths @ RedQ Atrium (Capital A (AirAsia), Apr 2024)",
-        "image": "images/ev-095.jpg",
-        "thumb": "images/thumbs/ev-095.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-096",
-        "seq": 96,
-        "date": "2024-04-03",
-        "displayDate": "Apr 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "AirAsia Academy & Learning Booths @ RedQ Atrium",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Internal learning, career upskilling, and interactive booth showcase for Allstars.",
-        "alt": "AirAsia Academy & Learning Booths @ RedQ Atrium (Capital A (AirAsia), Apr 2024)",
-        "image": "images/ev-096.jpg",
-        "thumb": "images/thumbs/ev-096.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-097",
-        "seq": 97,
-        "date": "2024-04-03",
-        "displayDate": "Apr 2024",
-        "company": "Capital A (AirAsia)",
-        "title": "AirAsia Academy & Learning Booths @ RedQ Atrium",
-        "location": "RedQ, Sepang",
-        "tags": [
-          "Town Halls & Talks",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Internal learning, career upskilling, and interactive booth showcase for Allstars.",
-        "alt": "AirAsia Academy & Learning Booths @ RedQ Atrium (Capital A (AirAsia), Apr 2024)",
-        "image": "images/ev-097.jpg",
-        "thumb": "images/thumbs/ev-097.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -2651,7 +1818,7 @@
         "date": "2024-02-06",
         "displayDate": "Feb 2024",
         "company": "Capital A (AirAsia)",
-        "title": "Cross-Functional Operations & Check-In Kiosk Immersion",
+        "title": "Airport volunteering event 2024",
         "location": "RedQ, Sepang",
         "tags": [
           "Corporate Teambuilding"
@@ -2676,7 +1843,7 @@
         "date": "2024-02-06",
         "displayDate": "Feb 2024",
         "company": "Capital A (AirAsia)",
-        "title": "Cross-Functional Operations & Check-In Kiosk Immersion",
+        "title": "Airport volunteering event 2024",
         "location": "RedQ, Sepang",
         "tags": [
           "Corporate Teambuilding"
@@ -2717,58 +1884,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-103",
-        "seq": 103,
-        "date": "2022-11-11",
-        "displayDate": "Nov 2022",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "In-office professional lighting self-photoshoot studio and instant print station energizing staff on 11.11.",
-        "alt": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter (Shopee, Nov 2022)",
-        "image": "images/ev-103.jpg",
-        "thumb": "images/thumbs/ev-103.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-105",
-        "seq": 105,
-        "date": "2022-11-11",
-        "displayDate": "Nov 2022",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "In-office professional lighting self-photoshoot studio and instant print station energizing staff on 11.11.",
-        "alt": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter (Shopee, Nov 2022)",
-        "image": "images/ev-105.jpg",
-        "thumb": "images/thumbs/ev-105.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -2816,58 +1931,6 @@
         "alt": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter (Shopee, Nov 2022)",
         "image": "images/ev-108.jpg",
         "thumb": "images/thumbs/ev-108.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-111",
-        "seq": 111,
-        "date": "2022-11-11",
-        "displayDate": "Nov 2022",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "In-office professional lighting self-photoshoot studio and instant print station energizing staff on 11.11.",
-        "alt": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter (Shopee, Nov 2022)",
-        "image": "images/ev-111.jpg",
-        "thumb": "images/thumbs/ev-111.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-112",
-        "seq": 112,
-        "date": "2022-11-11",
-        "displayDate": "Nov 2022",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "In-office professional lighting self-photoshoot studio and instant print station energizing staff on 11.11.",
-        "alt": "Shopee 11.11 Big Sale Self-Photoshoot Studio & Print Counter (Shopee, Nov 2022)",
-        "image": "images/ev-112.jpg",
-        "thumb": "images/thumbs/ev-112.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
@@ -2931,24 +1994,24 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-117",
-        "seq": 117,
-        "date": "2022-05-10",
+        "id": "ev-122",
+        "seq": 122,
+        "date": "2022-05-09",
         "displayDate": "May 2022",
         "company": "Shopee",
-        "title": "Shopee × Chef Wan (De.Wan) Bespoke Raya Tiffin Gift",
+        "title": "Sea 13th Anniversary Enamel Mug & Festive Team Feast",
         "location": "Kuala Lumpur HQ",
         "tags": [
           "Festive & Culture",
           "Brand Partnerships"
         ],
         "caption": "Co-branded De.Wan by Chef Wan Raya tiffin carriers and Sea 13th anniversary office celebrations.",
-        "alt": "Shopee × Chef Wan (De.Wan) Bespoke Raya Tiffin Gift (Shopee, May 2022)",
-        "image": "images/ev-117.jpg",
-        "thumb": "images/thumbs/ev-117.jpg",
+        "alt": "Sea 13th Anniversary Enamel Mug & Festive Team Feast (Shopee, May 2022)",
+        "image": "images/ev-122.jpg",
+        "thumb": "images/thumbs/ev-122.jpg",
         "focalPoint": {
           "x": 50,
-          "y": 38
+          "y": 50
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -3035,32 +2098,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-122",
-        "seq": 122,
-        "date": "2022-05-09",
-        "displayDate": "May 2022",
-        "company": "Shopee",
-        "title": "Sea 13th Anniversary Enamel Mug & Festive Team Feast",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded De.Wan by Chef Wan Raya tiffin carriers and Sea 13th anniversary office celebrations.",
-        "alt": "Sea 13th Anniversary Enamel Mug & Festive Team Feast (Shopee, May 2022)",
-        "image": "images/ev-122.jpg",
-        "thumb": "images/thumbs/ev-122.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-123",
         "seq": 123,
         "date": "2022-05-09",
@@ -3113,58 +2150,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-125",
-        "seq": 125,
-        "date": "2022-05-09",
-        "displayDate": "May 2022",
-        "company": "Shopee",
-        "title": "Sea 13th Anniversary Enamel Mug & Festive Team Feast",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded De.Wan by Chef Wan Raya tiffin carriers and Sea 13th anniversary office celebrations.",
-        "alt": "Sea 13th Anniversary Enamel Mug & Festive Team Feast (Shopee, May 2022)",
-        "image": "images/ev-125.jpg",
-        "thumb": "images/thumbs/ev-125.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-126",
-        "seq": 126,
-        "date": "2022-05-09",
-        "displayDate": "May 2022",
-        "company": "Shopee",
-        "title": "Sea 13th Anniversary Enamel Mug & Festive Team Feast",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded De.Wan by Chef Wan Raya tiffin carriers and Sea 13th anniversary office celebrations.",
-        "alt": "Sea 13th Anniversary Enamel Mug & Festive Team Feast (Shopee, May 2022)",
-        "image": "images/ev-126.jpg",
-        "thumb": "images/thumbs/ev-126.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-127",
         "seq": 127,
         "date": "2022-05-08",
@@ -3185,32 +2170,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-128",
-        "seq": 128,
-        "date": "2022-05-08",
-        "displayDate": "May 2022",
-        "company": "Shopee",
-        "title": "Sea & Shopee 13th Birthday Office Celebration",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded De.Wan by Chef Wan Raya tiffin carriers and Sea 13th anniversary office celebrations.",
-        "alt": "Sea & Shopee 13th Birthday Office Celebration (Shopee, May 2022)",
-        "image": "images/ev-128.jpg",
-        "thumb": "images/thumbs/ev-128.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -3263,32 +2222,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-132",
-        "seq": 132,
-        "date": "2021-12-15",
-        "displayDate": "Dec 2021",
-        "company": "Shopee",
-        "title": "Company-Wide Virtual Year-End Celebration",
-        "location": "Virtual Broadcast",
-        "tags": [
-          "Virtual & Conferences",
-          "Town Halls & Talks"
-        ],
-        "caption": "Interactive virtual engagement broadcast uniting hundreds of remote colleagues with live comedy and leadership awards.",
-        "alt": "Company-Wide Virtual Year-End Celebration (Shopee, Dec 2021)",
-        "image": "images/ev-132.jpg",
-        "thumb": "images/thumbs/ev-132.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -3391,32 +2324,6 @@
         "focalPoint": {
           "x": 50,
           "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-142",
-        "seq": 142,
-        "date": "2021-12-12",
-        "displayDate": "Dec 2021",
-        "company": "Shopee",
-        "title": "Shopee × SeaMoney 12.12 \"Pick-Me-Up\" Campaign Meals",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Hundreds of custom-branded breakfast, lunch, and dinner meal drops fuelling teams through the 12.12 Birthday Sale.",
-        "alt": "Shopee × SeaMoney 12.12 \"Pick-Me-Up\" Campaign Meals (Shopee, Dec 2021)",
-        "image": "images/ev-142.jpg",
-        "thumb": "images/thumbs/ev-142.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -3605,32 +2512,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-154",
-        "seq": 154,
-        "date": "2021-11-08",
-        "displayDate": "Nov 2021",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Care Box & Balloon Pillars",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Festive Deepavali gifting paired with 11.11 Big Sale snack care boxes and lobby installations.",
-        "alt": "Shopee 11.11 Big Sale Care Box & Balloon Pillars (Shopee, Nov 2021)",
-        "image": "images/ev-154.jpg",
-        "thumb": "images/thumbs/ev-154.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-155",
         "seq": 155,
         "date": "2021-11-08",
@@ -3683,21 +2564,21 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-158",
-        "seq": 158,
+        "id": "ev-162",
+        "seq": 162,
         "date": "2021-11-02",
         "displayDate": "Nov 2021",
         "company": "Shopee",
-        "title": "Shopee & SeaMoney Deepavali \"Festival of Lights\" Gift & Briyani",
+        "title": "11.11 Big Sale \"Sustain, Strive, Soar Together\" Mural",
         "location": "Kuala Lumpur HQ",
         "tags": [
           "Festive & Culture",
           "Brand Partnerships"
         ],
         "caption": "Festive Deepavali gifting paired with 11.11 Big Sale snack care boxes and lobby installations.",
-        "alt": "Shopee & SeaMoney Deepavali \"Festival of Lights\" Gift & Briyani (Shopee, Nov 2021)",
-        "image": "images/ev-158.jpg",
-        "thumb": "images/thumbs/ev-158.jpg",
+        "alt": "11.11 Big Sale \"Sustain, Strive, Soar Together\" Mural (Shopee, Nov 2021)",
+        "image": "images/ev-162.jpg",
+        "thumb": "images/thumbs/ev-162.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
@@ -3729,58 +2610,6 @@
           "y": 38
         },
         "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-160",
-        "seq": 160,
-        "date": "2021-11-02",
-        "displayDate": "Nov 2021",
-        "company": "Shopee",
-        "title": "Shopee 11.11 Big Sale Care Box & Balloon Pillars",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Festive Deepavali gifting paired with 11.11 Big Sale snack care boxes and lobby installations.",
-        "alt": "Shopee 11.11 Big Sale Care Box & Balloon Pillars (Shopee, Nov 2021)",
-        "image": "images/ev-160.jpg",
-        "thumb": "images/thumbs/ev-160.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-162",
-        "seq": 162,
-        "date": "2021-11-02",
-        "displayDate": "Nov 2021",
-        "company": "Shopee",
-        "title": "11.11 Big Sale \"Sustain, Strive, Soar Together\" Mural",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Brand Partnerships"
-        ],
-        "caption": "Festive Deepavali gifting paired with 11.11 Big Sale snack care boxes and lobby installations.",
-        "alt": "11.11 Big Sale \"Sustain, Strive, Soar Together\" Mural (Shopee, Nov 2021)",
-        "image": "images/ev-162.jpg",
-        "thumb": "images/thumbs/ev-162.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -4023,18 +2852,44 @@
         "reviewFlag": ""
       },
       {
+        "id": "ev-189",
+        "seq": 189,
+        "date": "2021-03-05",
+        "displayDate": "Mar 2021",
+        "company": "Shopee",
+        "title": "Boost Up Series: IWD Talk with Datuk Nicol David",
+        "location": "Virtual",
+        "tags": [
+          "Virtual & Conferences",
+          "Corporate Teambuilding"
+        ],
+        "caption": "Virtual guest speaker series featuring squash legend Datuk Nicol David alongside interactive online workshops.",
+        "alt": "People & Engagement Team Virtual Huddle (Shopee, Mar 2021)",
+        "image": "images/ev-189.jpg",
+        "thumb": "images/thumbs/ev-189.jpg",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "featured": true,
+        "inHeroCarousel": false,
+        "hidden": false,
+        "missingPhoto": false,
+        "reviewFlag": ""
+      },
+      {
         "id": "ev-177",
         "seq": 177,
         "date": "2021-05-20",
         "displayDate": "May 2021",
         "company": "Shopee",
-        "title": "Pandemic WFH Care & Welcome Merchandise Kit",
+        "title": "4.4 onground activation",
         "location": "Virtual / KL",
         "tags": [
           "Virtual & Conferences",
           "Town Halls & Talks"
         ],
-        "caption": "Virtual guest speaker series featuring squash legend Datuk Nicol David alongside interactive online workshops.",
+        "caption": "Back to office engagement for employees where they can customize their own canvas pouch and some 4.4 merch",
         "alt": "Pandemic WFH Care & Welcome Merchandise Kit (Shopee, May 2021)",
         "image": "images/ev-177.jpg",
         "thumb": "images/thumbs/ev-177.jpg",
@@ -4075,32 +2930,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-182",
-        "seq": 182,
-        "date": "2021-04-05",
-        "displayDate": "Apr 2021",
-        "company": "Shopee",
-        "title": "Shopee 4.4 Mega Shopping Day Office Care Pack Logistics",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
-        ],
-        "caption": "Mass packing and distribution of hundreds of 4.4 Mega Shopping Day employee care boxes.",
-        "alt": "Shopee 4.4 Mega Shopping Day Office Care Pack Logistics (Shopee, Apr 2021)",
-        "image": "images/ev-182.jpg",
-        "thumb": "images/thumbs/ev-182.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-184",
         "seq": 184,
         "date": "2021-04-04",
@@ -4132,13 +2961,13 @@
         "date": "2021-03-18",
         "displayDate": "Mar 2021",
         "company": "Shopee",
-        "title": "Internal Mobile Esports Live Green-Screen Broadcast",
+        "title": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament",
         "location": "Kuala Lumpur Studio",
         "tags": [
           "Esports & Gaming",
           "Virtual & Conferences"
         ],
-        "caption": "Green-screen caster studio and live stream production for Shopee's internal mobile esports championship.",
+        "caption": "Player participating in CODM tournament",
         "alt": "Internal Mobile Esports Live Green-Screen Broadcast (Shopee, Mar 2021)",
         "image": "images/ev-186.jpg",
         "thumb": "images/thumbs/ev-186.jpg",
@@ -4158,7 +2987,7 @@
         "date": "2021-03-18",
         "displayDate": "Mar 2021",
         "company": "Shopee",
-        "title": "Internal Mobile Esports Live Green-Screen Broadcast",
+        "title": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament",
         "location": "Kuala Lumpur Studio",
         "tags": [
           "Esports & Gaming",
@@ -4179,52 +3008,26 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-189",
-        "seq": 189,
-        "date": "2021-03-05",
-        "displayDate": "Mar 2021",
+        "id": "ev-198",
+        "seq": 198,
+        "date": "2021-02-23",
+        "displayDate": "Feb 2021",
         "company": "Shopee",
-        "title": "People & Engagement Team Virtual Huddle",
+        "title": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament",
         "location": "Virtual",
         "tags": [
-          "Virtual & Conferences",
-          "Corporate Teambuilding"
+          "Esports & Gaming",
+          "Virtual & Conferences"
         ],
-        "caption": "Employee Engagement & Internal Comms team connecting online to run virtual culture programmes.",
-        "alt": "People & Engagement Team Virtual Huddle (Shopee, Mar 2021)",
-        "image": "images/ev-189.jpg",
-        "thumb": "images/thumbs/ev-189.jpg",
+        "caption": "Official campaign banner for Shopee's internal CODM esports tournament connecting remote gamers.",
+        "alt": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament (Shopee, Feb 2021)",
+        "image": "images/ev-198.jpg",
+        "thumb": "images/thumbs/ev-198.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-190",
-        "seq": 190,
-        "date": "2021-02-25",
-        "displayDate": "Feb 2021",
-        "company": "Shopee",
-        "title": "Employee CSR Community Relief & Donation Drive",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Corporate Teambuilding",
-          "Festive & Culture"
-        ],
-        "caption": "Delivering van-loads of essential groceries, toys, and supplies to local community homes.",
-        "alt": "Employee CSR Community Relief & Donation Drive (Shopee, Feb 2021)",
-        "image": "images/ev-190.jpg",
-        "thumb": "images/thumbs/ev-190.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -4251,32 +3054,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-193",
-        "seq": 193,
-        "date": "2021-02-25",
-        "displayDate": "Feb 2021",
-        "company": "Shopee",
-        "title": "Employee CSR Community Relief & Donation Drive",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Corporate Teambuilding",
-          "Festive & Culture"
-        ],
-        "caption": "Delivering van-loads of essential groceries, toys, and supplies to local community homes.",
-        "alt": "Employee CSR Community Relief & Donation Drive (Shopee, Feb 2021)",
-        "image": "images/ev-193.jpg",
-        "thumb": "images/thumbs/ev-193.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -4335,43 +3112,17 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-198",
-        "seq": 198,
-        "date": "2021-02-23",
-        "displayDate": "Feb 2021",
-        "company": "Shopee",
-        "title": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament",
-        "location": "Virtual",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences"
-        ],
-        "caption": "Official campaign banner for Shopee's internal CODM esports tournament connecting remote gamers.",
-        "alt": "Shopee × SeaMoney Call of Duty: Mobile Internal Tournament (Shopee, Feb 2021)",
-        "image": "images/ev-198.jpg",
-        "thumb": "images/thumbs/ev-198.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-199",
         "seq": 199,
         "date": "2021-02-09",
         "displayDate": "Feb 2021",
         "company": "Shopee",
-        "title": "Chinese New Year Festive Gift & Mandarin Orange Drop",
+        "title": "Employee CSR Community Relief & Donation Drive",
         "location": "Kuala Lumpur",
         "tags": [
           "Festive & Culture"
         ],
-        "caption": "Festive CNY treats, masks, and apparel distributed to colleagues.",
+        "caption": "Festive CNY treats, masks, and apparel distributed to charity homes.",
         "alt": "Chinese New Year Festive Gift & Mandarin Orange Drop (Shopee, Feb 2021)",
         "image": "images/ev-199.jpg",
         "thumb": "images/thumbs/ev-199.jpg",
@@ -4396,7 +3147,7 @@
         "tags": [
           "Festive & Culture"
         ],
-        "caption": "Festive CNY treats, masks, and apparel distributed to colleagues.",
+        "caption": "Festive CNY treats, masks, and apparel distributed to employees",
         "alt": "Chinese New Year Festive Gift & Mandarin Orange Drop (Shopee, Feb 2021)",
         "image": "images/ev-200.jpg",
         "thumb": "images/thumbs/ev-200.jpg",
@@ -4463,44 +3214,18 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-203",
-        "seq": 203,
-        "date": "2020-12-11",
-        "displayDate": "Dec 2020",
-        "company": "Shopee",
-        "title": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite",
-        "location": "Kuala Lumpur HQ",
-        "tags": [
-          "Brand Partnerships",
-          "Festive & Culture"
-        ],
-        "caption": "Co-branded orange KeepCup, laptop sleeve, tote bag, and celebratory meal distribution for Shopee's 5th birthday.",
-        "alt": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite (Shopee, Dec 2020)",
-        "image": "images/ev-203.jpg",
-        "thumb": "images/thumbs/ev-203.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-205",
         "seq": 205,
         "date": "2020-12-10",
         "displayDate": "Dec 2020",
         "company": "Shopee",
-        "title": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite",
+        "title": "Shopee 12.12 celebration pack",
         "location": "Kuala Lumpur HQ",
         "tags": [
           "Brand Partnerships",
           "Festive & Culture"
         ],
-        "caption": "Co-branded orange KeepCup, laptop sleeve, tote bag, and celebratory meal distribution for Shopee's 5th birthday.",
+        "caption": "our 12.12 celebration pack, which is regionally aligned and supplied locally",
         "alt": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite (Shopee, Dec 2020)",
         "image": "images/ev-205.jpg",
         "thumb": "images/thumbs/ev-205.jpg",
@@ -4520,13 +3245,13 @@
         "date": "2020-12-10",
         "displayDate": "Dec 2020",
         "company": "Shopee",
-        "title": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite",
+        "title": "Shopee 12.12 celebration pack",
         "location": "Kuala Lumpur HQ",
         "tags": [
           "Brand Partnerships",
           "Festive & Culture"
         ],
-        "caption": "Co-branded orange KeepCup, laptop sleeve, tote bag, and celebratory meal distribution for Shopee's 5th birthday.",
+        "caption": "our 12.12 celebration pack, which is regionally aligned and supplied locally",
         "alt": "Shopee 5th Anniversary × KeepCup Bespoke Gift Suite (Shopee, Dec 2020)",
         "image": "images/ev-206.jpg",
         "thumb": "images/thumbs/ev-206.jpg",
@@ -4644,31 +3369,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-211",
-        "seq": 211,
-        "date": "2020-10-30",
-        "displayDate": "Oct 2020",
-        "company": "Shopee",
-        "title": "Mid-Autumn Festival Bespoke Red Gift Box",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Festive & Culture"
-        ],
-        "caption": "Seasonal festive mooncake gift box designed for employees and partners.",
-        "alt": "Mid-Autumn Festival Bespoke Red Gift Box (Shopee, Oct 2020)",
-        "image": "images/ev-211.jpg",
-        "thumb": "images/thumbs/ev-211.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-213",
         "seq": 213,
         "date": "2020-10-09",
@@ -4747,21 +3447,20 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-216",
-        "seq": 216,
-        "date": "2020-10-08",
+        "id": "ev-211",
+        "seq": 211,
+        "date": "2020-10-30",
         "displayDate": "Oct 2020",
         "company": "Shopee",
-        "title": "Shopee 10.10 Brands Festival Employee Meal Experience",
-        "location": "Kuala Lumpur HQ",
+        "title": "Mid-Autumn Festival Bespoke Red Gift Box",
+        "location": "Kuala Lumpur",
         "tags": [
-          "Festive & Culture",
-          "Corporate Teambuilding"
+          "Festive & Culture"
         ],
-        "caption": "Coordinated meal packs and dessert treats delivered across HQ departments on 10.10.",
-        "alt": "Shopee 10.10 Brands Festival Employee Meal Experience (Shopee, Oct 2020)",
-        "image": "images/ev-216.jpg",
-        "thumb": "images/thumbs/ev-216.jpg",
+        "caption": "Seasonal festive mooncake gift box designed for employees and partners.",
+        "alt": "Mid-Autumn Festival Bespoke Red Gift Box (Shopee, Oct 2020)",
+        "image": "images/ev-211.jpg",
+        "thumb": "images/thumbs/ev-211.jpg",
         "focalPoint": {
           "x": 50,
           "y": 38
@@ -4773,24 +3472,24 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-217",
-        "seq": 217,
-        "date": "2020-09-30",
-        "displayDate": "Sep 2020",
+        "id": "ev-216",
+        "seq": 216,
+        "date": "2020-10-08",
+        "displayDate": "Oct 2020",
         "company": "Shopee",
-        "title": "Office Specialty Matcha & Coffee Appreciation Treat",
-        "location": "Kuala Lumpur",
+        "title": "Mid-Autumn Festival Bespoke Red Gift Box",
+        "location": "Kuala Lumpur HQ",
         "tags": [
-          "Brand Partnerships",
-          "Roadshows & Activations"
+          "Festive & Culture",
+          "Corporate Teambuilding"
         ],
-        "caption": "On-ground media house visit and festive mooncake activation with China Press.",
-        "alt": "Office Specialty Matcha & Coffee Appreciation Treat (Shopee, Sep 2020)",
-        "image": "images/ev-217.jpg",
-        "thumb": "images/thumbs/ev-217.jpg",
+        "caption": "Seasonal festive mooncake gift box designed for employees and partners.",
+        "alt": "Shopee 10.10 Brands Festival Employee Meal Experience (Shopee, Oct 2020)",
+        "image": "images/ev-216.jpg",
+        "thumb": "images/thumbs/ev-216.jpg",
         "focalPoint": {
           "x": 50,
-          "y": 50
+          "y": 38
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -4903,32 +3602,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-223",
-        "seq": 223,
-        "date": "2020-09-01",
-        "displayDate": "Sep 2020",
-        "company": "Shopee",
-        "title": "Shopee Mall × Shell Strategic Brand Partner Town Hall",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Town Halls & Talks",
-          "Brand Partnerships"
-        ],
-        "caption": "Joint brand showcase and stakeholder town hall celebrating the Shopee Mall × Shell partnership.",
-        "alt": "Shopee Mall × Shell Strategic Brand Partner Town Hall (Shopee, Sep 2020)",
-        "image": "images/ev-223.jpg",
-        "thumb": "images/thumbs/ev-223.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-224",
         "seq": 224,
         "date": "2020-09-01",
@@ -4975,32 +3648,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-226",
-        "seq": 226,
-        "date": "2020-08-19",
-        "displayDate": "Aug 2020",
-        "company": "Shopee",
-        "title": "Shopee 9.9 Super Shopping Day TV Stage (\"Kebun Shopee\")",
-        "location": "Kuala Lumpur Studio",
-        "tags": [
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Full theatrical stage lighting and live broadcast show production for the 9.9 campaign.",
-        "alt": "Shopee 9.9 Super Shopping Day TV Stage (\"Kebun Shopee\") (Shopee, Aug 2020)",
-        "image": "images/ev-226.jpg",
-        "thumb": "images/thumbs/ev-226.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -5168,7 +3815,7 @@
         "date": "2020-06-19",
         "displayDate": "Jun 2020",
         "company": "Shopee",
-        "title": "Shopee Flip & Match Live Broadcast Studio Control",
+        "title": "Shopee 7.7 Live Trivia & Giant Prize Drop Rig",
         "location": "Seri Kembangan Studio",
         "tags": [
           "Virtual & Conferences",
@@ -5241,6 +3888,32 @@
         "reviewFlag": ""
       },
       {
+        "id": "ev-239",
+        "seq": 239,
+        "date": "2020-01-08",
+        "displayDate": "Jan 2020",
+        "company": "Shopee",
+        "title": "Shopee CNY 2020 Ballroom Gala Stage Setup",
+        "location": "Kuala Lumpur & Selangor",
+        "tags": [
+          "Roadshows & Activations",
+          "Festive & Culture"
+        ],
+        "caption": "On-ground Chinese New Year retail booths, partner displays, and ballroom event production.",
+        "alt": "Shopee CNY 2020 Ballroom Gala Stage Setup (Shopee, Jan 2020)",
+        "image": "images/ev-239.jpg",
+        "thumb": "images/thumbs/ev-239.jpg",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "featured": true,
+        "inHeroCarousel": false,
+        "hidden": false,
+        "missingPhoto": false,
+        "reviewFlag": ""
+      },
+      {
         "id": "ev-234",
         "seq": 234,
         "date": "2020-01-18",
@@ -5293,84 +3966,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-237",
-        "seq": 237,
-        "date": "2020-01-15",
-        "displayDate": "Jan 2020",
-        "company": "Shopee",
-        "title": "Shopee Bespoke Floral Angpow Design",
-        "location": "Kuala Lumpur & Selangor",
-        "tags": [
-          "Roadshows & Activations",
-          "Festive & Culture"
-        ],
-        "caption": "On-ground Chinese New Year retail booths, partner displays, and ballroom event production.",
-        "alt": "Shopee Bespoke Floral Angpow Design (Shopee, Jan 2020)",
-        "image": "images/ev-237.jpg",
-        "thumb": "images/thumbs/ev-237.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-238",
-        "seq": 238,
-        "date": "2020-01-08",
-        "displayDate": "Jan 2020",
-        "company": "Shopee",
-        "title": "Shopee CNY 2020 Ballroom Gala Stage Setup",
-        "location": "Kuala Lumpur & Selangor",
-        "tags": [
-          "Roadshows & Activations",
-          "Festive & Culture"
-        ],
-        "caption": "On-ground Chinese New Year retail booths, partner displays, and ballroom event production.",
-        "alt": "Shopee CNY 2020 Ballroom Gala Stage Setup (Shopee, Jan 2020)",
-        "image": "images/ev-238.jpg",
-        "thumb": "images/thumbs/ev-238.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-239",
-        "seq": 239,
-        "date": "2020-01-08",
-        "displayDate": "Jan 2020",
-        "company": "Shopee",
-        "title": "Shopee CNY 2020 Ballroom Gala Stage Setup",
-        "location": "Kuala Lumpur & Selangor",
-        "tags": [
-          "Roadshows & Activations",
-          "Festive & Culture"
-        ],
-        "caption": "On-ground Chinese New Year retail booths, partner displays, and ballroom event production.",
-        "alt": "Shopee CNY 2020 Ballroom Gala Stage Setup (Shopee, Jan 2020)",
-        "image": "images/ev-239.jpg",
-        "thumb": "images/thumbs/ev-239.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-240",
         "seq": 240,
         "date": "2020-01-05",
@@ -5391,32 +3986,6 @@
           "y": 38
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-241",
-        "seq": 241,
-        "date": "2020-01-05",
-        "displayDate": "Jan 2020",
-        "company": "Shopee",
-        "title": "Shopee CNY 2020 Retail Mall & Street Roadshow",
-        "location": "Kuala Lumpur & Selangor",
-        "tags": [
-          "Roadshows & Activations",
-          "Festive & Culture"
-        ],
-        "caption": "On-ground Chinese New Year retail booths, partner displays, and ballroom event production.",
-        "alt": "Shopee CNY 2020 Retail Mall & Street Roadshow (Shopee, Jan 2020)",
-        "image": "images/ev-241.jpg",
-        "thumb": "images/thumbs/ev-241.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -5519,32 +4088,6 @@
         "focalPoint": {
           "x": 50,
           "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-246",
-        "seq": 246,
-        "date": "2019-11-28",
-        "displayDate": "Nov 2019",
-        "company": "Shopee",
-        "title": "Shopee 12.12 Birthday Sale Media Launch & Birthday Cake",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "Live stage performance and multi-tier birthday cake showcase kicking off Shopee's 12.12 Birthday Sale.",
-        "alt": "Shopee 12.12 Birthday Sale Media Launch & Birthday Cake (Shopee, Nov 2019)",
-        "image": "images/ev-246.jpg",
-        "thumb": "images/thumbs/ev-246.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -6515,32 +5058,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-291",
-        "seq": 291,
-        "date": "2016-01-22",
-        "displayDate": "Jan 2016",
-        "company": "Garena Online",
-        "title": "League of Legends × Logitech G Gaming Gear Standee",
-        "location": "Kuala Lumpur & Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Roadshows & Activations"
-        ],
-        "caption": "Outdoor tent setup and high-turnout student community engagement growing local League of Legends play.",
-        "alt": "League of Legends × Logitech G Gaming Gear Standee (Garena Online, Jan 2016)",
-        "image": "images/ev-291.jpg",
-        "thumb": "images/thumbs/ev-291.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-292",
         "seq": 292,
         "date": "2015-10-31",
@@ -6559,32 +5076,6 @@
         "focalPoint": {
           "x": 50,
           "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-294",
-        "seq": 294,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "League of Legends Community Tournament & Viewing Zone",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Roadshows & Activations"
-        ],
-        "caption": "Grassroots League of Legends community check-in and competitive play station.",
-        "alt": "League of Legends Community Tournament & Viewing Zone (Garena Online, Oct 2015)",
-        "image": "images/ev-294.jpg",
-        "thumb": "images/thumbs/ev-294.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -6650,7 +5141,7 @@
         "date": "2015-10-31",
         "displayDate": "Oct 2015",
         "company": "Garena Online",
-        "title": "LoL Worlds 2015 Viewing Party Queue & Stage Backdrop",
+        "title": "LoL Worlds 2015 Viewing Party",
         "location": "Petaling Jaya, Selangor",
         "tags": [
           "Esports & Gaming",
@@ -6745,114 +5236,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-301",
-        "seq": 301,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\")",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Cinema, hall, and outdoor mamak viewing parties uniting Malaysian fans for the 2015 World Championship.",
-        "alt": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\") (Garena Online, Oct 2015)",
-        "image": "images/ev-301.jpg",
-        "thumb": "images/thumbs/ev-301.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-302",
-        "seq": 302,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\")",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Cinema, hall, and outdoor mamak viewing parties uniting Malaysian fans for the 2015 World Championship.",
-        "alt": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\") (Garena Online, Oct 2015)",
-        "image": "images/ev-302.jpg",
-        "thumb": "images/thumbs/ev-302.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-303",
-        "seq": 303,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "LoL Worlds 2015 Outdoor Mamak Live Viewing Party",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Cinema, hall, and outdoor mamak viewing parties uniting Malaysian fans for the 2015 World Championship.",
-        "alt": "LoL Worlds 2015 Outdoor Mamak Live Viewing Party (Garena Online, Oct 2015)",
-        "image": "images/ev-303.jpg",
-        "thumb": "images/thumbs/ev-303.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-304",
-        "seq": 304,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "LoL Worlds 2015 Outdoor Mamak Live Viewing Party",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Cinema, hall, and outdoor mamak viewing parties uniting Malaysian fans for the 2015 World Championship.",
-        "alt": "LoL Worlds 2015 Outdoor Mamak Live Viewing Party (Garena Online, Oct 2015)",
-        "image": "images/ev-304.jpg",
-        "thumb": "images/thumbs/ev-304.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -6967,59 +5350,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-310",
-        "seq": 310,
-        "date": "2015-10-31",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\")",
-        "location": "Petaling Jaya, Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Virtual & Conferences",
-          "Roadshows & Activations"
-        ],
-        "caption": "Cinema, hall, and outdoor mamak viewing parties uniting Malaysian fans for the 2015 World Championship.",
-        "alt": "League of Legends Worlds 2015 Viewing Party (\"Worlds in Astro\") (Garena Online, Oct 2015)",
-        "image": "images/ev-310.jpg",
-        "thumb": "images/thumbs/ev-310.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-311",
-        "seq": 311,
-        "date": "2015-10-07",
-        "displayDate": "Oct 2015",
-        "company": "Garena Online",
-        "title": "\"Worlds in Astro\" Cybercafe Viewing Party Promo Rollout",
-        "location": "Selangor",
-        "tags": [
-          "Esports & Gaming",
-          "Roadshows & Activations"
-        ],
-        "caption": "On-ground cybercafe promotional rollout ahead of the Oct 2015 League of Legends World Finals.",
-        "alt": "\"Worlds in Astro\" Cybercafe Viewing Party Promo Rollout (Garena Online, Oct 2015)",
-        "image": "images/ev-311.jpg",
-        "thumb": "images/thumbs/ev-311.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-312",
         "seq": 312,
         "date": "2015-10-01",
@@ -7051,12 +5381,12 @@
         "date": "2015-09-05",
         "displayDate": "Sep 2015",
         "company": "Garena Online",
-        "title": "Garena Weekend Cup Cybercafe Tournament Stage",
+        "title": "Garena Winter Cup Tournament Stage",
         "location": "Selangor",
         "tags": [
           "Esports & Gaming"
         ],
-        "caption": "Grassroots cybercafe tournament arena, trophy stage, and exterior venue branding.",
+        "caption": "Largest local League of Legends tournament arena, trophy stage, and exterior venue branding.",
         "alt": "Garena Weekend Cup Cybercafe Tournament Stage (Garena Online, Sep 2015)",
         "image": "images/ev-313.jpg",
         "thumb": "images/thumbs/ev-313.jpg",
@@ -7088,56 +5418,6 @@
         "focalPoint": {
           "x": 50,
           "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-315",
-        "seq": 315,
-        "date": "2015-09-04",
-        "displayDate": "Sep 2015",
-        "company": "Garena Online",
-        "title": "Garena Weekend Cup Cybercafe Tournament Stage",
-        "location": "Selangor",
-        "tags": [
-          "Esports & Gaming"
-        ],
-        "caption": "Grassroots cybercafe tournament arena, trophy stage, and exterior venue branding.",
-        "alt": "Garena Weekend Cup Cybercafe Tournament Stage (Garena Online, Sep 2015)",
-        "image": "images/ev-315.jpg",
-        "thumb": "images/thumbs/ev-315.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-317",
-        "seq": 317,
-        "date": "2015-09-04",
-        "displayDate": "Sep 2015",
-        "company": "Garena Online",
-        "title": "Garena Weekend Cup Cybercafe Tournament Stage",
-        "location": "Selangor",
-        "tags": [
-          "Esports & Gaming"
-        ],
-        "caption": "Grassroots cybercafe tournament arena, trophy stage, and exterior venue branding.",
-        "alt": "Garena Weekend Cup Cybercafe Tournament Stage (Garena Online, Sep 2015)",
-        "image": "images/ev-317.jpg",
-        "thumb": "images/thumbs/ev-317.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
         },
         "featured": false,
         "inHeroCarousel": false,
@@ -7302,32 +5582,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-328",
-        "seq": 328,
-        "date": "2015-03-18",
-        "displayDate": "Mar 2015",
-        "company": "Garena Online",
-        "title": "League of Legends Weekend Cup Venue Signage Series",
-        "location": "Malaysia",
-        "tags": [
-          "Esports & Gaming",
-          "Roadshows & Activations"
-        ],
-        "caption": "Grassroots Novice Cup and Weekend Cup competitive check-in points across local cybercafes.",
-        "alt": "League of Legends Weekend Cup Venue Signage Series (Garena Online, Mar 2015)",
-        "image": "images/ev-328.jpg",
-        "thumb": "images/thumbs/ev-328.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-330",
         "seq": 330,
         "date": "2015-03-18",
@@ -7458,32 +5712,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-340",
-        "seq": 340,
-        "date": "2014-05-03",
-        "displayDate": "May 2014",
-        "company": "GroupM",
-        "title": "LUX Fragrance Experiential Photo Booth & Keepsake Strips",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "Custom pink LUX armchair photo booth pairing fragrance trial with instant branded photo strips.",
-        "alt": "LUX Fragrance Experiential Photo Booth & Keepsake Strips (GroupM, May 2014)",
-        "image": "images/ev-340.jpg",
-        "thumb": "images/thumbs/ev-340.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-342",
         "seq": 342,
         "date": "2014-05-03",
@@ -7536,32 +5764,6 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-344",
-        "seq": 344,
-        "date": "2014-01-28",
-        "displayDate": "Jan 2014",
-        "company": "GroupM",
-        "title": "Tesco Chinese New Year Festive Mall Activation Crew",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations",
-          "Festive & Culture"
-        ],
-        "caption": "On-ground activation crew driving festive shopper engagement and prize redemptions at Tesco.",
-        "alt": "Tesco Chinese New Year Festive Mall Activation Crew (GroupM, Jan 2014)",
-        "image": "images/ev-344.jpg",
-        "thumb": "images/thumbs/ev-344.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-346",
         "seq": 346,
         "date": "2014-01-23",
@@ -7582,31 +5784,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-347",
-        "seq": 347,
-        "date": "2013-12-11",
-        "displayDate": "Dec 2013",
-        "company": "GroupM",
-        "title": "Sunsilk Illuminated Giant Bottle Prop Fabrication Check",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations"
-        ],
-        "caption": "Workshop fabrication and LED base inspection for custom Sunsilk retail display props.",
-        "alt": "Sunsilk Illuminated Giant Bottle Prop Fabrication Check (GroupM, Dec 2013)",
-        "image": "images/ev-347.jpg",
-        "thumb": "images/thumbs/ev-347.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -7661,60 +5838,6 @@
           "y": 50
         },
         "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-351",
-        "seq": 351,
-        "date": "2013-10-01",
-        "displayDate": "Oct 2013",
-        "company": "GroupM",
-        "title": "Fitness First × Nestlé MILO Cereal 5KM Fun Run",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Sports & Wellness",
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded 5KM fun run and in-club treadmill nutrition campaign uniting Fitness First and Nestlé MILO Cereal.",
-        "alt": "Fitness First × Nestlé MILO Cereal 5KM Fun Run (GroupM, Oct 2013)",
-        "image": "images/ev-351.jpg",
-        "thumb": "images/thumbs/ev-351.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": true,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-354",
-        "seq": 354,
-        "date": "2013-10-01",
-        "displayDate": "Oct 2013",
-        "company": "GroupM",
-        "title": "Nestlé MILO Cereal × Fitness First Gym Treadmill Activation",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Sports & Wellness",
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "Co-branded 5KM fun run and in-club treadmill nutrition campaign uniting Fitness First and Nestlé MILO Cereal.",
-        "alt": "Nestlé MILO Cereal × Fitness First Gym Treadmill Activation (GroupM, Oct 2013)",
-        "image": "images/ev-354.jpg",
-        "thumb": "images/thumbs/ev-354.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
         "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
@@ -7799,64 +5922,12 @@
         "reviewFlag": ""
       },
       {
-        "id": "ev-358",
-        "seq": 358,
-        "date": "2013-08-29",
-        "displayDate": "Aug 2013",
-        "company": "GroupM",
-        "title": "AXE Apollo Space Academy Malaysia Astronaut Activation",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "High-concept astronaut campaign featuring zero-gravity underwater scuba challenges and branded keepsakes.",
-        "alt": "AXE Apollo Space Academy Malaysia Astronaut Activation (GroupM, Aug 2013)",
-        "image": "images/ev-358.jpg",
-        "thumb": "images/thumbs/ev-358.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-359",
-        "seq": 359,
-        "date": "2013-08-28",
-        "displayDate": "Aug 2013",
-        "company": "GroupM",
-        "title": "AXE Apollo Space Academy Malaysia Astronaut Activation",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "High-concept astronaut campaign featuring zero-gravity underwater scuba challenges and branded keepsakes.",
-        "alt": "AXE Apollo Space Academy Malaysia Astronaut Activation (GroupM, Aug 2013)",
-        "image": "images/ev-359.jpg",
-        "thumb": "images/thumbs/ev-359.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
         "id": "ev-360",
         "seq": 360,
         "date": "2013-07-11",
         "displayDate": "Jul 2013",
         "company": "GroupM",
-        "title": "Infiniti Red Bull Racing Formula 1 Mall Concourse Showcase",
+        "title": "Infiniti Mall Concourse Showcase",
         "location": "Kuala Lumpur",
         "tags": [
           "Roadshows & Activations",
@@ -7882,7 +5953,7 @@
         "date": "2013-07-11",
         "displayDate": "Jul 2013",
         "company": "GroupM",
-        "title": "Infiniti Red Bull Racing Formula 1 Mall Concourse Showcase",
+        "title": "Infiniti Mall Concourse Showcase",
         "location": "Kuala Lumpur",
         "tags": [
           "Roadshows & Activations",
@@ -7968,31 +6039,6 @@
         "alt": "\"Unmask The Heroes\" High-Street Roving Activation (GroupM, Jul 2013)",
         "image": "images/ev-366.jpg",
         "thumb": "images/thumbs/ev-366.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-367",
-        "seq": 367,
-        "date": "2013-07-05",
-        "displayDate": "Jul 2013",
-        "company": "GroupM",
-        "title": "\"Unmask The Heroes\" High-Street Roving Activation",
-        "location": "Kuala Lumpur",
-        "tags": [
-          "Roadshows & Activations"
-        ],
-        "caption": "Evening street crew activation engaging Bukit Bintang / KL shoppers.",
-        "alt": "\"Unmask The Heroes\" High-Street Roving Activation (GroupM, Jul 2013)",
-        "image": "images/ev-367.jpg",
-        "thumb": "images/thumbs/ev-367.jpg",
         "focalPoint": {
           "x": 50,
           "y": 50
@@ -8100,32 +6146,6 @@
         "focalPoint": {
           "x": 50,
           "y": 50
-        },
-        "featured": false,
-        "inHeroCarousel": false,
-        "hidden": false,
-        "missingPhoto": false,
-        "reviewFlag": ""
-      },
-      {
-        "id": "ev-373",
-        "seq": 373,
-        "date": "2013-03-18",
-        "displayDate": "Mar 2013",
-        "company": "GroupM",
-        "title": "Sunsilk Pink Roving Hair-Styling Truck Tour",
-        "location": "Malaysia",
-        "tags": [
-          "Roadshows & Activations",
-          "Brand Partnerships"
-        ],
-        "caption": "Custom-built pink mobile salon truck touring high-footfall venues across Malaysia.",
-        "alt": "Sunsilk Pink Roving Hair-Styling Truck Tour (GroupM, Mar 2013)",
-        "image": "images/ev-373.jpg",
-        "thumb": "images/thumbs/ev-373.jpg",
-        "focalPoint": {
-          "x": 50,
-          "y": 38
         },
         "featured": false,
         "inHeroCarousel": false,
