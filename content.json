@@ -94,6 +94,7 @@
                                      "ev-014",
                                      "ev-208",
                                      "ev-256",
+                                     "ev-281",
                                      "ev-306",
                                      "ev-361",
                                      "ev-003",
@@ -6130,15 +6131,15 @@
                                       "seq":  273,
                                       "date":  "2017-12-08",
                                       "displayDate":  "Dec 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Signature Priority Banking Festive Orchestra Showcase",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Signature Priority Banking Client & Leadership Showcase",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
                                                    "Brand Partnerships"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Signature Priority Banking Festive Orchestra Showcase (eGG Network, Dec 2017)",
+                                      "caption":  "Signature Priority Banking festive concourse showcase uniting bank leadership, guests, and on-ground hospitality.",
+                                      "alt":  "AmBank Signature Priority Banking Client & Leadership Showcase (AmBank, Dec 2017)",
                                       "image":  "images/ev-273.jpg",
                                       "thumb":  "images/thumbs/ev-273.jpg",
                                       "focalPoint":  {
@@ -6149,22 +6150,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-12-08 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-274",
                                       "seq":  274,
                                       "date":  "2017-12-08",
                                       "displayDate":  "Dec 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Signature Priority Banking Festive Orchestra Showcase",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Signature Priority Banking Festive Live Orchestra",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Festive \u0026 Culture"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Signature Priority Banking Festive Orchestra Showcase (eGG Network, Dec 2017)",
+                                      "caption":  "Festive live string ensemble performance beneath a centrepiece Christmas tree for AmBank Signature Priority Banking.",
+                                      "alt":  "AmBank Signature Priority Banking Festive Live Orchestra (AmBank, Dec 2017)",
                                       "image":  "images/ev-274.jpg",
                                       "thumb":  "images/thumbs/ev-274.jpg",
                                       "focalPoint":  {
@@ -6175,22 +6176,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-12-08 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-275",
                                       "seq":  275,
                                       "date":  "2017-11-24",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Digital Banking VIP Walkthrough & Demo",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Town Halls \u0026 Talks"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Nov 2017)",
+                                      "caption":  "Interactive tablet demo and VIP walkthrough at the AmBank Group roadshow pavilion.",
+                                      "alt":  "AmBank Digital Banking VIP Walkthrough & Demo (AmBank, Nov 2017)",
                                       "image":  "images/ev-275.jpg",
                                       "thumb":  "images/thumbs/ev-275.jpg",
                                       "focalPoint":  {
@@ -6201,22 +6202,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-24 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-277",
                                       "seq":  277,
                                       "date":  "2017-11-24",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Roadshow Spin-the-Wheel & Customer Prize Presentation",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
                                                    "Brand Partnerships"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Nov 2017)",
+                                      "caption":  "Interactive customer prize presentation and spin-the-wheel engagement station at the AmBank pavilion.",
+                                      "alt":  "AmBank Roadshow Spin-the-Wheel & Customer Prize Presentation (AmBank, Nov 2017)",
                                       "image":  "images/ev-277.jpg",
                                       "thumb":  "images/thumbs/ev-277.jpg",
                                       "focalPoint":  {
@@ -6227,22 +6228,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-24 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-278",
                                       "seq":  278,
                                       "date":  "2017-11-24",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Group Exhibition Pavilion & Interactive Client Hub",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
                                                    "Brand Partnerships"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Nov 2017)",
+                                      "caption":  "Custom-built red-and-white architectural AmBank Group roadshow booth hosting customer consultations and activations.",
+                                      "alt":  "AmBank Group Exhibition Pavilion & Interactive Client Hub (AmBank, Nov 2017)",
                                       "image":  "images/ev-278.jpg",
                                       "thumb":  "images/thumbs/ev-278.jpg",
                                       "focalPoint":  {
@@ -6253,22 +6254,21 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-24 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-280",
                                       "seq":  280,
                                       "date":  "2017-11-23",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Roadshow Custom Booth Carpentry & Setup",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
-                                                   "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Roadshows \u0026 Activations"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Nov 2017)",
+                                      "caption":  "Pre-event structural carpentry and electrical installation for the AmBank exhibition booth.",
+                                      "alt":  "AmBank Roadshow Custom Booth Carpentry & Setup (AmBank, Nov 2017)",
                                       "image":  "images/ev-280.jpg",
                                       "thumb":  "images/thumbs/ev-280.jpg",
                                       "focalPoint":  {
@@ -6279,22 +6279,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-23 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-281",
                                       "seq":  281,
                                       "date":  "2017-11-17",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank × Mercedes-Benz Campaign Showcase",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank × Mercedes-Benz Grand-Prize Campaign Showcase",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
                                                    "Roadshows \u0026 Activations",
                                                    "Brand Partnerships"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank × Mercedes-Benz Campaign Showcase (eGG Network, Nov 2017)",
+                                      "caption":  "Lobby campaign showcase staging a grand-prize Mercedes-Benz display alongside AmBank branding.",
+                                      "alt":  "AmBank × Mercedes-Benz Grand-Prize Campaign Showcase (AmBank, Nov 2017)",
                                       "image":  "images/ev-281.jpg",
                                       "thumb":  "images/thumbs/ev-281.jpg",
                                       "focalPoint":  {
@@ -6305,22 +6305,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-17 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-282",
                                       "seq":  282,
                                       "date":  "2017-11-06",
                                       "displayDate":  "Nov 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Corporate Hospitality & Sky-Lounge Catering Setup",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
-                                                   "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Town Halls \u0026 Talks",
+                                                   "Festive \u0026 Culture"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Nov 2017)",
+                                      "caption":  "High-floor hospitality dining and refreshment arrangement overlooking the Kuala Lumpur skyline.",
+                                      "alt":  "AmBank Corporate Hospitality & Sky-Lounge Catering Setup (AmBank, Nov 2017)",
                                       "image":  "images/ev-282.jpg",
                                       "thumb":  "images/thumbs/ev-282.jpg",
                                       "focalPoint":  {
@@ -6331,22 +6331,22 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-11-06 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-283",
                                       "seq":  283,
                                       "date":  "2017-10-31",
                                       "displayDate":  "Oct 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Town Hall & Stakeholder Engagement Session",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
-                                                   "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Town Halls \u0026 Talks",
+                                                   "Corporate Teambuilding"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Oct 2017)",
+                                      "caption":  "Group stage photo and engagement session hosted for AmBank colleagues and guests.",
+                                      "alt":  "AmBank Town Hall & Stakeholder Engagement Session (AmBank, Oct 2017)",
                                       "image":  "images/ev-283.jpg",
                                       "thumb":  "images/thumbs/ev-283.jpg",
                                       "focalPoint":  {
@@ -6357,22 +6357,21 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-10-31 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-284",
                                       "seq":  284,
                                       "date":  "2017-10-31",
                                       "displayDate":  "Oct 2017",
-                                      "company":  "eGG Network",
-                                      "title":  "AmBank Group Roadshow \u0026 Interactive Client Booth",
+                                      "company":  "AmBank",
+                                      "title":  "AmBank Corporate Briefing & Seminar Production",
                                       "location":  "Kuala Lumpur",
                                       "tags":  [
-                                                   "Roadshows \u0026 Activations",
-                                                   "Brand Partnerships"
+                                                   "Town Halls \u0026 Talks"
                                                ],
-                                      "caption":  "Client roadshow exhibition build, priority banking hospitality, and grand-prize Mercedes-Benz display.",
-                                      "alt":  "AmBank Group Roadshow \u0026 Interactive Client Booth (eGG Network, Oct 2017)",
+                                      "caption":  "Full-house ballroom seminar setup and presentation production for AmBank.",
+                                      "alt":  "AmBank Corporate Briefing & Seminar Production (AmBank, Oct 2017)",
                                       "image":  "images/ev-284.jpg",
                                       "thumb":  "images/thumbs/ev-284.jpg",
                                       "focalPoint":  {
@@ -6383,7 +6382,7 @@
                                       "inHeroCarousel":  false,
                                       "hidden":  false,
                                       "missingPhoto":  false,
-                                      "reviewFlag":  "Review date/company: Photo timestamp is 2017-10-31 (Oct–Dec 2017), whereas your CV lists eGG Network starting Jan 2018 (between Garena Jun 2016 and eGG Jan 2018)."
+                                      "reviewFlag":  ""
                                   },
                                   {
                                       "id":  "ev-285",
@@ -8352,8 +8351,10 @@
                                       "role":  "Senior Associate, Marketing and Corporate Communications (Events)",
                                       "company":  "Shopee",
                                       "bullets":  [
-                                                      "Planned and managed on-ground events aligned with Shopee\u0027s flagship online campaigns.",
-                                                      "Supported internal stakeholders across event logistics, procurement, and operational delivery."
+                                                      "Planned and executed end-to-end on-ground activations, retail roadshows, and live studio productions aligned with Shopee\u0027s flagship mega-sale campaigns.",
+                                                      "Managed external production agencies, AV and staging vendors, and venue partners from initial brief through on-site build, run-of-show, and teardown.",
+                                                      "Coordinated cross-functional event logistics, procurement workflows, and timeline tracking across commercial, brand partnership, and marketing teams.",
+                                                      "Supported strategic partner showcases, media launches, and live broadcast segments to bridge online campaign momentum with physical brand experiences."
                                                   ],
                                       "reviewFlag":  ""
                                   },
@@ -8363,9 +8364,10 @@
                                       "role":  "Manager, Events and Campaign Management",
                                       "company":  "eGG Network",
                                       "bullets":  [
-                                                      "Conceptualised and activated client esports tournaments.",
-                                                      "Managed eGG\u0027s social media platforms, curating content tailored for local gamers.",
-                                                      "Planned and executed the Mobile Legends Professional League (MPL) through Season 4."
+                                                      "Planned and executed the Mobile Legends Professional League (MPL) through Season 4, overseeing tournament operations, live mall arena staging, and broadcast coordination.",
+                                                      "Conceptualised and delivered client esports tournaments, sponsor activations, and media launches from campaign proposal through on-ground execution.",
+                                                      "Coordinated sponsor deliverables, interactive fan booths, caster and talent schedules, and crowd-flow logistics across multi-day spectator events.",
+                                                      "Managed eGG Network\u0027s social media platforms, researching gaming trends and curating localised content to grow engagement across the gamer community."
                                                   ],
                                       "reviewFlag":  ""
                                   },
@@ -8375,8 +8377,10 @@
                                       "role":  "Senior Associate, League of Legends Esports",
                                       "company":  "Garena Online",
                                       "bullets":  [
-                                                      "Kickstarted Malaysia\u0027s grassroots League of Legends competitive scene via the Weekend Cup series.",
-                                                      "Collaborated with LoL game ops and Riot Games to grow the local competitive community."
+                                                      "Kickstarted Malaysia\u0027s grassroots League of Legends competitive ecosystem through the nationwide Weekend Cup, Novice Cup, and campus tournament series.",
+                                                      "Collaborated closely with LoL game operations and the Riot Games team to align tournament formats, community programmes, and World Championship viewing parties.",
+                                                      "Managed cybercafe and campus venue partnerships, tournament marshals, player registration, and prize fulfilment across recurring weekend circuits.",
+                                                      "Activated telco and hardware partner roadshows, cosplay appearances, and community engagement booths to drive grassroots player participation."
                                                   ],
                                       "reviewFlag":  ""
                                   },
@@ -8386,8 +8390,10 @@
                                       "role":  "Executive, Activation",
                                       "company":  "GroupM",
                                       "bullets":  [
-                                                      "Drove multi-client on-ground brand marketing campaigns and activations.",
-                                                      "Crafted commercial event proposals for client sales pitches."
+                                                      "Planned and executed nationwide on-ground brand marketing campaigns, mall concourse showcases, and roving truck tours across FMCG, fitness, and automotive clients.",
+                                                      "Crafted creative activation concepts, campaign mechanics, and costed proposals to support commercial client sales pitches.",
+                                                      "Supervised field crews, brand ambassadors, fabrication setups, and sampling inventory to ensure consistent on-site campaign execution.",
+                                                      "Liaised with venue management, external vendors, and client brand teams on permits, floor plans, scheduling, and post-campaign wrap-up reporting."
                                                   ],
                                       "reviewFlag":  ""
                                   }
