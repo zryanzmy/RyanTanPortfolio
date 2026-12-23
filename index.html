@@ -217,9 +217,9 @@
           <p id="footerTagline" data-edit-path="footer.tagline" class="text-xs text-sand mt-1">Culture · Employee Engagement · Internal Communications · Events</p>
         </div>
         <div class="flex flex-wrap items-center gap-3 text-xs">
-          <a id="footerEmailLink" href="mailto:tanjinkuan90@gmail.com" class="text-sand hover:text-cream underline">tanjinkuan90@gmail.com</a>
+          <button id="footerEmailBtn" type="button" class="text-sand hover:text-cream underline font-mono">tanjinkuan90@gmail.com (Copy)</button>
           <span class="text-sand/40">·</span>
-          <a id="footerLinkedinLink" href="https://www.linkedin.com/in/ryantanMY" target="_blank" rel="noopener noreferrer" class="text-sand hover:text-cream underline">LinkedIn ↗</a>
+          <a id="footerLinkedinLink" href="https://www.linkedin.com/in/ryan-tanjk90/" target="_blank" rel="noopener noreferrer" class="text-sand hover:text-cream underline">LinkedIn ↗</a>
         </div>
       </div>
       <div class="pt-4 flex items-center justify-between text-[11px] text-sand/55">
@@ -569,6 +569,30 @@
     const clone = (obj) => JSON.parse(JSON.stringify(obj));
     const uid = (prefix = 'id') => `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
 
+    async function copyTextToClipboard(text) {
+      if (!text) return false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (_) {}
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
     function showToast(msg) {
       const el = document.getElementById('toast');
       el.textContent = msg;
@@ -865,11 +889,15 @@
       document.getElementById('footerCopy').textContent = appState.footer?.copyright || '';
       document.getElementById('footerTagline').textContent = appState.footer?.tagline || '';
       const email = appState.contact?.email || '';
-      const fEmail = document.getElementById('footerEmailLink');
-      fEmail.textContent = email;
-      fEmail.href = email ? `mailto:${email}` : '#contact';
+      const fEmailBtn = document.getElementById('footerEmailBtn');
+      fEmailBtn.textContent = email ? `${email} (Copy)` : '';
+      fEmailBtn.onclick = async () => {
+        if (!email) return;
+        await copyTextToClipboard(email);
+        showToast(`Copied ${email} to clipboard`);
+      };
       const fLi = document.getElementById('footerLinkedinLink');
-      fLi.href = appState.contact?.linkedinUrl || '#';
+      fLi.href = appState.contact?.linkedinUrl || 'https://www.linkedin.com/in/ryan-tanjk90/';
 
       updateEditChrome();
     }
@@ -1509,7 +1537,6 @@
       const title = lib.titles[builderRuntime.tone];
       const weeks = Math.max(3, Math.min(14, Math.round(2 + Math.sqrt(builderRuntime.guests) / 5)));
       const email = appState.contact?.email || '';
-      const mailHref = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(`Event Concept: ${title} (${builderRuntime.guests} Pax)`)}`;
 
       return `
         <section id="${esc(sec.id)}" data-section-idx="${sIdx}" data-section-type="builder" draggable="${isAuthoring() ? 'true' : 'false'}" class="py-16 sm:py-24 border-b border-sand/35 dark:border-sand/20 ${sec.hidden ? 'opacity-60' : ''}">
@@ -1578,7 +1605,7 @@
                 </div>
                 <div class="mt-6 pt-5 border-t border-sand/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <p data-edit-path="builder.footerNote" class="text-xs text-sand">${esc(b.footerNote)}</p>
-                  <a href="${mailHref}" class="px-5 py-2.5 rounded-full bg-cream text-forest font-semibold text-xs hover:bg-amber hover:text-cream transition-colors text-center">${esc(b.ctaLabel || 'Discuss Concept')} →</a>
+                  <button type="button" data-copy-email="${esc(email)}" class="px-5 py-2.5 rounded-full bg-cream text-forest font-semibold text-xs hover:bg-amber hover:text-cream transition-colors text-center">Copy Email to Discuss →</button>
                 </div>
               </div>
             </div>
@@ -1737,11 +1764,8 @@
                     <p data-edit-path="contact.email" class="font-mono text-sm sm:text-base text-cream mt-1 break-all">${esc(email)}</p>
                   </div>
                   <div class="flex flex-wrap gap-2">
-                    <a href="mailto:${encodeURIComponent(email)}" class="px-4 py-2 rounded-full bg-amber hover:bg-amber-glow text-cream text-xs font-semibold transition-colors">
-                      <span data-edit-path="contact.emailButtonLabel">${esc(c.emailButtonLabel || 'Send an Email')}</span>
-                    </a>
-                    <button type="button" data-copy-email="${esc(email)}" class="px-3.5 py-2 rounded-full border border-sand/40 hover:border-cream text-xs font-mono text-sand hover:text-cream transition-colors">
-                      ${esc(c.copyEmailLabel || 'Copy Email')}
+                    <button type="button" data-copy-email="${esc(email)}" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber hover:bg-amber-glow text-cream text-xs font-semibold transition-colors shadow-sm">
+                      <span data-copy-label data-edit-path="contact.copyEmailLabel">${esc(c.copyEmailLabel || 'Copy Email Address')}</span>
                     </button>
                   </div>
                 </div>
@@ -2228,10 +2252,18 @@
 
       // Copy email
       container.querySelectorAll('[data-copy-email]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const em = btn.dataset.copyEmail;
-          if (navigator.clipboard && em) navigator.clipboard.writeText(em).catch(() => {});
-          showToast(`Copied ${em}`);
+        btn.addEventListener('click', async () => {
+          if (isAuthoring()) return;
+          const em = appState.contact?.email || btn.dataset.copyEmail;
+          if (!em) return;
+          await copyTextToClipboard(em);
+          showToast(`Copied ${em} to clipboard`);
+          const lblEl = btn.querySelector('[data-copy-label]');
+          if (lblEl) {
+            const orig = lblEl.textContent;
+            lblEl.textContent = '✓ Copied Email!';
+            setTimeout(() => { lblEl.textContent = appState.contact?.copyEmailLabel || orig; }, 2000);
+          }
         });
       });
     }
