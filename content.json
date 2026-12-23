@@ -101,13 +101,13 @@
       "ev-123",
       "ev-264",
       "ev-371",
-      "ev-015",
       "ev-233",
       "ev-026",
       "ev-150",
       "ev-042",
       "ev-030",
-      "ev-001"
+      "ev-001",
+      "ev-100"
     ],
     "coverImage": "images/ev-014.jpg",
     "coverThumb": "images/thumbs/ev-014.jpg",
@@ -169,10 +169,10 @@
           "label": "New-Hire Onboarding Loop"
         }
       ],
-      "coverImage": "images/ev-015.jpg",
-      "coverThumb": "images/thumbs/ev-015.jpg",
-      "coverAlt": "Main atrium LED stage welcoming Javier Saviola to RedQ",
-      "coverCaption": "Welcome Javier Saviola to RedQ Town Hall (Apr 2026)",
+      "coverImage": "images/ev-100.jpg",
+      "coverThumb": "images/thumbs/ev-100.jpg",
+      "coverAlt": "Allstars CNY 2024 Dragon Year Celebration (Capital A (AirAsia), Feb 2024)",
+      "coverCaption": "Allstars CNY 2024 Dragon Year Celebration",
       "coverFocalPoint": {
         "x": 50,
         "y": 50
@@ -665,8 +665,8 @@
           "x": 50,
           "y": 50
         },
-        "featured": true,
-        "inHeroCarousel": true,
+        "featured": false,
+        "inHeroCarousel": false,
         "hidden": false,
         "missingPhoto": false,
         "reviewFlag": ""
@@ -1806,8 +1806,8 @@
           "x": 50,
           "y": 50
         },
-        "featured": false,
-        "inHeroCarousel": false,
+        "featured": true,
+        "inHeroCarousel": true,
         "hidden": false,
         "missingPhoto": false,
         "reviewFlag": ""
