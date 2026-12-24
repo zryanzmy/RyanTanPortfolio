@@ -153,16 +153,16 @@
       "location": "RedQ, Sepang & Regional Markets",
       "headline": "Regional Culture Alignment, Allstars Clubs SOPs & Group-Wide AI Adoption",
       "problem": "Aligning local engagement activities with group-wide values across multiple markets and entities while driving company-wide AI adoption (from 2026) across diverse departments.",
-      "myRole": "Lead regional culture coordination, internal communications, and change management for the group-wide AI adoption project (roadshows, tracking adoption, department use cases, and internal content). Initiated Allstars Clubs in Malaysia with a replicable regional SOP, managed fitness, mental health, and financial literacy wellness events, negotiated partnerships with moomoo, Tesla, Sime Darby, and LG, hosted bi-weekly onboarding with feedback loops, executed the internal Skytrax celebration, and mentored University of Malaya students.",
-      "result": "Established employee-run Allstars Clubs with a replicable regional SOP, secured long-term brand partnerships for employee benefits, continuously refined bi-weekly onboarding, and led the group-wide mandate to increase AI adoption by 20%.",
+      "myRole": "Lead regional culture coordination, internal communications, and change management for the group-wide AI adoption project (roadshows, tracking adoption, department use cases, and internal content). Initiated Allstars Clubs in Malaysia with a replicable regional SOP, managed fitness, mental health, and financial literacy wellness events, negotiated partnerships with moomoo, Tesla, Sime Darby, LG and more ongoing. Hosted bi-weekly onboarding with feedback loops, executed the internal Skytrax celebration, and mentored University Malaya students as an employer branding initative.",
+      "result": "Established employee-run Allstars Clubs with a replicable regional SOP, Main project owner for the long service award and most events, secured long-term brand partnerships for employee benefits, continuously refined bi-weekly onboarding, and led the group-wide mandate to increase AI adoption by 20%.",
       "metrics": [
         {
           "value": "+20%",
           "label": "Group AI Adoption Target"
         },
         {
-          "value": "4 Brands",
-          "label": "moomoo · Tesla · Sime Darby · LG"
+          "value": "Allstars Clubs",
+          "label": "7 ACtive clubs in Malaysia13+ more across the region"
         },
         {
           "value": "Bi-Weekly",
@@ -200,8 +200,8 @@
           "label": "Frontline Conversations"
         },
         {
-          "value": "SOPs",
-          "label": "Standardised Execution"
+          "value": "",
+          "label": ""
         }
       ],
       "coverImage": "",
@@ -227,8 +227,8 @@
       "result": "Led the full Employee Engagement and Internal Communications team, seamlessly pivoting engagement across virtual workshops, weekly ShopeeFit sessions, WFH care kits, and festive office campaigns.",
       "metrics": [
         {
-          "value": "Promoted",
-          "label": "Team Lead Mandate"
+          "value": "Conceptualize Leadership Engagement",
+          "label": "Leaders connect program targeted for 'Covid bubble Leaders'"
         },
         {
           "value": "Weekly",
@@ -239,13 +239,13 @@
           "label": "Hybrid Programme Delivery"
         }
       ],
-      "coverImage": "images/ev-123.jpg",
-      "coverThumb": "images/thumbs/ev-123.jpg",
-      "coverAlt": "Sea and Shopee 13th Birthday office celebration",
-      "coverCaption": "Sea & Shopee 13th Birthday Office Celebration (May 2022)",
+      "coverImage": "images/ev-146.jpg",
+      "coverThumb": "images/thumbs/ev-146.jpg",
+      "coverAlt": "Shopee 5th/12.12 Commemorative Employee Merchandise Kit (Shopee, Dec 2021)",
+      "coverCaption": "Shopee 5th/12.12 Commemorative Employee Merchandise Kit",
       "coverFocalPoint": {
         "x": 50,
-        "y": 50
+        "y": 38
       },
       "hidden": false,
       "reviewFlag": ""
@@ -270,10 +270,10 @@
           "label": "Logistics & Procurement Support"
         }
       ],
-      "coverImage": "images/ev-233.jpg",
-      "coverThumb": "images/thumbs/ev-233.jpg",
-      "coverAlt": "Shopee Flip & Match live broadcast studio production control room",
-      "coverCaption": "Shopee Flip & Match Live Broadcast Studio Control (Jun 2020)",
+      "coverImage": "images/ev-227.jpg",
+      "coverThumb": "images/thumbs/ev-227.jpg",
+      "coverAlt": "Shopee 9.9 Super Shopping Day TV Stage (\"Kebun Shopee\") (Shopee, Aug 2020)",
+      "coverCaption": "Shopee 9.9 Super Shopping Day TV Stage (\"Kebun Shopee\")",
       "coverFocalPoint": {
         "x": 50,
         "y": 50
@@ -293,18 +293,18 @@
       "result": "Planned and executed MPL — the flagship Mobile Legends league — through Season 4 alongside live mall arena tournaments and sponsor integrations.",
       "metrics": [
         {
-          "value": "Up to S4",
-          "label": "MPL Planned & Executed"
+          "value": "MOBILE LEGENDS PROFESSIONAL LEAGUE",
+          "label": "PIONER TEAM FOR MPL, MALL FILLING EVENT SCALE"
         },
         {
           "value": "360°",
           "label": "Events & Gamer Social Media"
         }
       ],
-      "coverImage": "images/ev-256.jpg",
-      "coverThumb": "images/thumbs/ev-256.jpg",
-      "coverAlt": "MPL Season 3 packed multi-level mall concourse esports arena",
-      "coverCaption": "MPL Season 3 Multi-Level Mall Atrium Arena (Apr 2019)",
+      "coverImage": "images/ev-254.jpg",
+      "coverThumb": "images/thumbs/ev-254.jpg",
+      "coverAlt": "MPL Season 3 Multi-Level Mall Atrium Arena (eGG Network, Apr 2019)",
+      "coverCaption": "MPL Season 3 Multi-Level Mall Atrium Arena",
       "coverFocalPoint": {
         "x": 50,
         "y": 50
@@ -332,10 +332,10 @@
           "label": "Game Ops Collaboration"
         }
       ],
-      "coverImage": "images/ev-308.jpg",
-      "coverThumb": "images/thumbs/ev-308.jpg",
-      "coverAlt": "League of Legends Worlds 2015 viewing party crowd",
-      "coverCaption": "League of Legends Worlds 2015 Viewing Party (Oct 2015)",
+      "coverImage": "images/ev-286.jpg",
+      "coverThumb": "images/thumbs/ev-286.jpg",
+      "coverAlt": "League of Legends School & Campus Community Roadshow (Garena Online, Feb 2016)",
+      "coverCaption": "League of Legends School & Campus Community Roadshow",
       "coverFocalPoint": {
         "x": 50,
         "y": 50
@@ -355,18 +355,18 @@
       "result": "Executed mall concourse showcases, roving trucks, mass fitness runs, and street sampling activations across Malaysia.",
       "metrics": [
         {
-          "value": "Multi-Client",
-          "label": "On-Ground Brand Campaigns"
+          "value": "Major MNC clients",
+          "label": "On-Ground Brand Campaigns - sunsilk, dove, axe, castrol,pringles, etc."
         },
         {
-          "value": "Pitch to Floor",
-          "label": "Proposals & Execution"
+          "value": "Pitch to Post event",
+          "label": "End to end client and vendor servicing"
         }
       ],
-      "coverImage": "images/ev-361.jpg",
-      "coverThumb": "images/thumbs/ev-361.jpg",
-      "coverAlt": "Infiniti Red Bull Racing mall concourse showcase under GroupM",
-      "coverCaption": "Infiniti Red Bull Racing Mall Concourse Showcase (Jul 2013)",
+      "coverImage": "images/ev-355.jpg",
+      "coverThumb": "images/thumbs/ev-355.jpg",
+      "coverAlt": "AXE Apollo Space Academy Malaysia Astronaut Activation (GroupM, Aug 2013)",
+      "coverCaption": "AXE Apollo Space Academy Malaysia Astronaut Activation",
       "coverFocalPoint": {
         "x": 50,
         "y": 50
